@@ -326,6 +326,9 @@ def main():
 
     import sec_manuell
     sec_manuell.fundamentals(firmen)      # handgepflegte Werte (zwei Aktiengattungen u. a.)
+    import skala_pruefung
+    for t, fa in firmen.items():
+        skala_pruefung.pruefe(fa, t)      # Aktienzahl in Tausend oder Millionen gemeldet
     os.makedirs(os.path.dirname(SEC_AUSGABE) or ".", exist_ok=True)
     json.dump({"stand": heute.isoformat(), "quelle": "SEC EDGAR companyfacts (XBRL), US-Behördendaten",
                "einheiten": {k: v[1] for k, v in K.items()}, "firmen": firmen},

@@ -12,6 +12,7 @@ import datetime, difflib, json, os, re, sys, time, urllib.error, urllib.parse, u
 
 sys.path.insert(0, os.path.dirname(__file__))
 import je_aktie_pruefung  # noqa: E402
+import skala_pruefung  # noqa: E402
 from sec_fundamentals import K_IFRS  # gleiche IFRS-Namen wie bei den 20-F-Firmen
 
 UA = {"User-Agent": "dividenden-rechner.de Datensammlung (https://www.dividenden-rechner.de/impressum/)"}
@@ -499,6 +500,7 @@ def firma_bauen(name, rname, lei, isin, land, sektor, bs, kuerzel=None):
             ends = sorted(r)[-JAHRE:]
             if ends:
                 fa["k"][k] = [[e, r[e]] for e in ends]
+    skala_pruefung.pruefe(fa, kuerzel)       # Aktienzahl oder ganzer Bericht in Tausend/Millionen
     je_aktie_pruefung.pruefe(fa, kuerzel)   # Cent statt Euro u. Ä. (gemeinsame Regel, auch fuer das Universum)
     kern = ["umsatz", "gewinn", "eps_verw", "dividende_je_aktie", "operativer_cf", "capex", "eigenkapital"]
     da = [k for k in kern if k in fa["k"] and fa["k"][k][-1][0] >= gj or

@@ -6,6 +6,8 @@ Alle Bewertungskennzahlen beziehen sich auf das letzte abgeschlossene Geschaefts
 Der Kurs wird mit dem EZB-Referenzkurs des Handelstags in die Berichtswaehrung umgerechnet."""
 import glob, json, os, re, urllib.request, xml.etree.ElementTree as ET
 
+import skala_pruefung
+
 EZB = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
 
 
@@ -192,6 +194,11 @@ def cagr_best(reihe, jahre=5):
         if c is not None:
             return c, j
     return None, None
+
+
+def sinnvoll(w):
+    """Extremes Dividendenwachstum (Neustart nach Ausfall, Sonderdividende) sagt nichts aus und wird nicht gezeigt."""
+    return w if w is not None and -40 <= w <= 60 else None
 
 
 def r2(v, n=2):
@@ -393,6 +400,7 @@ def main():
     except Exception:
         pass
     for t, f in alle.items():
+        skala_pruefung.pruefe(f, t)      # Aktienzahl in Tausend/Millionen, Cent statt Euro
         if t in AUSGENOMMEN:
             continue
         z = isin.get(t) or ({"isin": f["isin"]} if f.get("isin") else None)
@@ -471,7 +479,7 @@ def main():
              "kbv": r2(bw / ek, 2) if bw and ek and ek > 0 else None,
              "ausschuettung": r2(dps / eps * 100, 0) if dps and eps and eps > 0 else None,
              "fcf_rendite": r2(fcf / bw * 100) if fcf is not None and bw else None,
-             "div_wachstum_5j": cagr_best(dps_r)[0], "div_wachstum_jahre": cagr_best(dps_r)[1], "div_wachstum_10j": cagr(dps_r, 9),
+             "div_wachstum_5j": sinnvoll(cagr_best(dps_r)[0]), "div_wachstum_jahre": cagr_best(dps_r)[1], "div_wachstum_10j": sinnvoll(cagr(dps_r, 9)),
              "dividende_berechnet": "dividende_je_aktie" not in f["k"], "cf_basis": cf_basis}
         # Erweiterte Werte fuer den Screener (Geldbetraege zusaetzlich in USD, damit sie vergleichbar sind)
         usd = (rate["USD"] / rate[w]) if w != "EUR" and w in rate else rate.get("USD", 1.0)   # 1 Einheit Berichtswaehrung in USD

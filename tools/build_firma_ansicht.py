@@ -8,8 +8,11 @@ folgt genau der Logik von assets/firma-ansicht.js (secLoad, kzLoad, firmaNachlad
   Datei unter data/de/firma/ oder data/asien/firma/ vor SEC/ESEF/Asien/boerse.de (gleiche Logik wie assets/firma-ansicht.js).
 Kennzahlen: data/kennzahlen.json, sonst data/asien/kennzahlen.json.
 """
-import json, os, re
+import json, os, re, sys
 from datetime import date
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import skala_pruefung  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -43,7 +46,8 @@ def sec_gesamt():
         q = lade(pfad)
         for t, f in ((q or {}).get("firmen") or {}).items():
             if t not in s["firmen"]:
-                s["firmen"][t] = f
+                # Dividende in fremder Währung vor dem Zusammenführen umrechnen (boerse.de liefert schon Berichtswährung)
+                s["firmen"][t] = skala_pruefung.dividende_umrechnen(f)
     b = lade("data/boerse-de/fundamentals.json")
     for t, bf in ((b or {}).get("firmen") or {}).items():
         o = s["firmen"].get(t)
@@ -107,14 +111,39 @@ def vorrang_liste():
     return _VORRANG
 
 
+_ERG = None
+
+
+def _ergaenzung():
+    """Ältere Jahreswerte europäischer Firmen, füllen nur Lücken."""
+    global _ERG
+    if _ERG is None:
+        _ERG = (lade("data/europa-ergaenzung.json") or {}).get("firmen") or {}
+    return _ERG
+
+
 def firmen_daten(s, sym):
+    """Zusammengeführte Jahreszahlen, Größenordnung geprüft, Dividende in Berichtswährung."""
+    f = _firmen_daten(s, sym)
+    if f and f.get("k"):
+        f = json.loads(json.dumps(f))      # Sammeldatei nicht verändern
+        for k, reihe in (_ergaenzung().get(sym.upper()) or {}).items():
+            f["k"][k] = zusammen(f["k"].get(k, []), reihe)
+        skala_pruefung.pruefe(f, sym.upper())
+        f = skala_pruefung.dividende_umrechnen(f)
+        skala_pruefung.reste_umrechnen(f)
+        f.pop("pruefhinweise", None)
+    return f
+
+
+def _firmen_daten(s, sym):
     t = sym.upper()
     o = sec_fuer(s, sym)
     if t in vorrang_liste():
         # Gezielter Vorrang (CAC 40, 2026-12-10; Asien 0019.HK, 2026-12-11): eigene
         # Firmendatei (data/de/firma oder data/asien/firma) gewinnt je Geschäftsjahr,
         # die Sammeldatei füllt nur fehlende Jahre/Reihen (zusammen()).
-        f = lade(f"data/de/firma/{t}.json") or lade(f"data/asien/firma/{t}.json")
+        f = skala_pruefung.dividende_umrechnen(lade(f"data/de/firma/{t}.json") or lade(f"data/asien/firma/{t}.json"))
         if f:
             if o is None:
                 return f
@@ -125,7 +154,7 @@ def firmen_daten(s, sym):
         # Datei fehlt: unten weiter wie bisher (bisherige Anzeige bleibt).
     if o is not None and not str(o.get("quelle") or "").startswith("boerse.de"):
         return o
-    f = einzeldatei(sym)
+    f = skala_pruefung.dividende_umrechnen(einzeldatei(sym))
     if not f:
         return o
     if o is None:
@@ -178,7 +207,7 @@ def ansicht_html(sym, stand, tiefe=2):
             '<section id="hub" class="fa-view" aria-label="Aktienansicht"></section><p id="msg" role="status"></p>'
             '<script>window.FA_ROOT="' + wurzel + '";</script>'
             '<script src="' + wurzel + 'assets/logos.js"></script>'
-            '<script src="' + wurzel + 'assets/firma-ansicht.js?v=20261219d"></script>'
+            '<script src="' + wurzel + 'assets/firma-ansicht.js?v=20261231a"></script>'
             '<script src="' + wurzel + 'assets/firma-story.js?v=20261211a"></script>'
             '<script>fetch("' + wurzel + 'data/firma-ansicht/' + schluessel(sym) + '.json?v=' + cache + '")'
             '.then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>faStart(' + json.dumps(sym.upper()) + ',d))'
