@@ -1,12 +1,12 @@
-# ESEF-Jahreszahlen: ganzes Europa-Universum (Stand 2026-12-30)
+# ESEF-Jahreszahlen: ganzes Europa-Universum (Stand 2026-12-31)
 
 Quelle: filings.xbrl.org (eingereichte ESEF-Jahresfinanzberichte). Maschinell ausgelesen, ungeprüft (human_review: pending).
 
 - Emittenten in der Auswahl (LEI, Sitz EU/EWR/GB, aktive Notierung, deutscher Kurs, nicht schon über SEC/feste Liste): **2924**
-- davon geprüft: **2923**, offen: **1**
+- davon geprüft: **2924**, offen: **0**
 - mit ESEF-Berichten: **1610**
 - im Hub (Börsenwert ab 1 Mrd. EUR): **457**; darunter: **1035**, ohne Aktienzahl: **116** (nicht angezeigt, Nachprüfung alle 90 Tage)
-- in diesem Lauf: 5 Emittenten abgerufen, 0 neue Berichte, 3 Fehler
+- in diesem Lauf: 9 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
 
 ESEF gibt es erst ab Geschäftsjahr 2020 (teils 2021); ältere Jahre stehen nur in PDF-Berichten.
 
@@ -27,9 +27,3 @@ ESEF gibt es erst ab Geschäftsjahr 2020 (teils 2021); ältere Jahre stehen nur 
 | 2022–2025 | 6 |
 | 2021–2023 | 5 |
 | 2019–2020 | 5 |
-
-## Fehler (nächster Lauf versucht es erneut)
-
-- 81560053127F1B1A4D17: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
-- 0O4KBQCJZX82UKGCBV73: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
-- 213800ZA6TW45NM9YY31: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
