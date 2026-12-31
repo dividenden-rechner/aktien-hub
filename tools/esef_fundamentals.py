@@ -11,6 +11,7 @@ Schreibt data/esef/fundamentals.json, data/esef/speicher.json und data/esef-abde
 import datetime, difflib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
+import je_aktie_pruefung  # noqa: E402
 from sec_fundamentals import K_IFRS  # gleiche IFRS-Namen wie bei den 20-F-Firmen
 
 UA = {"User-Agent": "dividenden-rechner.de Datensammlung (https://www.dividenden-rechner.de/impressum/)"}
@@ -429,7 +430,7 @@ def luecken_aus_gezahlt(dps, dg, av, enden):
     return out
 
 
-def firma_bauen(name, rname, lei, isin, land, sektor, bs):
+def firma_bauen(name, rname, lei, isin, land, sektor, bs, kuerzel=None):
     """Alle Berichte eines Rechtstraegers (aelteste zuerst) -> Firmeneintrag im fundamentals-Format, oder (None, Grund)."""
     bs = sorted(bs, key=lambda b: b["ende"])
     if not bs:
@@ -498,6 +499,7 @@ def firma_bauen(name, rname, lei, isin, land, sektor, bs):
             ends = sorted(r)[-JAHRE:]
             if ends:
                 fa["k"][k] = [[e, r[e]] for e in ends]
+    je_aktie_pruefung.pruefe(fa, kuerzel)   # Cent statt Euro u. Ä. (gemeinsame Regel, auch fuer das Universum)
     kern = ["umsatz", "gewinn", "eps_verw", "dividende_je_aktie", "operativer_cf", "capex", "eigenkapital"]
     da = [k for k in kern if k in fa["k"] and fa["k"][k][-1][0] >= gj or
           (k == "eps_verw" and "eps_ber" in fa["k"]) or (k == "dividende_je_aktie" and "dividende_je_aktie_ber" in fa["k"])]
@@ -566,7 +568,7 @@ def main():
             zeilen.append(f"| {t} | {name} | – | {'nicht gefunden' if t in sp['lei'] else 'noch nicht geprüft'} | | | |"); continue
         lei, rname = info
         bs = sorted((b for b in sp["berichte"].values() if b["lei"] == lei), key=lambda b: b["ende"])
-        fa, info = firma_bauen(name, rname, lei, sp["isin"].get(t), land, sektor, bs)
+        fa, info = firma_bauen(name, rname, lei, sp["isin"].get(t), land, sektor, bs, t)
         if not fa:
             zeilen.append(f"| {t} | {name} | {rname} | {info} | | | |"); continue
         firmen[t] = fa

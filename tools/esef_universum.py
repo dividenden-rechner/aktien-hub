@@ -178,7 +178,7 @@ def plausibel(fa):
         else:
             k.pop(ersatz, None)
     if hin:
-        fa["pruefhinweise"] = hin
+        fa["pruefhinweise"] = (fa.get("pruefhinweise") or []) + hin
     return fa
 
 
@@ -202,7 +202,7 @@ def bauen(firmen, kurse, min_bw):
         if not sp or not sp.get("berichte"):
             continue
         bs = [{"lei": f["lei"], "ende": b["ende"], "roh": b["roh"]} for b in sp["berichte"].values()]
-        fa, info = ef.firma_bauen(f["name"], sp.get("name") or f["name"], f["lei"], f["isin"], f["land"], "", bs)
+        fa, info = ef.firma_bauen(f["name"], sp.get("name") or f["name"], f["lei"], f["isin"], f["land"], "", bs, f["kuerzel"])
         if not fa:
             zeilen.append((f, None, info))
             continue
