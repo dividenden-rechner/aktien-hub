@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-30)
+# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-31)
 
 453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **365**.
 
@@ -35,7 +35,7 @@
 | G.MI | Generali | ASSICURAZIONI GENERALI SOCIETA' PER AZIONI | 2020–2025 (EUR) | 4/7 | ja | umsatz, dividende_je_aktie, capex |
 | UCG.MI | UniCredit | UNICREDIT, SOCIETA' PER AZIONI | 2020–2024 (EUR) | 5/7 | ja | umsatz, eigenkapital |
 | SRG.MI | Snam | SNAM S.P.A. | 2020–2024 (EUR) | 7/7 | ja | – |
-| TRN.MI | Terna | "TERNA - RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI" (IN FORMA ABBREVIATA "TERNA S.P.A.") | 2020–2024 (EUR) | 7/7 | ja | – |
+| TRN.MI | Terna | "TERNA - RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI" (IN FORMA ABBREVIATA "TERNA S.P.A.") | 2020–2024 (EUR) | 6/7 | ja | dividende_je_aktie |
 | RACE.MI | Ferrari | FERRARI N.V. | 2019–2025 (EUR) | 7/7 | ja | – |
 | PST.MI | Poste Italiane | POSTE ITALIANE - SOCIETA' PER AZIONI | 2020–2024 (EUR) | 6/7 | ja | umsatz |
 | IBE.MC | Iberdrola | IBERDROLA SA | 2019–2025 (EUR) | 6/7 | ja | eps_verw |
