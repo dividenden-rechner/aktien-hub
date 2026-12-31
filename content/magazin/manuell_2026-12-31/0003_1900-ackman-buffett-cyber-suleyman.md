@@ -13,6 +13,11 @@ foto_fokus: "Cybersecurity Hacker Computer Nacht Server"
 foto_branche: "Technologie"
 story_kopf: "Ackman warnt vor der Cyber-Welle"
 story_text: "Bill Ackman hat am 30. Dezember zu einer Reaktion auf Stufe DEFCON 1 gegen KI-gestützte Cyberangriffe aufgerufen. Autonome KI-Agenten könnten selbst kleinen Kriminellen die Fähigkeiten von Staaten in die Hand geben.\nZugleich sagt Microsofts KI-Chef Mustafa Suleyman für 2027 einen schweren Angriff auf kritische Infrastruktur voraus. Pershing Square hat laut Ackman eine kleine Absicherung gegen Cyberrisiken, nennt aber keine Aktie.\nAckman will aus Pershing Square das neue Berkshire Hathaway machen, erlebt aber sein schwächstes Jahr seit 2016. Der Fonds liegt etwa 11 Prozent im Minus."
+image: https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8ZGFyayUyMHNlcnZlciUyMHJvb20lMjBibHVlJTIwbGVkJTIwbGlnaHRzfGVufDF8MHx8fDE3OTg3MzkyMDJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: a rack of electronic equipment in a dark room"
+image_credit: "Foto: Tyler auf Unsplash"
+image_source: https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@tylergm?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Es gibt Sätze, die man bei einem Hedgefonds-Manager selten liest. „DEFCON 1“ gehört dazu, die höchste Alarmstufe des US-Militärs. Bill Ackman, Gründer von Pershing Square, benutzte sie am 30. Dezember auf X und rief Sicherheitschefs von Unternehmen weltweit dazu auf, neue Bedrohungen und wirksame Gegenmittel öffentlich zu teilen. Seine Sorge: Autonome KI-Agenten könnten selbst vergleichsweise schlecht ausgestatteten Kriminellen die Fähigkeiten eines Staates in die Hand geben. Dieselbe Warnung kam am selben Tag aus einer ganz anderen Ecke.
 
