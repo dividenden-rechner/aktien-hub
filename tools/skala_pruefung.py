@@ -98,11 +98,14 @@ def _alle_jahre(fa, kuerzel):
     if not kurs or any(not v or v <= 0 for v in letzt.values()):
         return []
     a, eps, ek, gw = (letzt[f] for f in ("aktien_verw", "eps_verw", "eigenkapital", "gewinn"))
+    alle = [v for _, v in k["aktien_verw"] if v and v > 0]
+    if max(alle) / min(alle) > 30:
+        return []             # Jahre uneinheitlich: Sache von _aktien
     q = _potenz(a, gw / eps, .35)
     if q in (1e3, 1e6) and kurs * a / ek < .01:      # nur die Aktienzahl in Tausend/Millionen, Gewinn je Aktie stimmt
         k["aktien_verw"] = [[e, round(v * q) if v else v] for e, v in k["aktien_verw"]]
         return [f"Aktienzahl in allen Jahren in anderer Einheit (Faktor {q:g}), angeglichen (Gegenprobe Kurs und Gewinn je Aktie)"]
-    if abs(math.log(a * eps / gw)) > .3 or min(v for _, v in k["aktien_verw"] if v) * 30 < a:
+    if abs(math.log(a * eps / gw)) > .3:
         return []
     kgv, kbv = kurs / eps, kurs * a / ek
     for f in (100, 1000, .01, .001):
