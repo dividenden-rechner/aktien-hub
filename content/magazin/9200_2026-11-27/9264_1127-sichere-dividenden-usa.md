@@ -1,8 +1,8 @@
 ---
 title: "Sichere Dividenden USA: Aktien mit viel Luft beim Cashflow"
 description: "Sichere Dividenden USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-30 09:00
-updated: 2026-12-30
+date: 2026-12-31 09:00
+updated: 2026-12-31
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/empire-state-building-in-new-york-GMTx
 image_artist_url: https://unsplash.com/@toddquackenbush?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 30.12.2026.
+Stand: 31.12.2026.
 
 Eine sichere Dividende erkennt man am Spielraum. Diese Liste zeigt Aktien aus den USA, die nur einen kleinen Teil ihres freien Cashflows ausschütten.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem Anteil der Ausschüttung am freien Cashflow 
 
 | Firma | Deckung | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/met.png" alt="" width="30" height="30" loading="lazy" data-sym="MET" data-ph="M"></span> [MetLife](/aktien-hub/metlife/) | 9 % | 2,5 % | -6,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/met.png" alt="" width="30" height="30" loading="lazy" data-sym="MET" data-ph="M"></span> [MetLife](/aktien-hub/metlife/) | 9 % | 2,5 % | -6,0 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/pfg.png" alt="" width="30" height="30" loading="lazy" data-sym="PFG" data-ph="P"></span> [Principal Financial](/aktien-hub/principal-financial-group/) | 16 % | 3,3 % | -8,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/exe.png" alt="" width="30" height="30" loading="lazy" data-sym="EXE" data-ph="E"></span> [Expand Energy](/aktien-hub/expand-energy/) | 21 % | 3,8 % | -0,8 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/cvs.png" alt="" width="30" height="30" loading="lazy" data-sym="CVS" data-ph="C"></span> [CVS HEALTH](/aktien-hub/cvs-health/) | 22 % | 3,3 % | -1,1 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/cmcsa.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 24 % | 4,8 % | +8,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/omc.png" alt="" width="30" height="30" loading="lazy" data-sym="OMC" data-ph="O"></span> [Omnicom](/aktien-hub/omnicom-group/) | 29 % | 3,5 % | +2,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/HAS.png" alt="" width="30" height="30" loading="lazy" data-sym="HAS" data-ph="H"></span> [Hasbro](/aktien-hub/hasbro/) | 32 % | 2,6 % | +2,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hpq.png" alt="" width="30" height="30" loading="lazy" data-sym="HPQ" data-ph="H"></span> [HP](/aktien-hub/hp/) | 34 % | 3,7 % | +2,2 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 37 % | 2,6 % | +3,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/LVS.png" alt="" width="30" height="30" loading="lazy" data-sym="LVS" data-ph="L"></span> [LAS Vegas Sands](/aktien-hub/las-vegas-sands/) | 37 % | 3,1 % | -8,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/exe.png" alt="" width="30" height="30" loading="lazy" data-sym="EXE" data-ph="E"></span> [Expand Energy](/aktien-hub/expand-energy/) | 21 % | 3,8 % | -2,7 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/cvs.png" alt="" width="30" height="30" loading="lazy" data-sym="CVS" data-ph="C"></span> [CVS HEALTH](/aktien-hub/cvs-health/) | 22 % | 3,3 % | -0,4 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/cmcsa.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 24 % | 4,8 % | +8,3 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/omc.png" alt="" width="30" height="30" loading="lazy" data-sym="OMC" data-ph="O"></span> [Omnicom](/aktien-hub/omnicom-group/) | 29 % | 3,5 % | +1,6 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/HAS.png" alt="" width="30" height="30" loading="lazy" data-sym="HAS" data-ph="H"></span> [Hasbro](/aktien-hub/hasbro/) | 32 % | 2,6 % | +0,8 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hpq.png" alt="" width="30" height="30" loading="lazy" data-sym="HPQ" data-ph="H"></span> [HP](/aktien-hub/hp/) | 34 % | 3,7 % | +4,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 37 % | 2,6 % | +3,3 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/LVS.png" alt="" width="30" height="30" loading="lazy" data-sym="LVS" data-ph="L"></span> [LAS Vegas Sands](/aktien-hub/las-vegas-sands/) | 37 % | 3,2 % | -8,6 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -62,7 +62,7 @@ Expand Energy ist der größte Erdgasproduzent der USA und entstand aus der Fusi
 
 ### 4. CVS HEALTH
 
-CVS Health betreibt Apotheken, die Krankenversicherung Aetna und einen Medikamenteneinkauf für Versicherer. Mit einer Cashflow-Deckung von 22 % bleibt viel Spielraum für Investitionen und Erhöhungen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,4 %, der Gewinn schrumpfte um 24,4 % und die Dividende wuchs um 5,9 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,8 % und beim Gewinn ein Minus von 61,7 %. Die Hub-Kennzahlen: KGV 9,3, Rendite 3,3 %, Börsenwert 95,4 Mrd. €.
+CVS Health betreibt Apotheken, die Krankenversicherung Aetna und einen Medikamenteneinkauf für Versicherer. Mit einer Cashflow-Deckung von 22 % bleibt viel Spielraum für Investitionen und Erhöhungen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,4 %, der Gewinn schrumpfte um 24,4 % und die Dividende wuchs um 5,9 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,8 % und beim Gewinn ein Minus von 61,7 %. Die Hub-Kennzahlen: KGV 9,4, Rendite 3,3 %, Börsenwert 96,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/cvs-health/" title="Kennzahlen und Charts zu CVS HEALTH"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/cvs-health/" title="Dividendenhistorie von CVS HEALTH"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/cvs-health-q3-2026-aufspaltung-prognose/" title="CVS Health: Starke Zahlen, höhere Prognose, und plötzlich soll der Konzern geteilt werden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -80,25 +80,25 @@ Omnicom ist eine der größten Werbeagenturgruppen der Welt mit Marken wie BBDO 
 
 ### 7. Hasbro
 
-Hasbro stellt Spielzeug und Spiele her, mit Marken wie Monopoly, Transformers und Magic: The Gathering. Vom freien Cashflow gehen lediglich 32 % an die Aktionäre, bei 2,6 % Rendite. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 0,4 % und die Dividende wuchs um 0,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 13,1 %. Im Aktien-Hub stehen KGV 16,1, Rendite 2,6 %, Börsenwert 14,3 Mrd. €.
+Hasbro stellt Spielzeug und Spiele her, mit Marken wie Monopoly, Transformers und Magic: The Gathering. Vom freien Cashflow gehen lediglich 32 % an die Aktionäre, bei 2,6 % Rendite. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 0,4 % und die Dividende wuchs um 0,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 13,1 %. Im Aktien-Hub stehen KGV 15,9, Rendite 2,6 %, Börsenwert 14,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/hasbro/" title="Kennzahlen und Charts zu Hasbro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/hasbro/" title="Dividendenhistorie von Hasbro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. HP
 
-HP verkauft PCs, Laptops und Drucker samt Tinte und Toner. Vom freien Cashflow gehen lediglich 34 % an die Aktionäre, bei 3,7 % Rendite. Im Geschäftsjahr 2026 stieg der Umsatz um 9,5 %, der Gewinn sank um 4,1 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 0,9 %, der Gewinn schrumpfte um 18,0 % und die Dividende wuchs um 9,0 % pro Jahr. Im Aktien-Hub stehen KGV 12,3, Rendite 3,7 %, Börsenwert 27,9 Mrd. €.
+HP verkauft PCs, Laptops und Drucker samt Tinte und Toner. Vom freien Cashflow gehen lediglich 34 % an die Aktionäre, bei 3,7 % Rendite. Im Geschäftsjahr 2026 stieg der Umsatz um 9,5 %, der Gewinn sank um 4,1 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 0,9 %, der Gewinn schrumpfte um 18,0 % und die Dividende wuchs um 9,0 % pro Jahr. Im Aktien-Hub stehen KGV 12,5, Rendite 3,7 %, Börsenwert 28,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/hp/" title="Kennzahlen und Charts zu HP"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/hp/" title="Dividendenhistorie von HP"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/hp-inc-george-davis-verwaltungsrat/" title="HP Inc. ernennt George Davis in den Verwaltungsrat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 9. UnitedHealth
 
-UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. Mit einer Cashflow-Deckung von 37 % bleibt viel Spielraum für Investitionen und Erhöhungen. Im Geschäftsjahr 2025 lag der Umsatz 11,8 % über und der Gewinn 16,3 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,7 %, der Gewinn schrumpfte um 4,8 % und die Dividende wuchs um 12,6 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 20,2, Rendite 2,6 %, Börsenwert 302,3 Mrd. €.
+UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. Mit einer Cashflow-Deckung von 37 % bleibt viel Spielraum für Investitionen und Erhöhungen. Im Geschäftsjahr 2025 lag der Umsatz 11,8 % über und der Gewinn 16,3 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,7 %, der Gewinn schrumpfte um 4,8 % und die Dividende wuchs um 12,6 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 20,2, Rendite 2,6 %, Börsenwert 303,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/unitedhealth-group/" title="Kennzahlen und Charts zu UnitedHealth"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/unitedhealth-group/" title="Dividendenhistorie von UnitedHealth"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/unitedhealth-prognose-2027/" title="UnitedHealth plant 2027 mit mehr Gewinn bei kaum wachsendem Umsatz: Die Sanierung trägt, die Aktie bleibt unter Druck"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 10. LAS Vegas Sands
 
-Las Vegas Sands betreibt Casino-Resorts in Macau und Singapur, nach dem Verkauf der Häuser in Las Vegas. Die Ausschüttung beansprucht nur 37 % des freien Cashflows, die Rendite beträgt 3,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 34,7 % und die Dividende schrumpfte um 19,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 15,2 %, der Gewinn stieg um 12,5 %. Im Aktien-Hub stehen KGV 14,9, Rendite 3,1 %, Börsenwert 23,7 Mrd. €.
+Las Vegas Sands betreibt Casino-Resorts in Macau und Singapur, nach dem Verkauf der Häuser in Las Vegas. Die Ausschüttung beansprucht nur 37 % des freien Cashflows, die Rendite beträgt 3,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 34,7 % und die Dividende schrumpfte um 19,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 15,2 %, der Gewinn stieg um 12,5 %. Im Aktien-Hub stehen KGV 14,9, Rendite 3,2 %, Börsenwert 23,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/las-vegas-sands/" title="Kennzahlen und Charts zu LAS Vegas Sands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/las-vegas-sands/" title="Dividendenhistorie von LAS Vegas Sands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Spanien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Spanien: Die Top 8 aus Spanien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-30 09:00
-updated: 2026-12-30
+date: 2026-12-31 09:00
+updated: 2026-12-31
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/metropolis-building-and-gran-via-madri
 image_artist_url: https://unsplash.com/@florianwehde?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 30.12.2026.
+Stand: 31.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Spanien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -26,23 +26,23 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/TEF.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="TEF.MC" data-ph="T"></span> [Telefónica](/aktien-hub/telefnica/) | 9,4 % | – | +7,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SAB.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="SAB.MC" data-ph="B"></span> [Banco DE Sabadell](/aktien-hub/banco-de-sabadell-s-a/) | 7,3 % | 99 % | -3,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/5CI.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="5CI.DE" data-ph="L"></span> [Logista Integral](/aktien-hub/logista-integral/) | 5,6 % | 60 % | -2,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/RED.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="RED.MC" data-ph="R"></span> [Redeia](/aktien-hub/redeia/) | 4,7 % | – | -0,2 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/ES0122060314.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0122060314" data-ph="F"></span> [Fomento DE Construcciones Y Contratas](/aktien-hub/fomento-de-construcciones-y-contratas-s-a/) | 4,5 % | 27 % | +1,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/AENA.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AENA.MC" data-ph="A"></span> [Aena](/aktien-hub/aena/) | 3,5 % | 72 % | -0,2 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/4F1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="4F1.DE" data-ph="F"></span> [Fluidra](/aktien-hub/fluidra-s-a/) | 3,5 % | 39 % | +0,3 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 3,3 % | 30 % | -1,8 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/TEF.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="TEF.MC" data-ph="T"></span> [Telefónica](/aktien-hub/telefnica/) | 9,3 % | – | +8,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/SAB.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="SAB.MC" data-ph="B"></span> [Banco DE Sabadell](/aktien-hub/banco-de-sabadell-s-a/) | 7,3 % | 99 % | -3,5 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/5CI.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="5CI.DE" data-ph="L"></span> [Logista Integral](/aktien-hub/logista-integral/) | 5,6 % | 60 % | -1,8 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/RED.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="RED.MC" data-ph="R"></span> [Redeia](/aktien-hub/redeia/) | 4,7 % | – | -1,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/ES0122060314.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0122060314" data-ph="F"></span> [Fomento DE Construcciones Y Contratas](/aktien-hub/fomento-de-construcciones-y-contratas-s-a/) | 4,5 % | 27 % | +2,8 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/AENA.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AENA.MC" data-ph="A"></span> [Aena](/aktien-hub/aena/) | 3,5 % | 72 % | -0,8 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/4F1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="4F1.DE" data-ph="F"></span> [Fluidra](/aktien-hub/fluidra-s-a/) | 3,5 % | 39 % | -0,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 3,3 % | 30 % | -1,7 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Telefónica
 
-Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Anleger erhalten aktuell 9,4 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,5 %.
+Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Anleger erhalten aktuell 9,3 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,5 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/telefnica/" title="Kennzahlen und Charts zu Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/telefnica/" title="Dividendenhistorie von Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

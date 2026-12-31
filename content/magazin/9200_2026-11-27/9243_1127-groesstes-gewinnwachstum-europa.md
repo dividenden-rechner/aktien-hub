@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum Europa: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-30 09:00
-updated: 2026-12-30
+date: 2026-12-31 09:00
+updated: 2026-12-31
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-group-of-tall-buildings-Q5XGxZoeDZk?
 image_artist_url: https://unsplash.com/@liviamiron?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 30.12.2026.
+Stand: 31.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus Europa mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 | Firma | Gewinn 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/VOE.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="VOE.VI" data-ph="V"></span> [voestalpine](/aktien-hub/voestalpine/) | 58,8 % | 2,1 % | +3,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/BBY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BBY.L" data-ph="B"></span> [Balfour Beatty](/aktien-hub/balfour-beatty/) | 54,4 % | 1,4 % | +6,4 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/ES0180907000.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0180907000" data-ph="U"></span> [Unicaja Banco](/aktien-hub/unicaja-banco/) | 52,0 % | 2,1 % | -4,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 51,8 % | 3,3 % | -1,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/MTX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MTX.DE" data-ph="M"></span> [MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | 48,9 % | 1,1 % | -7,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 47,7 % | 1,5 % | -1,3 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/SGO.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="SGO.PA" data-ph="C"></span> [Compagnie de Saint-Gobain](/aktien-hub/saint-gobain/) | 44,6 % | 3,1 % | -2,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/MOWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="MOWI.OL" data-ph="M"></span> [Mowi](/aktien-hub/mowi/) | 43,6 % | 2,7 % | +0,0 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/VOE.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="VOE.VI" data-ph="V"></span> [voestalpine](/aktien-hub/voestalpine/) | 58,8 % | 2,1 % | +4,3 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/BBY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BBY.L" data-ph="B"></span> [Balfour Beatty](/aktien-hub/balfour-beatty/) | 54,4 % | 1,4 % | +8,3 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/ES0180907000.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0180907000" data-ph="U"></span> [Unicaja Banco](/aktien-hub/unicaja-banco/) | 52,0 % | 2,1 % | -4,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 51,8 % | 3,3 % | -1,7 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/MTX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MTX.DE" data-ph="M"></span> [MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | 48,9 % | 1,1 % | -8,1 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 47,7 % | 1,4 % | +1,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/SGO.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="SGO.PA" data-ph="C"></span> [Compagnie de Saint-Gobain](/aktien-hub/saint-gobain/) | 44,6 % | 3,1 % | -1,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/MOWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="MOWI.OL" data-ph="M"></span> [Mowi](/aktien-hub/mowi/) | 43,6 % | 2,7 % | -0,5 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hub/QIA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="QIA.DE" data-ph="Q"></span> [Qiagen](/aktien-hub/qiagen-n-v/) | 42,8 % | 0,5 % | +1,1 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/SAAB-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SAAB-B.ST" data-ph="S"></span> [SAAB](/aktien-hub/saab-aktiebolag/) | 42,5 % | 0,3 % | +19,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/SAAB-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SAAB-B.ST" data-ph="S"></span> [SAAB](/aktien-hub/saab-aktiebolag/) | 42,5 % | 0,3 % | +18,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -50,7 +50,7 @@ voestalpine stellt Spezialstahl und Weiterverarbeitung für Auto, Bahn und Luftf
 
 ### 2. Balfour Beatty
 
-Balfour Beatty ist ein börsennotierter Konzern aus Großbritannien. Das Gewinnwachstum von 54,4 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,3 % und die Dividende wuchs um 56,3 % pro Jahr. Balfour Beatty steigerte im Geschäftsjahr 2025 den Umsatz um 15,2 % und den Gewinn um 47,8 %. Zur Bewertung: KGV 18,4, Rendite 1,4 %, Börsenwert 5,8 Mrd. €.
+Balfour Beatty ist ein börsennotierter Konzern aus Großbritannien. Das Gewinnwachstum von 54,4 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,3 % und die Dividende wuchs um 56,3 % pro Jahr. Balfour Beatty steigerte im Geschäftsjahr 2025 den Umsatz um 15,2 % und den Gewinn um 47,8 %. Zur Bewertung: KGV 18,7, Rendite 1,4 %, Börsenwert 5,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/balfour-beatty/" title="Kennzahlen und Charts zu Balfour Beatty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
@@ -62,31 +62,31 @@ Unicaja ist eine spanische Regionalbank mit Schwerpunkt Andalusien. Das Geschäf
 
 ### 4. Banco Bilbao Vizcaya Argentaria
 
-Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Der Gewinn wuchs über fünf Jahre im Schnitt um 51,8 % pro Jahr. Im Aktien-Hub stehen KGV 12,0, Rendite 3,3 %, Börsenwert 125,8 Mrd. €.
+Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Der Gewinn wuchs über fünf Jahre im Schnitt um 51,8 % pro Jahr. Im Aktien-Hub stehen KGV 12,0, Rendite 3,3 %, Börsenwert 126,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/" title="Kennzahlen und Charts zu Banco Bilbao Vizcaya Argentaria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-bilbao-vizcaya-argentaria-s-a/" title="Dividendenhistorie von Banco Bilbao Vizcaya Argentaria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/bbva-kapitalherabsetzung-dezember-2026/" title="Banco Bilbao Vizcaya Argentaria, S.A. zieht 40,2 Millionen eigene Aktien ein"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 5. MTU Aero Engines
 
-MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militärjets. Jährlich 48,9 % mehr Gewinn über fünf Jahre bringen MTU Aero Engines auf diesen Platz. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 17,1 % und die Dividende wuchs um 23,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 18,2 % und beim Gewinn ein Plus von 60,5 %. Die Hub-Kennzahlen: KGV 17,3, Rendite 1,1 %, Börsenwert 17,6 Mrd. €.
+MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militärjets. Jährlich 48,9 % mehr Gewinn über fünf Jahre bringen MTU Aero Engines auf diesen Platz. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 17,1 % und die Dividende wuchs um 23,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 18,2 % und beim Gewinn ein Plus von 60,5 %. Die Hub-Kennzahlen: KGV 17,3, Rendite 1,1 %, Börsenwert 17,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/mtu-aero-engines/" title="Kennzahlen und Charts zu MTU Aero Engines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mtu-aero-engines/" title="Dividendenhistorie von MTU Aero Engines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/mtu-melrose-gegengebot-bain-advent/" title="MTU erwägt ein Gegengebot für Melrose, und Anleger schicken die Aktie um sieben Prozent nach unten"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 6. Standard Chartered
 
-Standard Chartered ist eine britische Bank mit Schwerpunkt auf Asien, Afrika und Nahost. Das Geschäft umfasst Firmenkunden, Handel und Privatkunden. Jährlich 47,7 % mehr Gewinn über fünf Jahre bringen Standard Chartered auf diesen Platz. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 38,2 % pro Jahr. Die Hub-Kennzahlen: KGV 12,8, Rendite 1,5 %, Börsenwert 60,9 Mrd. €.
+Standard Chartered ist eine britische Bank mit Schwerpunkt auf Asien, Afrika und Nahost. Das Geschäft umfasst Firmenkunden, Handel und Privatkunden. Jährlich 47,7 % mehr Gewinn über fünf Jahre bringen Standard Chartered auf diesen Platz. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 38,2 % pro Jahr. Die Hub-Kennzahlen: KGV 13,1, Rendite 1,4 %, Börsenwert 62,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/standard-chartered/" title="Kennzahlen und Charts zu Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/standard-chartered/" title="Dividendenhistorie von Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Compagnie de Saint-Gobain
 
-Saint-Gobain stellt Baustoffe wie Glas, Dämmung, Gips und Mörtel her und beliefert Bau und Industrie. Das Gewinnwachstum von 44,6 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,0 % und die Dividende wuchs um 11,6 % jährlich. Im Geschäftsjahr 2025 sank der Umsatz um 0,2 %, der Gewinn stieg um 1,4 %. Zur Bewertung: KGV 12,6, Rendite 3,1 %, Börsenwert 36,1 Mrd. €.
+Saint-Gobain stellt Baustoffe wie Glas, Dämmung, Gips und Mörtel her und beliefert Bau und Industrie. Das Gewinnwachstum von 44,6 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,0 % und die Dividende wuchs um 11,6 % jährlich. Im Geschäftsjahr 2025 sank der Umsatz um 0,2 %, der Gewinn stieg um 1,4 %. Zur Bewertung: KGV 12,7, Rendite 3,1 %, Börsenwert 36,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/saint-gobain/" title="Kennzahlen und Charts zu Compagnie de Saint-Gobain"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/saint-gobain/" title="Dividendenhistorie von Compagnie de Saint-Gobain"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Mowi
 
-Mowi ist der weltgrößte Lachszüchter mit Zuchtbetrieben in Norwegen, Chile und Kanada. Jährlich 43,6 % mehr Gewinn über fünf Jahre bringen Mowi auf diesen Platz. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,8 % und die Dividende wuchs um 17,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,2 %, der Gewinn stieg um 53,2 %. Im Aktien-Hub stehen KGV 15,4, Rendite 2,7 %, Börsenwert 11,0 Mrd. €.
+Mowi ist der weltgrößte Lachszüchter mit Zuchtbetrieben in Norwegen, Chile und Kanada. Jährlich 43,6 % mehr Gewinn über fünf Jahre bringen Mowi auf diesen Platz. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,8 % und die Dividende wuchs um 17,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,2 %, der Gewinn stieg um 53,2 %. Im Aktien-Hub stehen KGV 15,3, Rendite 2,7 %, Börsenwert 11,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/mowi/" title="Kennzahlen und Charts zu Mowi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mowi/" title="Dividendenhistorie von Mowi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Qiagen stellt Testsysteme für Labore und Diagnostik her, etwa für Krebs und In
 
 ### 10. SAAB
 
-Saab baut Kampfflugzeuge wie den Gripen, U-Boote und Radarsysteme. Der Gewinn wuchs über fünf Jahre im Schnitt um 42,5 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,4 % und die Dividende schrumpfte um 15,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 24,1 % und beim Gewinn ein Plus von 51,4 %. Die Hub-Kennzahlen: KGV 65,4, Rendite 0,3 %, Börsenwert 36,8 Mrd. €.
+Saab baut Kampfflugzeuge wie den Gripen, U-Boote und Radarsysteme. Der Gewinn wuchs über fünf Jahre im Schnitt um 42,5 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,4 % und die Dividende schrumpfte um 15,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 24,1 % und beim Gewinn ein Plus von 51,4 %. Die Hub-Kennzahlen: KGV 65,3, Rendite 0,3 %, Börsenwert 36,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/saab-aktiebolag/" title="Kennzahlen und Charts zu SAAB"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/saab-aktiebolag/" title="Dividendenhistorie von SAAB"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

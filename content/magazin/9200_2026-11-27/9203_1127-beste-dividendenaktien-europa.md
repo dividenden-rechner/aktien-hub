@@ -1,8 +1,8 @@
 ---
 title: "Beste Dividendenaktien Europa: Die Top 10 für 2026"
 description: "Beste Dividendenaktien Europa: Die Top 9 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-30 09:00
-updated: 2026-12-30
+date: 2026-12-31 09:00
+updated: 2026-12-31
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Frankfurt_Skyline_2022.jpg
 image_artist_url: 
 ---
 
-Stand: 30.12.2026.
+Stand: 31.12.2026.
 
 Wer Dividendenaktien aus Europa sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur große, bekannte Firmen auf, die ihre Dividende seit mindestens zehn Jahren jedes Jahr erhöht und nie gekürzt haben. Die Ausschüttung muss zu höchstens 80 Prozent aus dem freien Cashflow kommen, und Umsatz und Gewinn müssen wachsen, damit die Dividende auch künftig steigen kann. Danach ordnet die Liste nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum.
 
@@ -26,18 +26,18 @@ Aufnahmekriterien: keine Kürzung der Dividende, eine Dividendenserie von mindes
 
 | Firma | Rendite | Ausschüttung (FCF) | Serie | Gewinn 5 J. p. a. | 30 Tage* |
 |---|---|---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/PUB.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="PUB.PA" data-ph="P"></span> [Publicis Groupe](/aktien-hub/publicis/) | 3,5 % | 35 % | 6 Jahre | 23,5 % | +3,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/BVI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="BVI.PA" data-ph="B"></span> [Bureau Veritas](/aktien-hub/bureau-veritas/) | 2,8 % | 47 % | 6 Jahre | 36,2 % | +2,1 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/acn.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | 3,0 % | 39 % | 10+ Jahre | 7,2 % | -3,5 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 3,4 % | 30 % | 5 Jahre | 18,2 % | +7,6 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/FPE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="FPE3.DE" data-ph="F"></span> [Fuchs](/aktien-hub/fuchs/) | 3,2 % | 51 % | 10+ Jahre | 6,8 % | +1,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/METSO.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="METSO.HE" data-ph="M"></span> [Metso OYJ](/aktien-hub/metso/) | 2,6 % | 50 % | 5 Jahre | 25,1 % | +4,0 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | 3,0 % | 52 % | 49 Jahre | 5,9 % | +1,3 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/nvs.png" alt="" width="30" height="30" loading="lazy" data-sym="NVS" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 2,6 % | 44 % | 6 Jahre | 11,6 % | +1,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/AXFO.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="AXFO.ST" data-ph="A"></span> [Axfood](/aktien-hub/axfood/) | 3,2 % | 36 % | 5 Jahre | 4,2 % | -2,1 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/PUB.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="PUB.PA" data-ph="P"></span> [Publicis Groupe](/aktien-hub/publicis/) | 3,5 % | 35 % | 6 Jahre | 23,5 % | +3,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/BVI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="BVI.PA" data-ph="B"></span> [Bureau Veritas](/aktien-hub/bureau-veritas/) | 2,8 % | 47 % | 6 Jahre | 36,2 % | +2,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/acn.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | 3,0 % | 39 % | 10+ Jahre | 7,2 % | -3,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 3,4 % | 30 % | 5 Jahre | 18,2 % | +7,8 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/FPE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="FPE3.DE" data-ph="F"></span> [Fuchs](/aktien-hub/fuchs/) | 3,2 % | 51 % | 10+ Jahre | 6,8 % | +1,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/METSO.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="METSO.HE" data-ph="M"></span> [Metso OYJ](/aktien-hub/metso/) | 2,6 % | 50 % | 5 Jahre | 25,1 % | +4,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | 3,1 % | 52 % | 49 Jahre | 5,9 % | +0,5 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/nvs.png" alt="" width="30" height="30" loading="lazy" data-sym="NVS" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 2,6 % | 44 % | 6 Jahre | 11,6 % | +1,4 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/AXFO.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="AXFO.ST" data-ph="A"></span> [Axfood](/aktien-hub/axfood/) | 3,2 % | 36 % | 5 Jahre | 4,2 % | -1,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -79,7 +79,7 @@ Metso OYJ (Finnland) gehört zur Branche Bau- und Landmaschinen. Die Rendite lie
 
 ### 7. Medtronic
 
-Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Mit 3,0 % Rendite, 4,1 % Dividendenwachstum pro Jahr und einer Deckung von 52 % durch den freien Cashflow ergibt Medtronic eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,8 % und der Gewinn wuchs um 5,9 % jährlich. Medtronic steigerte im Geschäftsjahr 2026 den Umsatz um 8,4 % und den Gewinn um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 2,8-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 10 %, von jedem Euro Umsatz bleiben 13 Cent als Gewinn.
+Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Mit 3,1 % Rendite, 4,1 % Dividendenwachstum pro Jahr und einer Deckung von 52 % durch den freien Cashflow ergibt Medtronic eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,8 % und der Gewinn wuchs um 5,9 % jährlich. Medtronic steigerte im Geschäftsjahr 2026 den Umsatz um 8,4 % und den Gewinn um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 2,8-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 10 %, von jedem Euro Umsatz bleiben 13 Cent als Gewinn.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/medtronic/" title="Kennzahlen und Charts zu Medtronic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/medtronic/" title="Dividendenhistorie von Medtronic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/medtronic-quartalszahlen-q2-2027/" title="Medtronic übertrifft im zweiten Quartal die Gewinnerwartung und bestätigt Jahresprognose"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

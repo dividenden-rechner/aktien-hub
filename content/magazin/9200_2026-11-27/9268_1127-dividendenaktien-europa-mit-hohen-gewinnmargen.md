@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaktien Europa mit hohen Gewinnmargen: Die Top 10"
 description: "Dividendenaktien Europa mit hohen Gewinnmargen: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-30 09:00
-updated: 2026-12-30
+date: 2026-12-31 09:00
+updated: 2026-12-31
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/red-and-white-tower-in-the-city-during
 image_artist_url: https://unsplash.com/@notethanun?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 30.12.2026.
+Stand: 31.12.2026.
 
 Hohe Gewinnmargen schaffen Spielraum für Dividenden. Diese Liste zeigt die profitabelsten Dividendenaktien aus Europa.
 
@@ -26,25 +26,25 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 
 | Firma | Nettomarge | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/SGRO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SGRO.L" data-ph="S"></span> [Segro](/aktien-hub/segro/) | 75,9 % | 3,3 % | +4,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SPSN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SPSN.SW" data-ph="S"></span> [Swiss Prime Site](/aktien-hub/swiss-prime-site/) | 68,3 % | 2,6 % | -1,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/bcs.png" alt="" width="30" height="30" loading="lazy" data-sym="BCS" data-ph="B"></span> [Barclays](/aktien-hub/barclays/) | 64,6 % | 2,1 % | -1,0 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> [Londonmetric Property](/aktien-hub/londonmetric-property/) | 63,6 % | 5,5 % | +4,0 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 55,7 % | 6,9 % | +1,0 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/GTT.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="GTT.PA" data-ph="G"></span> [Gaztransport ET Technigaz](/aktien-hub/gaztransport-et-technigaz/) | 51,5 % | 3,8 % | +9,0 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/PGHN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="PGHN.SW" data-ph="P"></span> [Partners](/aktien-hub/partners-group-holding/) | 49,2 % | 7,7 % | -9,9 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/URW.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="URW.PA" data-ph="U"></span> [Unibail-Rodamco-Westfield](/aktien-hub/unibail-rodamco-westfield/) | 41,5 % | 4,7 % | +3,4 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYW0PQ60.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYW0PQ60" data-ph="L"></span> [Land Securities](/aktien-hub/land-securities-group/) | 38,5 % | 5,7 % | +5,6 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/SRG.MI.png" alt="" width="30" height="30" loading="lazy" data-sym="SRG.MI" data-ph="S"></span> [Snam](/aktien-hub/snam/) | 35,5 % | 4,6 % | -1,9 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/SGRO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SGRO.L" data-ph="S"></span> [Segro](/aktien-hub/segro/) | 75,9 % | 3,2 % | +7,3 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/SPSN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SPSN.SW" data-ph="S"></span> [Swiss Prime Site](/aktien-hub/swiss-prime-site/) | 68,3 % | 2,6 % | -0,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/bcs.png" alt="" width="30" height="30" loading="lazy" data-sym="BCS" data-ph="B"></span> [Barclays](/aktien-hub/barclays/) | 64,6 % | 2,1 % | -0,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> [Londonmetric Property](/aktien-hub/londonmetric-property/) | 63,6 % | 5,6 % | +2,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 55,7 % | 7,0 % | +0,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/GTT.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="GTT.PA" data-ph="G"></span> [Gaztransport ET Technigaz](/aktien-hub/gaztransport-et-technigaz/) | 51,5 % | 3,8 % | +9,8 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/PGHN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="PGHN.SW" data-ph="P"></span> [Partners](/aktien-hub/partners-group-holding/) | 49,2 % | 7,7 % | -9,2 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/URW.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="URW.PA" data-ph="U"></span> [Unibail-Rodamco-Westfield](/aktien-hub/unibail-rodamco-westfield/) | 41,5 % | 4,7 % | +3,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYW0PQ60.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYW0PQ60" data-ph="L"></span> [Land Securities](/aktien-hub/land-securities-group/) | 38,5 % | 5,6 % | +7,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/SRG.MI.png" alt="" width="30" height="30" loading="lazy" data-sym="SRG.MI" data-ph="S"></span> [Snam](/aktien-hub/snam/) | 35,5 % | 4,7 % | -2,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Segro
 
-Segro besitzt und vermietet Lagerhallen und Logistikflächen in Großbritannien und Europa. Mit 75,9 % Nettomarge arbeitet Segro sehr profitabel. Im Geschäftsjahr 2025 lag der Umsatz 7,6 % über und der Gewinn 7,2 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn schrumpfte um 17,3 % und die Dividende wuchs um 7,1 % jährlich. Die Hub-Kennzahlen: KGV 23,2, Rendite 3,3 %, Börsenwert 15,4 Mrd. €.
+Segro besitzt und vermietet Lagerhallen und Logistikflächen in Großbritannien und Europa. Mit 75,9 % Nettomarge arbeitet Segro sehr profitabel. Im Geschäftsjahr 2025 lag der Umsatz 7,6 % über und der Gewinn 7,2 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn schrumpfte um 17,3 % und die Dividende wuchs um 7,1 % jährlich. Die Hub-Kennzahlen: KGV 23,8, Rendite 3,2 %, Börsenwert 15,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/segro/" title="Kennzahlen und Charts zu Segro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/segro/" title="Dividendenhistorie von Segro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -62,19 +62,19 @@ Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten un
 
 ### 4. Londonmetric Property
 
-LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandelsimmobilien. Die Einnahmen stammen aus langfristigen Mietverträgen. Von jedem Euro Umsatz bleiben 63,6 Cent als Gewinn hängen. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 17,1 % und beim Gewinn ein Minus von 15,0 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 30,6 %, der Gewinn wuchs um 2,8 % und die Dividende wuchs um 6,1 % pro Jahr. Die Hub-Kennzahlen: KGV 15,0, Rendite 5,5 %, Börsenwert 5,3 Mrd. €.
+LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandelsimmobilien. Die Einnahmen stammen aus langfristigen Mietverträgen. Von jedem Euro Umsatz bleiben 63,6 Cent als Gewinn hängen. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 17,1 % und beim Gewinn ein Minus von 15,0 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 30,6 %, der Gewinn wuchs um 2,8 % und die Dividende wuchs um 6,1 % pro Jahr. Die Hub-Kennzahlen: KGV 14,8, Rendite 5,6 %, Börsenwert 5,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/londonmetric-property/" title="Kennzahlen und Charts zu Londonmetric Property"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/londonmetric-property/" title="Dividendenhistorie von Londonmetric Property"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. Vonovia
 
-Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Von jedem Euro Umsatz bleiben 55,7 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Die Hub-Kennzahlen: KGV 4,1, Rendite 6,9 %, Börsenwert 15,3 Mrd. €.
+Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Von jedem Euro Umsatz bleiben 55,7 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Die Hub-Kennzahlen: KGV 4,1, Rendite 7,0 %, Börsenwert 15,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/vonovia/" title="Kennzahlen und Charts zu Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vonovia/" title="Dividendenhistorie von Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Gaztransport ET Technigaz
 
-Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Die Nettomarge liegt bei 51,5 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 25,2 % und beim Gewinn ein Plus von 18,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,2 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Die Hub-Kennzahlen: KGV 18,3, Rendite 3,8 %, Börsenwert 7,6 Mrd. €.
+Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Die Nettomarge liegt bei 51,5 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 25,2 % und beim Gewinn ein Plus von 18,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,2 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Die Hub-Kennzahlen: KGV 18,4, Rendite 3,8 %, Börsenwert 7,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/gaztransport-et-technigaz/" title="Kennzahlen und Charts zu Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/gaztransport-et-technigaz/" title="Dividendenhistorie von Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,13 +92,13 @@ Unibail-Rodamco-Westfield ist ein börsennotierter Konzern aus Frankreich. Von j
 
 ### 9. Land Securities
 
-Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros, Einkaufszentren und Wohnungen, vor allem in London. Mit 38,5 % Nettomarge arbeitet Land Securities sehr profitabel. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,0 % und die Dividende wuchs um 19,1 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 5,9 % über und der Gewinn 13,4 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 15,7, Rendite 5,7 %, Börsenwert 6,5 Mrd. €.
+Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros, Einkaufszentren und Wohnungen, vor allem in London. Mit 38,5 % Nettomarge arbeitet Land Securities sehr profitabel. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,0 % und die Dividende wuchs um 19,1 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 5,9 % über und der Gewinn 13,4 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 15,9, Rendite 5,6 %, Börsenwert 6,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/land-securities-group/" title="Kennzahlen und Charts zu Land Securities"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/land-securities-group/" title="Dividendenhistorie von Land Securities"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Snam
 
-Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals. Die Nettomarge liegt bei 35,5 %. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 4,8 % pro Jahr. Im Geschäftsjahr 2024 lag der Umsatz 16,4 % unter und der Gewinn 10,9 % über dem Vorjahr. Zur Bewertung: KGV 16,2, Rendite 4,6 %, Börsenwert 20,4 Mrd. €.
+Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals. Die Nettomarge liegt bei 35,5 %. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 4,8 % pro Jahr. Im Geschäftsjahr 2024 lag der Umsatz 16,4 % unter und der Gewinn 10,9 % über dem Vorjahr. Zur Bewertung: KGV 16,2, Rendite 4,7 %, Börsenwert 20,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/snam/" title="Kennzahlen und Charts zu Snam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/snam/" title="Dividendenhistorie von Snam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

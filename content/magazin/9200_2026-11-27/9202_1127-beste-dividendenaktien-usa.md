@@ -1,8 +1,8 @@
 ---
 title: "Beste Dividendenaktien USA: Die Top 10 für 2026"
 description: "Beste Dividendenaktien USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-30 09:00
-updated: 2026-12-30
+date: 2026-12-31 09:00
+updated: 2026-12-31
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Gaming-Wall-Street_BTS_Pro
 image_artist_url: 
 ---
 
-Stand: 30.12.2026.
+Stand: 31.12.2026.
 
 Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur große, bekannte Firmen auf, die ihre Dividende seit mindestens zehn Jahren jedes Jahr erhöht und nie gekürzt haben. Die Ausschüttung muss zu höchstens 80 Prozent aus dem freien Cashflow kommen, und Umsatz und Gewinn müssen wachsen, damit die Dividende auch künftig steigen kann. Danach ordnet die Liste nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum.
 
@@ -26,19 +26,19 @@ Aufnahmekriterien: keine Kürzung der Dividende, eine Dividendenserie von mindes
 
 | Firma | Rendite | Ausschüttung (FCF) | Serie | Gewinn 5 J. p. a. | 30 Tage* |
 |---|---|---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/adp.png" alt="" width="30" height="30" loading="lazy" data-sym="ADP" data-ph="A"></span> [Automatic Data Processing](/aktien-hub/automatic-data-processing/) | 2,1 % | 50 % | 51 Jahre | 11,2 % | +2,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 2,2 % | 45 % | 10+ Jahre | 8,5 % | -7,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/mrk.png" alt="" width="30" height="30" loading="lazy" data-sym="MRK" data-ph="M"></span> [Merck & Co.](/aktien-hub/merck-und/) | 2,5 % | 57 % | 10+ Jahre | 20,9 % | +0,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/cmcsa.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 4,8 % | 24 % | 10+ Jahre | 13,7 % | +8,7 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/itw.png" alt="" width="30" height="30" loading="lazy" data-sym="ITW" data-ph="I"></span> [Illinois Tool Works](/aktien-hub/illinois-tool-works/) | 2,3 % | 65 % | 55 Jahre | 7,8 % | +2,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 2,1 % | 62 % | 64 Jahre | 12,7 % | -3,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 2,1 % | 79 % | 64 Jahre | 11,1 % | -0,4 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/abt.png" alt="" width="30" height="30" loading="lazy" data-sym="ABT" data-ph="A"></span> [Abbott Laboratories](/aktien-hub/abbott/) | 2,3 % | 64 % | 54 Jahre | 7,7 % | +2,4 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 2,5 % | 67 % | 70 Jahre | 2,3 % | +4,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hd.png" alt="" width="30" height="30" loading="lazy" data-sym="HD" data-ph="H"></span> [Home Depot](/aktien-hub/home-depot/) | 2,8 % | 61 % | 10+ Jahre | 1,9 % | -6,2 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/adp.png" alt="" width="30" height="30" loading="lazy" data-sym="ADP" data-ph="A"></span> [Automatic Data Processing](/aktien-hub/automatic-data-processing/) | 2,1 % | 50 % | 51 Jahre | 11,2 % | +3,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 2,2 % | 45 % | 10+ Jahre | 8,5 % | -6,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/mrk.png" alt="" width="30" height="30" loading="lazy" data-sym="MRK" data-ph="M"></span> [Merck & Co.](/aktien-hub/merck-und/) | 2,5 % | 57 % | 10+ Jahre | 20,9 % | +0,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/cmcsa.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 4,8 % | 24 % | 10+ Jahre | 13,7 % | +8,3 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/itw.png" alt="" width="30" height="30" loading="lazy" data-sym="ITW" data-ph="I"></span> [Illinois Tool Works](/aktien-hub/illinois-tool-works/) | 2,3 % | 65 % | 55 Jahre | 7,8 % | +1,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 2,1 % | 62 % | 64 Jahre | 12,7 % | -3,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 2,1 % | 79 % | 64 Jahre | 11,1 % | -0,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/abt.png" alt="" width="30" height="30" loading="lazy" data-sym="ABT" data-ph="A"></span> [Abbott Laboratories](/aktien-hub/abbott/) | 2,4 % | 64 % | 54 Jahre | 7,7 % | +1,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 2,5 % | 67 % | 70 Jahre | 2,3 % | +4,5 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hd.png" alt="" width="30" height="30" loading="lazy" data-sym="HD" data-ph="H"></span> [Home Depot](/aktien-hub/home-depot/) | 2,8 % | 61 % | 10+ Jahre | 1,9 % | -6,8 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -82,11 +82,11 @@ Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit d
 
 Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Mit 2,1 % Rendite, 4,5 % Dividendenwachstum pro Jahr und einer Deckung von 79 % durch den freien Cashflow ergibt Coca Cola CO eine ausgewogene Mischung. Coca Cola CO steigerte im Geschäftsjahr 2025 den Umsatz um 1,9 % und den Gewinn um 23,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,7 % und der Gewinn wuchs um 11,1 % jährlich. Die Dividende wurde 64 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 2,1-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 41 %, von jedem Euro Umsatz bleiben 27 Cent als Gewinn.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/coca-cola/" title="Kennzahlen und Charts zu Coca Cola CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/coca-cola/" title="Dividendenhistorie von Coca Cola CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/coca-cola-howard-buffett-verwaltungsrat/" title="Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/coca-cola/" title="Kennzahlen und Charts zu Coca Cola CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/coca-cola/" title="Dividendenhistorie von Coca Cola CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/pepsico-verliert-kfc-cola-wars-fuehrungsfrage/" title="Wie Coca-Cola die Konkurrenz austrocknet: KFC wechselt zu Coke"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 8. Abbott Laboratories
 
-Abbott Laboratories (USA) gehört zur Branche Medizintechnik. Die Rendite liegt bei 2,3 %, die Dividende wuchs über fünf Jahre jährlich um 6,4 %, und der freie Cashflow deckt sie zu 64 %. Im Geschäftsjahr 2025 lag der Umsatz 5,7 % über und der Gewinn 51,3 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 % und der Gewinn wuchs um 7,7 % jährlich. Die Dividende wurde 54 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 0,5-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 12 %, von jedem Euro Umsatz bleiben 15 Cent als Gewinn.
+Abbott Laboratories (USA) gehört zur Branche Medizintechnik. Die Rendite liegt bei 2,4 %, die Dividende wuchs über fünf Jahre jährlich um 6,4 %, und der freie Cashflow deckt sie zu 64 %. Im Geschäftsjahr 2025 lag der Umsatz 5,7 % über und der Gewinn 51,3 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 % und der Gewinn wuchs um 7,7 % jährlich. Die Dividende wurde 54 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 0,5-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 12 %, von jedem Euro Umsatz bleiben 15 Cent als Gewinn.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/abbott/" title="Kennzahlen und Charts zu Abbott Laboratories"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/abbott/" title="Dividendenhistorie von Abbott Laboratories"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/abbott-sonicforce-tectonic-studie-2026/" title="Abbott: 97 % Verfahrenserfolg in Zulassungsstudie für SonicForce-System"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
