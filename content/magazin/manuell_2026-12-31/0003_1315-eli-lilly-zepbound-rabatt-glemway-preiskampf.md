@@ -15,6 +15,11 @@ foto_branche: "Pharma"
 story_chart: assets/magazin/zepbound-rabatt-preisvergleich-selbstzahler.png
 story_kopf: "Lilly gibt 100 $ Rabatt auf Zepbound"
 story_text: "Neujahr ist die Zeit der guten Vorsätze, und Eli Lilly will daran verdienen. Wer die Abnehmspritze Zepbound selbst bezahlt, bekommt in den ersten zwei Monaten je 100 Dollar Rabatt.\nDer Zeitpunkt hat einen zweiten Grund: Anfang Januar bringt Novo Nordisk seine neue Spritze Glemway in die Apotheken, und die ist beim Einstieg noch günstiger.\nBisher geht die Rechnung für Lilly auf. Die Preise sinken, doch die verkaufte Menge wächst viel schneller. Ob das 2027 so bleibt, zeigt der Ausblick im Februar."
+image: https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8aW5qZWN0aW9uJTIwcGVuJTIwYW5kJTIwdGFwZSUyMG1lYXN1cmV8ZW58MXwwfHx8MTc5ODcxODk0Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Close-up of an insulin injection being taken for Type 1 diabetes in South Africa."
+image_credit: "Foto: Sweet Life auf Unsplash"
+image_source: https://unsplash.com/photos/a-person-holding-an-insulin-injection-0rXHOonM9Ug?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@sweetlifediabetes?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Rabatt aus der Lilly-Mitteilung vom 31.12.2026: 100 $ auf die ersten zwei Monatspackungen, 2,5 mg oder 5 mg, 1.1. bis 31.3.2027, neue Selbstzahler oder drei Monate ohne Selbstzahler-Packung. Regulär 299 $ (2,5 mg) und 399 $ (5 mg). -->
 <!-- PRÜFEN: Glemway 149 $ für die erste Packung, danach 299 $ (Novo Nordisk US, 17.12.2026). Wegovy-Spritze 349 $; das Einstiegsangebot von 199 $ endet nach den veröffentlichten Bedingungen am 31.12.2026, eine Verlängerung war am 31.12. mittags nicht bekannt. -->
