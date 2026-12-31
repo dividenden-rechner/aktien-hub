@@ -21,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (990)
+### Online (991)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -98,6 +98,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 31.12.2026 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2026 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 31.12.2026 09:00 | Beste Dividendenaktien Europa: Die Top 10 für 2026 | [9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md) |
 | 31.12.2026 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
+| 31.12.2026 02:23 | Banco Santander Brasil beschließt Bardividende für Stamm- und Vorzugsaktien | [79738768_2026-12-31/9776_0223-banco-santander-dividende-brasil-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738768_2026-12-31/9776_0223-banco-santander-dividende-brasil-dezember-2026.md) |
 | 30.12.2026 22:41 | PPL Corporation: Töchter beantragen Einnahmensteigerungen bei Behörde | [79738769_2026-12-30/7758_2241-ppl-corporation-regulatorischer-antrag-kentucky.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/7758_2241-ppl-corporation-regulatorischer-antrag-kentucky.md) |
 | 30.12.2026 22:41 | Fiserv ernennt Andrew Gelb zum Chief Operating Officer | [79738769_2026-12-30/7758_2241-fiserv-ernennung-coo-andrew-gelb.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/7758_2241-fiserv-ernennung-coo-andrew-gelb.md) |
 | 30.12.2026 22:41 | Agree Realty führt neue Mitarbeiterbeteiligung mit LTIP-Einheiten ein | [79738769_2026-12-30/7758_2241-agree-realty-fuehrt-ltip-einheiten-ein.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/7758_2241-agree-realty-fuehrt-ltip-einheiten-ein.md) |

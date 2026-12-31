@@ -1,213 +1,6 @@
 {
  "termine": [
   {
-   "sym": "GPC",
-   "name": "Genuine Parts Company",
-   "art": "ergebnis",
-   "datum": "2026-12-09",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm"
-  },
-  {
-   "sym": "HPE",
-   "name": "Hewlett Packard Enterprise",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-09",
-   "betrag": "0.17",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
-  },
-  {
-   "sym": "BDX",
-   "name": "Becton Dickinson",
-   "art": "ergebnis",
-   "datum": "2026-12-10",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/10795/000162828026070511/ex9919302026.htm"
-  },
-  {
-   "sym": "BR",
-   "name": "Broadridge Financial Solutions",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-10",
-   "betrag": "1.09",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000035/ex991prredividend11-2026.htm"
-  },
-  {
-   "sym": "CVX",
-   "name": "Chevron Corporation",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-10",
-   "betrag": "1.78",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
-  },
-  {
-   "sym": "EMR",
-   "name": "Emerson Electric",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-10",
-   "betrag": "0.595",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000049/a2026q4release_ex991.htm"
-  },
-  {
-   "sym": "SBAC",
-   "name": "SBA Communications",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-10",
-   "betrag": "1.25",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/d185668dex991.htm"
-  },
-  {
-   "sym": "LGEN.L",
-   "name": "Legal and General",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-11",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/af1a4fe1-df5d-4e89-8053-f2b78f75cc05.html"
-  },
-  {
-   "sym": "REG",
-   "name": "Regency Centers",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-14",
-   "betrag": "0.800",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/910606/000119312526450159/reg-ex99_1.htm"
-  },
-  {
-   "sym": "BP",
-   "name": "Bp Plc",
-   "art": "ergebnis",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/313807/000165495426009265/a0767b.htm"
-  },
-  {
-   "sym": "EL",
-   "name": "Estée Lauder Companies (The)",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000057/fy2027q1exhibit991.htm"
-  },
-  {
-   "sym": "EXC",
-   "name": "Exelon",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-15",
-   "betrag": "0.42",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex991.htm"
-  },
-  {
-   "sym": "EXPD",
-   "name": "Expeditors International",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-15",
-   "betrag": "0.81",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/746515/000119312526445448/expd-ex99_1.htm"
-  },
-  {
-   "sym": "GILD",
-   "name": "Gilead Sciences",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-15",
-   "betrag": "0.82",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
-  },
-  {
-   "sym": "MET",
-   "name": "MetLife",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000064/ex991newsrelease111626.htm"
-  },
-  {
-   "sym": "PFE",
-   "name": "Pfizer",
-   "art": "ergebnis",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm"
-  },
-  {
-   "sym": "ROG.SW",
-   "name": "Roche",
-   "art": "ergebnis",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.roche.com/investors/updates/inv-update-2026-12-15"
-  },
-  {
-   "sym": "SAN",
-   "name": "Banco Santander, S.A.",
-   "art": "ergebnis",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/891478/000095010326017308/dp256619_6k.htm"
-  },
-  {
-   "sym": "TPL",
-   "name": "Texas Pacific Land Corporation",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-15",
-   "betrag": "0.60",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1811074/000181107426000075/exhibit991q32026earningsre.htm"
-  },
-  {
-   "sym": "TSN",
-   "name": "Tyson Foods",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-15",
-   "betrag": "0.52",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000077/tsn2026q4exh-991.htm"
-  },
-  {
-   "sym": "UDR",
-   "name": "UDR, Inc.",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-15",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/74208/000007420826000084/udr-ex99d1.htm"
-  },
-  {
-   "sym": "AMCR",
-   "name": "Amcor",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-16",
-   "betrag": "",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000029/exhibit991q12026transition.htm"
-  },
-  {
-   "sym": "PGR",
-   "name": "Progressive Corporation",
-   "art": "ergebnis",
-   "datum": "2026-12-16",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000384/pgr202610ex99earningsrelea.htm"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "art": "ergebnis",
@@ -476,6 +269,15 @@
    "betrag": "1.09",
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000035/ex991prredividend11-2026.htm"
+  },
+  {
+   "sym": "SAN",
+   "name": "Banco Santander, S.A.",
+   "art": "dividende_zahltag",
+   "datum": "2027-01-11",
+   "betrag": "0.15912853159",
+   "waehrung": "BRL",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/891478/000095010326020019/dp259312_6k.htm"
   },
   {
    "sym": "NG.L",
