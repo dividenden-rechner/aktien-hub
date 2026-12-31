@@ -11,3 +11,6 @@ Newsletter sind nur Themengeber. Zahlen aus Primärquellen, eigene Einordnung.
 | 2026-10-31 | EZB nach Lagarde: Folgen für Euro-Zinsen und Dividendenwerte | EZB-Beschlüsse, EZB-Datenportal | Datenlage offen |
 | 2026-10-31 | Kupfer/Chile: Codelco, Freeport | Freeport-Quartalsbericht, Preisdaten | Datenlage offen |
 | 2026-11-14 | N26 Altersvorsorgedepot (Start Januar 2027): Bonus bis 430 €, Kosten, Förderung, Einordnung (Werbung von N26) | N26-Seite zum Altersvorsorgedepot (Stand 14.11.2026), Förderregeln Altersvorsorgereform | Recherche erledigt, Vorschlag |
+
+## Ackman als neuer Buffett (Abschnitt aus dem Cyber-Artikel, fuer spaeter)
+Text liegt in der Git-Historie des Ackman-Artikels (PR 1089), Stand 31.12.2026: Howard Hughes/Vantage, Pershing Square Inc. seit April 2026, Fonds -11,4 % 2026, Fannie/Freddie, Universal Music.

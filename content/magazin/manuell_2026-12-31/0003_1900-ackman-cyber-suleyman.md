@@ -1,6 +1,6 @@
 ---
-title: "Der Mann, der Buffett beerben will, fürchtet die Cyber-Welle"
-description: "Bill Ackman baut Pershing Square zum neuen Berkshire Hathaway um, erlebt aber sein schwächstes Jahr seit zehn Jahren. Jetzt warnt er vor KI-gestützten Hackerangriffen, und Microsofts KI-Chef Mustafa Suleyman liefert den passenden Rahmen dazu."
+title: "DEFCON 1: Warum Bill Ackman und Microsofts KI-Chef vor der Cyber-Welle warnen"
+description: "Bill Ackman ruft zu einer Reaktion auf Stufe DEFCON 1 gegen KI-gestützte Hackerangriffe auf, Microsofts KI-Chef Mustafa Suleyman erwartet 2027 einen schweren Angriff auf kritische Infrastruktur. Was dahintersteckt und welche Aktien davon profitieren könnten."
 date: 2026-12-31 19:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_name: "Pershing Square"
 foto_fokus: "Cybersecurity Hacker Computer Nacht Server"
 foto_branche: "Technologie"
 story_kopf: "Ackman warnt vor der Cyber-Welle"
-story_text: "Bill Ackman hat am 30. Dezember zu einer Reaktion auf Stufe DEFCON 1 gegen KI-gestützte Cyberangriffe aufgerufen. Autonome KI-Agenten könnten selbst kleinen Kriminellen die Fähigkeiten von Staaten in die Hand geben.\nZugleich sagt Microsofts KI-Chef Mustafa Suleyman für 2027 einen schweren Angriff auf kritische Infrastruktur voraus. Pershing Square hat laut Ackman eine kleine Absicherung gegen Cyberrisiken, nennt aber keine Aktie.\nAckman will aus Pershing Square das neue Berkshire Hathaway machen, erlebt aber sein schwächstes Jahr seit 2016. Der Fonds liegt etwa 11 Prozent im Minus."
+story_text: "Bill Ackman hat am 30. Dezember zu einer Reaktion auf Stufe DEFCON 1 gegen KI-gestützte Cyberangriffe aufgerufen. Autonome KI-Agenten könnten selbst kleinen Kriminellen die Fähigkeiten von Staaten in die Hand geben.\nZugleich sagt Microsofts KI-Chef Mustafa Suleyman für 2027 einen schweren Angriff auf kritische Infrastruktur voraus. Pershing Square hat laut Ackman eine kleine Absicherung gegen Cyberrisiken, nennt aber keine Aktie."
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8ZGFyayUyMHNlcnZlciUyMHJvb20lMjBibHVlJTIwbGVkJTIwbGlnaHRzfGVufDF8MHx8fDE3OTg3MzkyMDJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema: a rack of electronic equipment in a dark room"
 image_credit: "Foto: Tyler auf Unsplash"
@@ -25,7 +25,7 @@ Es gibt Sätze, die man bei einem Hedgefonds-Manager selten liest. „DEFCON 1�
 !!! kurz "Kurz gesagt"
     **Der Auslöser:** Ackman fordert eine koordinierte Antwort auf KI-gestützte Hackerangriffe. Microsofts KI-Chef Mustafa Suleyman erwartet 2027 einen schweren Angriff auf kritische Infrastruktur.
 
-    **Der Investor:** Ackman will Pershing Square zum modernen Berkshire Hathaway ausbauen. 2026 ist sein schwächstes Jahr seit 2016, der Fonds liegt etwa 11 Prozent im Minus.
+    **Der Investor:** Ackman führt Pershing Square mit rund 33 Milliarden Dollar Vermögen und gehört zu den bekanntesten Investoren der USA.
 
     **Die Absicherung:** Pershing Square hat nach Ackmans Worten eine kleine Position gegen Cyberrisiken. Welche, ist nicht bekannt.
 
@@ -44,16 +44,6 @@ Ackmans Beitrag antwortete auf eine Serie des Sicherheitschefs von Palantir, Mik
 In einem Interview im Dezember nannte Ackman Cyberrisiken als aktuell wichtigste Sorge und sagte, Pershing Square halte eine kleine Absicherung dagegen. Um welche Position es sich handelt, hat er nicht gesagt. Auch zur Größe gibt es keine Angabe. Wer also vermutet, Ackman habe eine bestimmte Cybersecurity-Aktie im Depot, rät. Die Quartalsmeldung (13F) zum 30. September weist 16 Positionen im Wert von 30,8 Milliarden Dollar aus, mit Uber, Amazon, Restaurant Brands, Netflix, Alcon und Brookfield unter den größeren Werten. Ob eine Cybersecurity-Aktie dabei ist, lässt sich aus den uns vorliegenden Angaben nicht ablesen, und Absicherungen laufen oft über Optionen oder Indizes, die eine solche Meldung nur teilweise zeigt.
 
 Wichtiger ist die Haltung dahinter. Ackman sagt, KI-bedingte Umbrüche seien das, worüber im Haus am meisten gesprochen werde, und glaubt, dass Intelligenz zur Massenware wird, sodass Unternehmen andere Vorteile brauchen. Bei Nvidia vermisst er die Berechenbarkeit des Geschäfts, bei Microsoft hat er nach eigener Aussage bei etwa dem 19-Fachen des Gewinns gekauft und hielte das 24-Fache für fair.
-
-## Der neue Buffett?
-
-Hinter der Cyber-Warnung steht die größere Geschichte. Ackman bezeichnete Warren Buffett schon 2023 als seinen inoffiziellen Mentor und will seine Firma zu einem „modernen Berkshire Hathaway“ machen. Dazu dienen zwei Bausteine. Der erste ist Howard Hughes Holdings, das er zu einem Beteiligungsunternehmen mit Versicherungsgeschäft umbaut, wofür er bis zu drei Milliarden Dollar in die Versicherungstochter Vantage lenken will. Der zweite ist Dauerkapital: Pershing Square Inc., die Verwaltungsgesellschaft, ist seit April 2026 an der New Yorker Börse notiert. Dauerkapital ist das, was Buffett an Berkshire so schätzt, weil Anleger ihr Geld nicht abziehen können.
-
-Das Jahr 2026 passt dazu allerdings schlecht. Der Fonds Pershing Square Holdings lag Mitte Dezember mit einem Nettoinventarwert von 75,03 Dollar je Aktie etwa 11,4 Prozent im Minus. Das wäre das schwächste Ergebnis seit 2016. Die Anteile in London notierten Mitte Dezember rund 19 Prozent tiefer als zum Jahresanfang. Hauptgrund sind die Immobilienfinanzierer Fannie Mae und Freddie Mac, die zusammen etwa neun Prozentpunkte kosteten, dazu Universal Music mit rund 2,6 Punkten. Positiv wirkten Microsoft und Amazon. Ackman schrieb am 16. Dezember auf X, alle Aktien, die er kenne, seien „wirklich billig“.
-
-Die Verwaltungsgesellschaft selbst gerät ebenfalls unter Druck. Pershing Square Inc. meldete für das dritte Quartal Erlöse von 56,6 Millionen Dollar, weniger als die erwarteten 75,5 Millionen. Die gebührenpflichtigen Vermögen sanken im Jahresvergleich von 16,0 auf 13,3 Milliarden Dollar, und Erfolgsgebühren fielen aus. Zu etwa 98 Prozent besteht das Kapital aus Dauerkapital, so dass schwache Wertentwicklung vor allem über die Marktwerte wirkt und nicht über Abflüsse.
-
-Der Vergleich mit Buffett hat also Grenzen. Berkshire gehört zu den wenigen Konzernen mit jahrzehntelanger Beständigkeit, Ackmans Fonds verlor 2015 rund 20,5 Prozent und 2016 rund 13,5 Prozent, gewann aber 2019 58,1 und 2020 70,2 Prozent. Der Zehnjahresertrag des Fonds liegt Berichten zufolge bei gut 16 Prozent im Jahr. Das ist stark, aber schwankungsreicher, als es Berkshire-Aktionäre gewohnt sind.
 
 ## Wer von der Angst vor Hackern profitieren könnte
 
@@ -74,7 +64,7 @@ Auffällig ist, dass der Markt hohe Erwartungen längst eingepreist hat. Palanti
 
 Zwei Dinge lassen sich festhalten. Erstens ist die Warnung ernst zu nehmen, weil sie von mehreren Seiten kommt: von einem Investor, der Risiken für seinen Fonds abwägen muss, von einem Manager an der Spitze der KI-Entwicklung bei Microsoft und von den Unternehmen selbst, wie der Fall der gestohlenen Gemini-Teile zeigt. Zweitens bleibt vieles Spekulation. Suleymans Prognosen sind Meinungen, kein Fahrplan, und niemand kann sagen, ob der Angriff auf kritische Infrastruktur 2027 kommt oder nie. Ackmans Absicherung ist klein, und wir kennen weder ihre Form noch ihren Zweck.
 
-Für Anleger bedeutet das: Cybersicherheit ist ein wachsender Markt, aber kein sicherer. Die Bewertungen sind hoch, und das Geschäft hängt an Budgets, die bei einem Konjunkturabschwung gekürzt werden können. Wer über Ackman nachdenkt, sollte außerdem wissen, dass sein Fonds in diesem Jahr deutlich hinter dem Markt zurückliegt. Der Anspruch, der nächste Buffett zu sein, muss sich erst über Jahre beweisen.
+Für Anleger bedeutet das: Cybersicherheit ist ein wachsender Markt, aber kein sicherer. Die Bewertungen sind hoch, und das Geschäft hängt an Budgets, die bei einem Konjunkturabschwung gekürzt werden können. Dass Ackman die Gefahr ernst nimmt, ist kein Kaufsignal für einzelne Aktien.
 
 ## Quellen
 
