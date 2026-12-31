@@ -18,6 +18,7 @@ image_alt: "Foto zum Thema: a rack of electronic equipment in a dark room"
 image_credit: "Foto: Tyler auf Unsplash"
 image_source: https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@tylergm?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/pershing-square.mono.png
 ---
 Es gibt Sätze, die man bei einem Hedgefonds-Manager selten liest. „DEFCON 1“ gehört dazu, die höchste Alarmstufe des US-Militärs. Bill Ackman, Gründer von Pershing Square, benutzte sie am 30. Dezember auf X und rief Sicherheitschefs von Unternehmen weltweit dazu auf, neue Bedrohungen und wirksame Gegenmittel öffentlich zu teilen. Seine Sorge: Autonome KI-Agenten könnten selbst vergleichsweise schlecht ausgestatteten Kriminellen die Fähigkeiten eines Staates in die Hand geben. Dieselbe Warnung kam am selben Tag aus einer ganz anderen Ecke.
 
