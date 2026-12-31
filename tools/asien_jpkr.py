@@ -18,7 +18,10 @@ Ausgabe:  data/asien/firma/<Ticker>.json (Format wie data/sec/fundamentals.json)
           data/asien-jpkr-abdeckung.md
 Aufruf: python3 tools/asien_jpkr.py [--max-minuten 100] [--nur-bauen] [--markt Japan|Südkorea] [--limit N]
 """
-import argparse, datetime as dt, io, json, os, re, time, urllib.error, urllib.parse, urllib.request, zipfile
+import argparse, datetime as dt, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import je_aktie_pruefung  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EDINET_KEY = os.environ.get("EDINET_API_KEY", "")
@@ -509,6 +512,8 @@ def main():
         fa = firma(e, reihen, w, quelle, isin)
         if not fa:
             zeilen.append(f"| {t} | {e.get('requested_name')} | – | keine Jahreswerte | |"); continue
+        if quelle == "EDINET":
+            je_aktie_pruefung.pruefe(fa, t, **je_aktie_pruefung.ASIEN)
         schreibe(os.path.join(OUT, f"{t}.json"), fa)
         index[t] = [fa["n"], isin, fa["land"], fa["gj"]]
         jahre = sorted({d[:4] for d, _ in fa["k"].get("umsatz", []) + fa["k"].get("gewinn", [])})
