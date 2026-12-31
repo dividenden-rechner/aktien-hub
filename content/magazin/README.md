@@ -9,7 +9,7 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 31.12.2026 19:00 | Der Mann, der Buffett beerben will, fürchtet die Cyber-Welle | [manuell_2026-12-31/0003_1900-ackman-buffett-cyber-suleyman.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0003_1900-ackman-buffett-cyber-suleyman.md) |
+| 31.12.2026 19:00 | DEFCON 1: Warum Bill Ackman und Microsofts KI-Chef vor der Cyber-Welle warnen | [manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md) |
 | 31.12.2026 18:00 | Die Dividende, der der Markt nicht traut: Was bei FS KKR schiefgelaufen ist | [manuell_2026-12-31/0002_1800-fs-kkr-capital-dividende-haken.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0002_1800-fs-kkr-capital-dividende-haken.md) |
 | 28.12.2026 07:30 | FIS: Warum die Aktie um zwei Drittel fiel und was die hohe Rendite wert ist | [manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md) |
 | 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
