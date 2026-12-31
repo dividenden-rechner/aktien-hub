@@ -89,11 +89,38 @@ def _hk_cent(fa):
     return neu
 
 
+def _alle_jahre(fa, kuerzel):
+    """Alle Jahre gleich falsch (kein Sprung sichtbar): Gewinn je Aktie und Aktienzahl um 100 oder 1.000 verschoben.
+    Nur wenn Kurs-Gewinn- UND Kurs-Buchwert-Verhältnis unmöglich sind und mit demselben Faktor beide normal werden."""
+    k = fa["k"]
+    kurs = _kurs(kuerzel, fa.get("w"))
+    letzt = {f: next((v for e, v in reversed(k.get(f, [])) if v), None) for f in ("aktien_verw", "eps_verw", "eigenkapital", "gewinn")}
+    if not kurs or any(not v or v <= 0 for v in letzt.values()):
+        return []
+    a, eps, ek, gw = (letzt[f] for f in ("aktien_verw", "eps_verw", "eigenkapital", "gewinn"))
+    q = _potenz(a, gw / eps, .35)
+    if q in (1e3, 1e6) and kurs * a / ek < .01:      # nur die Aktienzahl in Tausend/Millionen, Gewinn je Aktie stimmt
+        k["aktien_verw"] = [[e, round(v * q) if v else v] for e, v in k["aktien_verw"]]
+        return [f"Aktienzahl in allen Jahren in anderer Einheit (Faktor {q:g}), angeglichen (Gegenprobe Kurs und Gewinn je Aktie)"]
+    if abs(math.log(a * eps / gw)) > .3 or min(v for _, v in k["aktien_verw"] if v) * 30 < a:
+        return []
+    kgv, kbv = kurs / eps, kurs * a / ek
+    for f in (100, 1000, .01, .001):
+        if (kgv > 600 and kbv > 100 if f > 1 else kgv < .6 and kbv < .03) and 4 < kgv / f < 90 and .3 < kbv / f < 40:
+            for feld, q in (("aktien_verw", 1 / f), ("eps_verw", f)):
+                k[feld] = [[e, (round(v * q) if feld == "aktien_verw" else round(v * q, 4)) if v else v] for e, v in k[feld]]
+            for feld in ("eps_ber", "dividende_je_aktie_ber"):
+                if feld in k:
+                    k[feld] = [[e, round(v * f, 4) if v else v] for e, v in k[feld]]
+            return [f"Aktienzahl und Gewinn je Aktie in allen Jahren um Faktor {f:g} verschoben, angeglichen (Gegenprobe Kurs)"]
+    return []
+
+
 def pruefe(fa, kuerzel=None):
     """Ändert fa an Ort und Stelle, gibt neue Hinweise zurück."""
     if not fa or not fa.get("k"):
         return []
-    neu = _hk_cent(fa) + _aktien(fa, kuerzel) + _bestand(fa["k"])
+    neu = _hk_cent(fa) + _aktien(fa, kuerzel) + _alle_jahre(fa, kuerzel) + _bestand(fa["k"])
     if neu:
         fa["pruefhinweise"] = (fa.get("pruefhinweise") or []) + neu
     return neu
