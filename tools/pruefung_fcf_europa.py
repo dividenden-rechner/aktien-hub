@@ -24,10 +24,19 @@ for lei, ts in idx.items():
     if os.path.exists(q):
         for u, b in json.load(open(q))["berichte"].items():
             for t in ts: merke(t, u, b["ende"])
-print(len(letzte), "Firmen")
+W = json.load(open("data/kennzahlen.json"))["werte"]
+EU = set("NO SE DK FI DE FR NL BE LU CH AT IT ES PT GB IE PL".split())
+k = [t for t in letzte if (W.get(t) or {}).get("land") in EU and W[t].get("dividenden_usd")]
+no = [t for t in k if W[t]["land"] == "NO"]
+rest = sorted((t for t in k if W[t]["land"] != "NO" and W[t].get("fcf_ausschuettung") is not None and W[t].get("sektor") != "Financial Services"), key=lambda t: -(W[t].get("boersenwert_usd") or 0))[:110]
+letzte = {t: letzte[t] for t in no + rest}
+print(len(no), "Norwegen,", len(letzte), "Firmen", flush=True)
+import time, urllib.request
+START = time.time()
 def eins(x):
     t, (url, ende) = x
-    try: j = ef.get(ef.BASIS + url)
+    if time.time() - START > 1080: return t, {"fehler": "Zeit", "url": url}
+    try: j = json.loads(urllib.request.urlopen(urllib.request.Request(ef.BASIS + url, headers=ef.UA), timeout=60).read())
     except Exception as e: return t, {"fehler": str(e)[:100], "url": url}
     po = {}; w = {}
     for f in (j.get("facts") or {}).values():
@@ -38,6 +47,7 @@ def eins(x):
         if a is None or not 330 <= (e - a).days <= 380 or e.isoformat() != ende: continue
         n = d["concept"]
         if MUSTER.search(n): po[n] = v; w[d["unit"][8:]] = w.get(d["unit"][8:], 0) + 1
+    print(t, round(time.time() - START), len(po), flush=True)
     return t, {"ende": ende, "url": url, "w": max(w, key=w.get) if w else None, "posten": po}
 with cf.ThreadPoolExecutor(6) as ex: out = dict(ex.map(eins, letzte.items()))
 os.makedirs("data/pruefung", exist_ok=True)
