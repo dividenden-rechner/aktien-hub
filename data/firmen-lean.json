@@ -11206,6 +11206,23 @@
    "boerse": "Tradegate",
    "slug": "thungela-resources",
    "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+  },
+  {
+   "sym": "PLNEWAG00012",
+   "name": "\"NEWAG\" SPÓŁKA AKCYJNA",
+   "land": "PL",
+   "waehrung": "PLN",
+   "isin": "PLNEWAG00012",
+   "sektor": "",
+   "kurs": true,
+   "div": null,
+   "rend": null,
+   "umsatz": 1231096002,
+   "gewinn": 95183001,
+   "kgv": 46.9,
+   "boerse": "Frankfurt",
+   "slug": "newag-spoka-akcyjna",
+   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
   }
  ]
 }
