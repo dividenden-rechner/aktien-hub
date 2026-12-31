@@ -1,7 +1,7 @@
 ---
 title: "Der Zoll, mit dem niemand mehr rechnete: Trump lenkt das Kupfer zurück in die USA"
 description: "Ab Neujahr verlangen die USA 15 % Zoll auf raffiniertes Kupfer, 2028 das Doppelte. Der Preis in New York springt, und die Arbitrage nach China steht auf dem Kopf. Wer gewinnt und wer sich verrechnet hat."
-date: 2026-12-31 12:35
+date: 2026-12-31 11:32
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
