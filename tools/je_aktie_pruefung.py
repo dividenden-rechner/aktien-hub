@@ -15,7 +15,7 @@ import glob, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GRENZE = 15
 _REF = _KORR = None
-# Japan: gemeldete Werte sind nicht an Aktiensplits angepasst (z. B. NTT 25:1), deshalb nur grobe Ausreißer entfernen
+# Japan: Aktiensplits gleicht tools/jp_splits.py an; hier nur grobe Ausreißer entfernen
 ASIEN = {"korrigieren": False, "grenze": 300}
 
 
