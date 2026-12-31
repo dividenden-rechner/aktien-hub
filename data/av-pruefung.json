@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-28",
+ "datum": "2026-12-31",
  "abweichungen": [
   {
    "angebot": "N26 – Standarddepot",
@@ -15,7 +15,7 @@
    "gespeichert": 0.0,
    "gefunden": 0.15,
    "url": "https://de.scalable.capital/en/newsroom/fixed-term",
-   "beleg": "As part of the government's private pension reform, the company will offer Retirement accounts (Altersvorsorgedepot) in the future – as a standard account and for self-directed investors – completely without custody or savings plan fees. In"
+   "beleg": "Scalable Capital relies on maximum return potential with only 0.15% p.a. TER in the standard account, which is completely waived in the first year"
   },
   {
    "angebot": "ING – Altersvorsorge-Depot Aktiv",
@@ -26,12 +26,252 @@
    "beleg": "Beim „Altersvorsorge-Depot Aktiv“ der ING (Selbstentscheider-Depot) hängen die Produktkosten von Ihrer persönlichen Auswahl ab und starten je nach Produkt bei 0,03 % p.a. (zzgl. Transaktionskosten)."
   },
   {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "feld": "kosten_start",
+   "gespeichert": 0.4,
+   "gefunden": 0.1,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "comdirectAltersvorsorgedepot Standard\n€0 comdirect charges; ongoing ETF costs 0.25% to 0.40% p.a. (effectively 0.1% p.a. with marketing consent); plus standard market spreads"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Flexibel",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 1.61,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "comdirectAltersvorsorgedepot Flexibel\n€0 account fee; product costs depend on the ETF or fund; effective costs in the sample case 1.61 percentage points p.a. (product information sheet, 40 years, €75 a month)"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-VorsorgePlus (aktiv gemanagt)",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 1.0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Deka / SparkassenDeka-VorsorgePlus\n1.0 to 1.5% p.a. ongoing costsannounced"
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Basis",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.46,
+   "gefunden": 0.33,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "DEVKDEVK-DepotRente Basis\n0.33% to 0.46% effective costs p.a. including ETF costs (0.33% for an accumulation phase of 50 years, 0.46% for 20 years)"
+  },
+  {
+   "angebot": "Fidelity – Fidelity VorsorgeDepot (Standarddepot)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.35,
+   "gefunden": 0.75,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Fidelity / FFBFidelity VorsorgeDepot Standard\n0.75% p.a. plus an account fee of €1 per month"
+  },
+  {
+   "angebot": "Ginmon – Ginmon AVD",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.64,
+   "gefunden": 0.49,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "GinmonGinmon AVD\n0.49% p.a. management fee incl. VAT plus fund costs (TER) of 0.09% to 0.15% p.a."
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Aktiv",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 0.03,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "INGAltersvorsorge-Depot Aktiv\nfrom 0.03% p.a. ongoing product costs (plus transaction costs), depending on the ETFs and funds chosen; no fees of ING's own"
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.08,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "quirionAltersvorsorgedepot Standard\n€0 for account & service and for order and savings plan costs; the ETFs' TER (0.07–0.08% p.a.) and transaction costs within the ETFs are refunded"
+  },
+  {
+   "angebot": "quirion – Individuelles Depot (Pro)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.68,
+   "gefunden": 0.48,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "quirionAltersvorsorgedepot Pro\n0.48% p.a. for account & service (order and savings plan costs included) plus ETF costs of 0.13–0.20% p.a. depending on the selection"
+  },
+  {
+   "angebot": "Raisin (WeltSparen) – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 0.15,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "RaisinStandarddepot\n0.15% p.a. management fee plus the costs of the ETFs used"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Basis",
+   "feld": "kosten_start",
+   "gespeichert": 0.2,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Sunrisesunrise.app Standarddepot Altersvorsorge Basis\nmax. 0.20% p.a. (fund costs and 0.10% allowance administration)"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Plus",
+   "feld": "kosten_start",
+   "gespeichert": 0.88,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Sunrisesunrise.app Standarddepot Altersvorsorge Plus\n0.50% to 0.89% p.a. depending on the mix of the two funds; effective costs 0.77% to 0.88% p.a. depending on the term"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Basis (Standardprodukt mit aktiven ETFs)",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 0.65,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Union InvestmentUniVorsorge Basis\nEffective costs around 0.65% p.a. (management fee 0.55% p.a., no front-end load)announced"
+  },
+  {
+   "angebot": "UnitPlus – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.49,
+   "gefunden": 0.53,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "UnitplusUnitPlus ZukunftPlus\n0.53% p.a. (0.23% product costs plus 0.30% AVD costs for UnitPlus)"
+  },
+  {
+   "angebot": "UmweltBank – Standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.8,
+   "gefunden": 0.42,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "UmweltBankAltersvorsorgedepot Standard\n0.42% to 0.80% p.a. total costs (depending on the ETF weighting; equal to the product costs of the two ETFs)"
+  },
+  {
    "angebot": "SMARTBROKER+ – Standarddepot",
    "feld": "kosten_dauer",
    "gespeichert": null,
    "gefunden": 0.15,
    "url": "https://www.biallo.de/altersvorsorge/news/altersvorsorgedepot-deka-0-1-prozent-kosten-im-standard/",
    "beleg": "Smartbroker+ wirbt beim Standarddepot in den ersten drei Jahren mit null Euro Depotgebühr, null Euro Sparplankosten und null Euro Orderprovisionen. Selbst die laufenden ETF-Kosten werden in dieser Zeit erstattet. Danach fallen nur noch die "
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.08,
+   "gefunden": 0.07,
+   "url": "https://www.biallo.de/altersvorsorge/news/altersvorsorgedepot-deka-0-1-prozent-kosten-im-standard/",
+   "beleg": "Quirion baut sein Standarddepot aus zwei Vanguard-ETFs: dem Vanguard FTSE Global All-Cap mit einer Kostenquote von 0,07 Prozent und dem Vanguard Global Aggregate Bond EUR Hedged mit 0,08 Prozent."
+  },
+  {
+   "angebot": "R+V – AltersvorsorgeDepot standard",
+   "feld": "kosten_start",
+   "gespeichert": 0.73,
+   "gefunden": 0.0,
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "beleg": "R+V-AltersvorsorgeDepot standard: ab 0,73 % Effektivkosten, zwei passive ETFs ohne Namen"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Plus",
+   "feld": "kosten_start",
+   "gespeichert": 0.88,
+   "gefunden": 0.0,
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "beleg": "Standarddepot Plus: aktiv gemanagter Standortfonds Deutschland (0,85 % plus 0,04 %) und Sunrise Dividends and Interest (0,46 % plus 0,04 %), keine Verwaltungskosten: Effektivkosten 0,77 bis 0,88 % je nach Laufzeit"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Plus",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.88,
+   "gefunden": 0.77,
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "beleg": "Standarddepot Plus: aktiv gemanagter Standortfonds Deutschland (0,85 % plus 0,04 %) und Sunrise Dividends and Interest (0,46 % plus 0,04 %), keine Verwaltungskosten: Effektivkosten 0,77 bis 0,88 % je nach Laufzeit"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.19,
+   "gefunden": 0.0,
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "beleg": "Laufende ETF-Kosten (TER) 0,19 % im Jahr; keine DKB-Entgelte für Depotführung, Sparpläne"
+  },
+  {
+   "angebot": "Revolut – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 0.08,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Die laufenden Fondskosten von 0,08 Prozent pro Jahr erstattet Revolut für sechs Jahre, danach fallen sie regulär an."
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.12,
+   "gefunden": 0.1,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Im Standarddepot der Consorsbank kosten die beiden ETFs 0,12 und 0,1 Prozent pro Jahr"
+  },
+  {
+   "angebot": "UnitPlus – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.49,
+   "gefunden": 0.55,
+   "url": "https://unitplus.eu/altersvorsorgedepot",
+   "beleg": "Die Gesamtkosten deines UnitPlus Altersvorsorgedepots liegen bei 0,49–0,55 % pro Jahr."
+  },
+  {
+   "angebot": "Hannoversche – AltersvorsorgeDepot Standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.5,
+   "gefunden": 0.34,
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/",
+   "beleg": "Hannoversche Auskunft des Hauses vom 31.12.2026: AltersvorsorgeDepot Standard, Effektivkosten 0,20 % bis 0,34 % (Laufzeit 50 bis 10 Jahre)"
+  },
+  {
+   "angebot": "N26 – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.09,
+   "gefunden": 0.1,
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/",
+   "beleg": "Standarddepot: 0 % N26-Servicegebühr bei Eröffnung bis 30.06.2027, danach 0,10 % p. a. für neue Depots; Fondskosten (ca. 0,09 %) erst ab 2029"
+  },
+  {
+   "angebot": "UnitPlus – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.49,
+   "gefunden": 0.55,
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/",
+   "beleg": "UnitPlus Comfort: Gesamtkosten 0,49 % bis 0,55 % p. a."
+  },
+  {
+   "angebot": "UmweltBank – Standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.8,
+   "gefunden": 0.42,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Kündigt für Januar 2027 Standard mit zwei nachhaltigen UmweltBank-ETFs nach Artikel 9 der EU-Offenlegungsverordnung und 0,42 bis 0,80 Prozent Gesamtkosten pro Jahr an."
+  },
+  {
+   "angebot": "TARGOBANK – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.15,
+   "gefunden": 0.14,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Im Standard werden zwei Bausteine von Franklin Templeton kombiniert; die Gewichtung ist wählbar. Die ersten zwei Jahre werden als kostenlos beworben, danach nennt TARGOBANK laufende Produktkosten von 0,14 bis 0,15 Prozent pro Jahr"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-VorsorgePlus (aktiv gemanagt)",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 1.0,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Deka-VorsorgePlus investiert in bis zu drei aktiv gemanagte Fondsbausteine und nennt abhängig von der Vertragslaufzeit laufende Kosten von 1,0 bis 1,5 Prozent pro Jahr"
+  },
+  {
+   "angebot": "DWS (Direktvertrieb) – DWS VorsorgeDepot (ETF, aktive ETFs, Fonds, Comfort)",
+   "feld": "kosten_dauer",
+   "gespeichert": null,
+   "gefunden": 1.25,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Die DWS-Kostentabelle nennt pro Jahr inklusive Transaktionskosten 1,25 Prozent für Comfort"
   }
  ],
  "bestaetigt": [
@@ -41,7 +281,7 @@
    "gespeichert": 0.0,
    "gefunden": 0,
    "url": "https://de.scalable.capital/en/newsroom/fixed-term",
-   "beleg": "As part of the government's private pension reform, the company will offer Retirement accounts (Altersvorsorgedepot) in the future – as a standard account and for self-directed investors – completely without custody or savings plan fees. In"
+   "beleg": "Scalable Capital relies on maximum return potential with only 0.15% p.a. TER in the standard account, which is completely waived in the first year"
   },
   {
    "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
@@ -52,12 +292,180 @@
    "beleg": "Beim „Altersvorsorge-Depot Relax“ der ING (Standarddepot) liegen die laufenden ETF-Kosten bei 0,2 % p.a (zzgl. Transaktionskosten)."
   },
   {
+   "angebot": "apoBank – apoBank Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.35,
+   "gefunden": 0.35,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "apoBankapoBank Altersvorsorgedepot\nongoing fund costs 0.31% to 0.35% p.a."
+  },
+  {
+   "angebot": "BarmeniaGothaer – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.52,
+   "gefunden": 0.52,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "BarmeniaGothaerStandarddepot\nfee of 0.40% p.a. on the accumulated capital plus fund costs; effective costs in the sample case 0.52 percentage points p.a. (40 years, 100% equity ETF)"
+  },
+  {
+   "angebot": "Commerzbank – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.8,
+   "gefunden": 0.8,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "CommerzbankAltersvorfreudedepot der Commerzbank\n0.8% p.a. per fund, no account costs; effective costs 0.80 percentage points p.a. (sample product information sheet, 40 years)"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "ConsorsbankStandarddepot\n€0 account and service fee; only the product costs of the ETFs and funds (plus standard market spreads and inducements)"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot Fokus",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "ConsorsbankStandarddepot Fokus\n€0 account and service fee; only the product costs of the ETFs and funds (plus standard market spreads and inducements)"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.1,
+   "gefunden": 0.1,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Deka / SparkassenDeka-Vorsorge\n0.1% p.a. (effective costs; account free of charge)announced"
+  },
+  {
+   "angebot": "Hannoversche – AltersvorsorgeDepot Standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.5,
+   "gefunden": 0.5,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Die HannoverscheAltersvorsorgeDepot Standard\nmax. 0.5% p.a., guaranteed over the entire contract term"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.19,
+   "gefunden": 0.19,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "DKBDKB: product name not yet published\n0.19% p.a. (ongoing ETF costs, no further DKB charges)"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Altersvorsorgedepot (mit Beratung)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.99,
+   "gefunden": 0.99,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "DWS / Deutsche BankDWS Altersvorsorgedepot (advice offering via Deutsche Bank / Postbank)\n0.99% p.a. (fee) plus any transaction costsannounced"
+  },
+  {
+   "angebot": "DYNO – DYNO Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.07,
+   "gefunden": 0.07,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "DYNODYNO Altersvorsorgedepot\nonly the ETF's ongoing fund costs (around 0.07% p.a.); no account or order feesannounced"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "flatexStandarddepot Core\n€0 account/contract fee, €0 order commission; TER refunded in the first 5 years, then max. 0.07% p.a. (plus standard market spreads)"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Plus",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.23,
+   "gefunden": 0.23,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "flatexStandarddepot Plus\n€0 account fee, €0 order commission (plus standard market spreads); product costs max. 0.23% p.a. (TER)"
+  },
+  {
    "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
    "feld": "kosten_dauer",
    "gespeichert": 0.2,
    "gefunden": 0.2,
-   "url": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/ing-altersvorsorge-depot-bietet-orientierung-und-flexibilitat-zu-attraktiven-preisen/",
-   "beleg": "Im Altersvorsorge-Depot Relax wählen Kundinnen und Kunden mittels Aktien-Anleihen-Quote selbst, wie chancenorientiert sie investieren möchten. Die Anlage erfolgt über zwei weltweit breit streuende, aktive ETFs. Die ING managt die Zusammense"
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "INGAltersvorsorge-Depot Relax\n0.2% p.a. ongoing product costs (plus transaction costs); no fees of ING's own"
+  },
+  {
+   "angebot": "justTRADE – AV-Depot Standard",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "justTRADEAV-Depot Standard\nfree of charge until the end of 2029: no account fees, no product costs (TER), plus spread; from 01.01.2030 account fee 0.15% plus TERannounced"
+  },
+  {
+   "angebot": "N26 – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "N26Standarddepot\n0% N26 service fee for life when opened between 1 January and 30 June 2027, 0.10% p.a. for Standarddepots opened from 1 July 2027; fund costs from 1 January 2029 (approx. 0.09% net TER)announced"
+  },
+  {
+   "angebot": "OSKAR – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.25,
+   "gefunden": 0.25,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "OskarOSKAR Altersvorsorgedepot\nCalendar year 2027: fund costs only, approx. 0.25% p.a.; from 1 January 2028 plus service fee 0.25% p.a., together 0.50% p.a.; in each case plus transaction costs"
+  },
+  {
+   "angebot": "R+V – AltersvorsorgeDepot standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.73,
+   "gefunden": 0.73,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "R+VR+V-AltersvorsorgeDepot standard\nEffective costs from 0.73% p.a. (depending on the investments, their costs and the contract term)"
+  },
+  {
+   "angebot": "Revolut – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "RevolutStandarddepot\n0% TER in the first 6 years; no account opening, custody or commission fees; after that the usual annual fund costs"
+  },
+  {
+   "angebot": "Scalable Capital – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Scalable CapitalAltersvorsorgedepot – Standard\n0% p.a. ETF costs (account, securities account, savings plans, orders, deposits and withdrawals €0), plus spreads"
+  },
+  {
+   "angebot": "TARGOBANK – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "TARGOBANKStandarddepot\nfree of charge for the first 2 years, then ongoing product costs of 0.14% to 0.15% p.a.; no custody fees"
+  },
+  {
+   "angebot": "Tomorrow – Tomorrow Pension",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.85,
+   "gefunden": 0.85,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "TomorrowTomorrow Pension\nAccount, management, savings plan and issue costs €0; fund costs 0.85% p.a. (equity fund) and 0.60% p.a. (bond fund); according to the page, total costs max. 0.85% per year"
+  },
+  {
+   "angebot": "Trade Republic – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "beleg": "Trade RepublicStandarddepot (product name not yet announced)\n€0 – 'completely free of charge' according to the provider (no account or savings plan fee, product costs waived on dozens of ETFs)"
   },
   {
    "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
@@ -76,12 +484,28 @@
    "beleg": "Smartbroker+ wirbt beim Standarddepot in den ersten drei Jahren mit null Euro Depotgebühr, null Euro Sparplankosten und null Euro Orderprovisionen. Selbst die laufenden ETF-Kosten werden in dieser Zeit erstattet. Danach fallen nur noch die "
   },
   {
+   "angebot": "R+V – AltersvorsorgeDepot standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.73,
+   "gefunden": 0.73,
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "beleg": "R+V-AltersvorsorgeDepot standard: ab 0,73 % Effektivkosten, zwei passive ETFs ohne Namen"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.19,
+   "gefunden": 0.19,
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "beleg": "Laufende ETF-Kosten (TER) 0,19 % im Jahr; keine DKB-Entgelte für Depotführung, Sparpläne"
+  },
+  {
    "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
    "feld": "kosten_start",
    "gespeichert": 0.1,
    "gefunden": 0.1,
    "url": "https://www.deutsche-bank.de/pk/versichern-und-vorsorgen/versicherungen-optimieren/altersvorsorge-reform.html",
-   "beleg": "Kosten des DWS Standarddepots über die Deutsche Bank: 0,10 % p.a. für die ersten zwei Jahre nach Abschluss danach 0,28 % p.a."
+   "beleg": "Kosten des DWS AltersvorsorgeDepots Standard ETFs über die Deutsche Bank2: 0,10 % pro Jahr in den ersten beiden Vertragsjahren danach 0,28 % pro Jahr"
   },
   {
    "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
@@ -89,7 +513,7 @@
    "gespeichert": 0.28,
    "gefunden": 0.28,
    "url": "https://www.deutsche-bank.de/pk/versichern-und-vorsorgen/versicherungen-optimieren/altersvorsorge-reform.html",
-   "beleg": "Kosten des DWS Standarddepots über die Deutsche Bank: 0,10 % p.a. für die ersten zwei Jahre nach Abschluss danach 0,28 % p.a."
+   "beleg": "Kosten des DWS AltersvorsorgeDepots Standard ETFs über die Deutsche Bank2: 0,10 % pro Jahr in den ersten beiden Vertragsjahren danach 0,28 % pro Jahr"
   },
   {
    "angebot": "Deutsche Bank – DWS Altersvorsorgedepot (mit Beratung)",
@@ -100,12 +524,220 @@
    "beleg": "Zu einem späteren Zeitpunkt beabsichtigt die Deutsche Bank, das Angebot um ein von der DWS entwickeltes beratungsbasiertes Vorsorgeangebot mit erweiterter Produktauswahl zu ergänzen. Das Entgelt soll 0,99 Prozent p.a. betragen."
   },
   {
-   "angebot": "OSKAR – Standarddepot",
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.4,
+   "gefunden": 0.4,
+   "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/",
+   "beleg": "Bei der Online-Tochter comdirect soll es ein güns­tigeres „Alters­vorsorgedepot Stan­dard“ mit ETF geben, die maximal 0,4 Prozent kosten sollen."
+  },
+  {
+   "angebot": "Hannoversche – AltersvorsorgeDepot Standard",
    "feld": "kosten_dauer",
    "gespeichert": 0.5,
    "gefunden": 0.5,
-   "url": "https://www.oskar.de/altersvorsorgedepot/standarddepot/",
-   "beleg": "Gesamtkosten rund 0,5 Prozent – jetzt für das Altersvorsorgedepot bei OSKAR vormerken"
+   "url": "https://www.etf-foerderrente.de/news/allianz-kosten-altersvorsorgedepot/",
+   "beleg": "Es liegt auf dem Niveau der DEVK (0,33 bis 0,46 % je nach Laufzeit) und der Hannoverschen (höchstens 0,5 %)."
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Basis",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.46,
+   "gefunden": 0.46,
+   "url": "https://www.etf-foerderrente.de/news/allianz-kosten-altersvorsorgedepot/",
+   "beleg": "Es liegt auf dem Niveau der DEVK (0,33 bis 0,46 % je nach Laufzeit) und der Hannoverschen (höchstens 0,5 %)."
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Basis",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.46,
+   "gefunden": 0.46,
+   "url": "https://www.presseportal.de/pm/36522/6394101",
+   "beleg": "Die DEVK Versicherungen starten zum Jahresbeginn 2027 mit einem kostengünstigen Standarddepot: Die Effektivkosten liegen je nach Laufzeit zwischen 0,33 und 0,46 Prozent."
+  },
+  {
+   "angebot": "Revolut – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Die laufenden Fondskosten von 0,08 Prozent pro Jahr erstattet Revolut für sechs Jahre, danach fallen sie regulär an."
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Deren laufende Kosten von 0,07 und 0,08 Prozent pro Jahr erstattet Quirion ebenso wie die Transaktionskosten innerhalb der ETFs."
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.08,
+   "gefunden": 0.08,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Deren laufende Kosten von 0,07 und 0,08 Prozent pro Jahr erstattet Quirion ebenso wie die Transaktionskosten innerhalb der ETFs."
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Die ETF-Kosten liegen bei maximal 0,07 Prozent pro Jahr und werden laut flatex für die ersten fünf Jahre ab Produktstart erstattet."
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.07,
+   "gefunden": 0.07,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Die ETF-Kosten liegen bei maximal 0,07 Prozent pro Jahr und werden laut flatex für die ersten fünf Jahre ab Produktstart erstattet."
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Beide kosten 0,09 Prozent pro Jahr, Depotführung und Sparplanausführung sind kostenlos. Die ETF-Kosten erstattet Finanzen invest bis Ende 2030 unabhängig davon, wie viel Ihr handelt."
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.09,
+   "gefunden": 0.09,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Beide kosten 0,09 Prozent pro Jahr, Depotführung und Sparplanausführung sind kostenlos. Die ETF-Kosten erstattet Finanzen invest bis Ende 2030 unabhängig davon, wie viel Ihr handelt."
+  },
+  {
+   "angebot": "N26 – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Die Kosten der ETFs von rund 0,09 Prozent fallen laut N26 erst ab dem 1. Januar 2029 an"
+  },
+  {
+   "angebot": "N26 – Standarddepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.09,
+   "gefunden": 0.09,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Die Kosten der ETFs von rund 0,09 Prozent fallen laut N26 erst ab dem 1. Januar 2029 an"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "beleg": "Im Standarddepot der Consorsbank kosten die beiden ETFs 0,12 und 0,1 Prozent pro Jahr"
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Basis",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.46,
+   "gefunden": 0.46,
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/",
+   "beleg": "Die eigene Mitteilung vom 19.11.2026 beziffert die Effektivkosten des Standarddepots DEVK-DepotRente Basis auf 0,33 Prozent bei 50 Jahren bis 0,46 Prozent bei 20 Jahren Ansparphase"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.2,
+   "gefunden": 0.2,
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/",
+   "beleg": "Relax mit „ING Global Equity ETF“ und „ING Global Fixed Income ETF“, „von der ING und Amundi entwickelt“, TER zusammen 0,20 Prozent"
+  },
+  {
+   "angebot": "N26 – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0.0,
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/",
+   "beleg": "Standarddepot: 0 % N26-Servicegebühr bei Eröffnung bis 30.06.2027, danach 0,10 % p. a. für neue Depots; Fondskosten (ca. 0,09 %) erst ab 2029"
+  },
+  {
+   "angebot": "Tomorrow – Tomorrow Pension",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.85,
+   "gefunden": 0.85,
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/",
+   "beleg": "Tomorrow Pension: Gesamtkosten höchstens 0,85 % p. a. (je nach Fondsmischung 0,60 % bis 0,85 %)"
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.finanzen.net/presse/red/finanzen-invest-startet-altersvorsorgedepot-mit-fuenf-standarddepots-und-erstattet-bei-welt-start-die-ter-bis-2030-16109637",
+   "beleg": "Beim Standarddepot „Welt Start“ erstattet Finanzen invest die ETF-Kosten (TER) von 0,09 Prozent pro Jahr bis Ende 2030 allen Kunden"
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.09,
+   "gefunden": 0.09,
+   "url": "https://www.finanzen.net/presse/red/finanzen-invest-startet-altersvorsorgedepot-mit-fuenf-standarddepots-und-erstattet-bei-welt-start-die-ter-bis-2030-16109637",
+   "beleg": "Beim Standarddepot „Welt Start“ erstattet Finanzen invest die ETF-Kosten (TER) von 0,09 Prozent pro Jahr bis Ende 2030 allen Kunden"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "feld": "kosten_start",
+   "gespeichert": 0.1,
+   "gefunden": 0.1,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Das DWS-Standarddepot über die Deutsche Bank soll in den ersten zwei Jahren 0,10 Prozent pro Jahr und danach 0,28 Prozent pro Jahr kosten."
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.28,
+   "gefunden": 0.28,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Das DWS-Standarddepot über die Deutsche Bank soll in den ersten zwei Jahren 0,10 Prozent pro Jahr und danach 0,28 Prozent pro Jahr kosten."
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Altersvorsorgedepot (mit Beratung)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.99,
+   "gefunden": 0.99,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Für das DWS-Altersvorsorgedepot mit Beratung nennt die Deutsche Bank 0,99 Prozent Kosten pro Jahr."
+  },
+  {
+   "angebot": "TARGOBANK – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Im Standard werden zwei Bausteine von Franklin Templeton kombiniert; die Gewichtung ist wählbar. Die ersten zwei Jahre werden als kostenlos beworben, danach nennt TARGOBANK laufende Produktkosten von 0,14 bis 0,15 Prozent pro Jahr"
+  },
+  {
+   "angebot": "UnitPlus – Altersvorsorgedepot",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.49,
+   "gefunden": 0.49,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Laut Anbieter sind 0,49 bis 0,55 Prozent kalkulierte Kosten pro Jahr vorgesehen: 0,30 Prozent UnitPlus-Kosten plus kalkulierte 0,19 bis 0,25 Prozent Produktkosten."
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.1,
+   "gefunden": 0.1,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Deka-Vorsorge investiert in zwei ETFs und nennt laufende Kosten von 0,1 Prozent pro Jahr"
+  },
+  {
+   "angebot": "Fidelity – Fidelity VorsorgeDepot (Standarddepot)",
+   "feld": "kosten_dauer",
+   "gespeichert": 0.35,
+   "gefunden": 0.35,
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "beleg": "Das standardisierte Fidelity VorsorgeDepot investiert über einen Lebenszyklus in einen globalen Aktien-ETF und einen defensiven Anleihen-ETF; genannt werden rund 0,35 Prozent Produktkosten pro Jahr vom durchschnittlichen Depotwert plus 1 Eu"
   }
  ],
  "verworfen": [
@@ -122,7 +754,7 @@
   {
    "angebot": "Scalable Capital – Selbst entscheiden",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://de.scalable.capital/en/newsroom/fixed-term"
+   "url": "https://help.scalable.capital/altersvorsorgedepot-bad26aed/welche-kosten-fallen-f%C3%BCr-das-altersvorsorgedepot-an-80b882a3"
   },
   {
    "angebot": "Trade Republic – Standarddepot",
@@ -132,9 +764,9 @@
    "url": "https://traderepublic.com/en-de/altersvorsorgedepot"
   },
   {
-   "angebot": "Trade Republic – Freies Depot",
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://traderepublic.com/en-de/altersvorsorgedepot"
+   "url": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/ing-altersvorsorge-depot-bietet-orientierung-und-flexibilitat-zu-attraktiven-preisen/"
   },
   {
    "angebot": "ING – Altersvorsorge-Depot Aktiv",
@@ -143,18 +775,24 @@
   },
   {
    "angebot": "flatex / Degiro – Standarddepot Core",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "feld": "kosten_start",
+   "wert": 0,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.flatex.de/altersvorsorgedepot/"
   },
   {
-   "angebot": "flatex / Degiro – Standarddepot Plus",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "feld": "kosten_dauer",
+   "wert": 0.06,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.flatex.de/altersvorsorgedepot/"
   },
   {
-   "angebot": "flatex / Degiro – Altersvorsorgedepot Flex",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://www.flatex.de/altersvorsorgedepot/"
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "feld": "kosten_start",
+   "wert": 0.1,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich"
   },
   {
    "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
@@ -180,15 +818,123 @@
   },
   {
    "angebot": "SMARTBROKER+ – Standarddepot",
-   "feld": "kosten_dauer",
-   "wert": 0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.smartbrokerplus.de/de-de/altersvorsorgedepot/"
-  },
-  {
-   "angebot": "SMARTBROKER+ – Standarddepot",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.smartbrokerplus.de/de-de/blog/altersvorsorgedepot-konditionen/"
+  },
+  {
+   "angebot": "HUK-COBURG – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Tomorrow – Tomorrow Pension",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Scalable Capital – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "justTRADE – AV-Depot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "OSKAR – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Allianz – Altersvorsorge Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Basis (Standardprodukt mit aktiven ETFs)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Basis",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Revolut – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "apoBank – apoBank Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Ginmon – Ginmon AVD",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Finanzen invest – Weitere Standarddepots (Megatrends, Research Choice, Fonds aktiv)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Commerzbank – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "UmweltBank – Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Basis",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "UnitPlus – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Fidelity – Fidelity VorsorgeDepot (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/konditionen/"
+  },
+  {
+   "angebot": "Traders Place – Standarddepot (drei Modelle)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot"
   },
   {
    "angebot": "Traders Place – Standarddepot (drei Modelle)",
@@ -206,18 +952,9 @@
    "url": "https://reisetopia.de/news/traders-place-konditionen-altersvorsorgedepot/"
   },
   {
-   "angebot": "Bitpanda – Bitpanda Vorsorge Standard",
-   "feld": "kosten_start",
-   "wert": 0.0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.bitpanda.com/en/altersvorsorgedepot"
-  },
-  {
-   "angebot": "Bitpanda – Bitpanda Vorsorge Standard",
-   "feld": "kosten_dauer",
-   "wert": 0.0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.bitpanda.com/en/altersvorsorgedepot"
+   "angebot": "DWS (Direktvertrieb) – DWS VorsorgeDepot (ETF, aktive ETFs, Fonds, Comfort)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.deutsche-bank.de/pk/versichern-und-vorsorgen/versicherungen-optimieren/altersvorsorge-reform.html"
   },
   {
    "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
@@ -269,8 +1006,10 @@
    "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
   },
   {
-   "angebot": "flatex / Degiro – Altersvorsorgedepot Flex",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "angebot": "Trade Republic – Standarddepot",
+   "feld": "kosten_dauer",
+   "wert": 0,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
   },
   {
@@ -329,6 +1068,80 @@
    "url": "https://www.quirion.de/en/retire"
   },
   {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.comdirect.de/altersvorsorge/altersvorsorgedepot-standard.html"
+  },
+  {
+   "angebot": "Consorsbank – Altersvorsorgedepot (flexibel)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.consorsbank.de/web/Sparen-Anlegen/Anlegen/Altersvorsorgedepot"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.consorsbank.de/web/Sparen-Anlegen/Anlegen/Altersvorsorgedepot"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot Fokus",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.consorsbank.de/web/Sparen-Anlegen/Anlegen/Altersvorsorgedepot"
+  },
+  {
+   "angebot": "Bitpanda – Bitpanda Vorsorge Standard",
+   "feld": "kosten_start",
+   "wert": 0,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Bitpanda – Bitpanda Vorsorge Standard",
+   "feld": "kosten_dauer",
+   "wert": 0,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Scalable Capital – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "SMARTBROKER+ – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/"
+  },
+  {
    "angebot": "Raisin (WeltSparen) – Standarddepot",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.raisin.com/de-de/altersvorsorgedepot/"
@@ -349,33 +1162,674 @@
    "url": "https://www.oskar.de/altersvorsorgedepot/"
   },
   {
+   "angebot": "Allianz – Altersvorsorge Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/news/allianz-kosten-altersvorsorgedepot/"
+  },
+  {
+   "angebot": "Allianz – AltersvorsorgeDepot InvestFlex",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/news/allianz-kosten-altersvorsorgedepot/"
+  },
+  {
+   "angebot": "Allianz – AltersvorsorgeVertrag InvestFlex80",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.etf-foerderrente.de/news/allianz-kosten-altersvorsorgedepot/"
+  },
+  {
+   "angebot": "N26 – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "N26 – Selbstentscheider",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Scalable Capital – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Scalable Capital – Selbst entscheiden",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Trade Republic – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Trade Republic – Freies Depot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Aktiv",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Plus",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "flatex / Degiro – Altersvorsorgedepot Flex",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-VorsorgePlus (aktiv gemanagt)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "SMARTBROKER+ – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "SMARTBROKER+ – Freies Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Traders Place – Standarddepot (drei Modelle)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Bitpanda – Bitpanda Vorsorge Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Bitpanda – Bitpanda Vorsorge Flex",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Altersvorsorgedepot (mit Beratung)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "DWS (Direktvertrieb) – DWS VorsorgeDepot (ETF, aktive ETFs, Fonds, Comfort)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Basis (Standardprodukt mit aktiven ETFs)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Pro (aktiv gemanagt)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Garantie",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "quirion – Individuelles Depot (Pro)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Flexibel",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot Fokus",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Consorsbank – Altersvorsorgedepot (flexibel)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Raisin (WeltSparen) – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Raisin (WeltSparen) – Vermögensverwaltung",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Fidelity – Fidelity VorsorgeDepot (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Hannoversche – AltersvorsorgeDepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "OSKAR – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Allianz – Altersvorsorge Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Allianz – AltersvorsorgeDepot InvestFlex",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Allianz – AltersvorsorgeVertrag InvestFlex80",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Württembergische – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Württembergische – ZukunftsDepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Württembergische – ZukunftsGarant",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Zurich – Standarddepot (eines Kooperationspartners)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Zurich – Altersvorsorgedepot ohne Garantie",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Zurich – Versicherungslösung mit 80 % Garantie",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Basis",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "DEVK – DEVK-DepotRente Garantie (später)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "CosmosDirekt – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Commerzbank – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "UnitPlus – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Basis",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Sunrise – Altersvorsorge Plus",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Openbank / Santander – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Debeka – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "LIQID – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "LVM – Altersvorsorgedepot (ETF-Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Provinzial – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "InterRisk – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Whitebox – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Evergreen – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "growney – Altersvorsorgedepot (mit Vanguard)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Finanzen invest – Weitere Standarddepots (Megatrends, Research Choice, Fonds aktiv)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "TARGOBANK – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Revolut – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "justTRADE – AV-Depot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "R+V – AltersvorsorgeDepot standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "BarmeniaGothaer – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Ginmon – Ginmon AVD",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "HUK-COBURG – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "UmweltBank – Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "DYNO – DYNO Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "apoBank – apoBank Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Accountable – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
+   "angebot": "Tomorrow – Tomorrow Pension",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf"
+  },
+  {
    "angebot": "CosmosDirekt – Standarddepot",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.cosmosdirekt.de/standarddepot/"
   },
   {
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "SMARTBROKER+ – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Traders Place – Standarddepot (drei Modelle)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Basis (Standardprodukt mit aktiven ETFs)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Pro (aktiv gemanagt)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/"
+  },
+  {
+   "angebot": "quirion – Individuelles Depot (Pro)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/"
+  },
+  {
+   "angebot": "Scalable Capital – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Trade Republic – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Plus",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-VorsorgePlus (aktiv gemanagt)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Deutsche Bank – DWS Altersvorsorgedepot (mit Beratung)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "quirion – Individuelles Depot (Pro)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Flexibel",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot Fokus",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Raisin (WeltSparen) – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "Fidelity – Fidelity VorsorgeDepot (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "TARGOBANK – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "justTRADE – AV-Depot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/"
+  },
+  {
+   "angebot": "OSKAR – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.robo-radar.com/altersvorsorgedepot"
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.robo-radar.com/altersvorsorgedepot"
+  },
+  {
+   "angebot": "Raisin (WeltSparen) – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.robo-radar.com/altersvorsorgedepot"
+  },
+  {
+   "angebot": "Fidelity – Fidelity VorsorgeDepot (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.robo-radar.com/altersvorsorgedepot"
+  },
+  {
+   "angebot": "Finanzen invest – Standarddepot Welt Start",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzeninvest.de/altersvorsorgedepot/"
+  },
+  {
+   "angebot": "Finanzen invest – Weitere Standarddepots (Megatrends, Research Choice, Fonds aktiv)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzeninvest.de/altersvorsorgedepot/"
+  },
+  {
+   "angebot": "Finanzen invest – Weitere Standarddepots (Megatrends, Research Choice, Fonds aktiv)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.finanzen.net/presse/red/finanzen-invest-startet-altersvorsorgedepot-mit-fuenf-standarddepots-und-erstattet-bei-welt-start-die-ter-bis-2030-16109637"
+  },
+  {
+   "angebot": "flatex / Degiro – Standarddepot Core",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "SMARTBROKER+ – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "DKB – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "Consorsbank – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "apoBank – apoBank Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
    "angebot": "Commerzbank – Altersvorsorgedepot",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://www.commerzbank.de/privatkunden/investieren/depot/altersvorsorgedepot/"
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
   },
   {
-   "angebot": "UnitPlus – Altersvorsorgedepot",
-   "feld": "kosten_dauer",
-   "wert": 0.52,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://unitplus.eu/altersvorsorgedepot"
-  },
-  {
-   "angebot": "Sunrise – Altersvorsorgedepot",
-   "feld": "kosten_dauer",
-   "wert": 0.0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.sunrise.app/de/blog-post/altersvorsorgedepot-was-bekomme-ich-vom-staat"
-  },
-  {
-   "angebot": "finanzen.net zero – Altersvorsorgedepot",
+   "angebot": "Raisin (WeltSparen) – Standarddepot",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://finanzen.net/ratgeber/?p=18587"
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "Accountable – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "Tomorrow – Tomorrow Pension",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "quirion – Standard-Depotvertrag",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "OSKAR – Standarddepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "Ginmon – Ginmon AVD",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "Union Investment (Volks- und Raiffeisenbanken) – UniVorsorge Basis (Standardprodukt mit aktiven ETFs)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "R+V – AltersvorsorgeDepot standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
+  },
+  {
+   "angebot": "Hannoversche – AltersvorsorgeDepot Standard",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter"
   }
  ],
  "nicht_lesbar": []
