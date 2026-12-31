@@ -21,6 +21,7 @@ image_alt: "Foto zum Thema: A gleaming golden vault door stands open"
 image_credit: "Foto: Lu auf Unsplash"
 image_source: https://unsplash.com/photos/a-gleaming-golden-vault-door-stands-open-Hk8kt6aVxQY?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@lucaakalu?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/fsk.png
 ---
 Fast 20 Prozent Rendite: Wer im Dezember nach Dividenden sucht, stößt auf FS KKR Capital (Kürzel FSK) und wundert sich. Ein Konzern, hinter dem der Finanzinvestor KKR steht, zahlt auf den aktuellen Kurs von knapp 11 Dollar gerechnet rund ein Fünftel pro Jahr. So eine Zahl ruft die Frage nach dem Haken fast von selbst herbei. Die Antwort liegt im Portfolio, in den ausgefallenen Krediten und in der Hilfe, die KKR in diesem Jahr schon geleistet hat.
 
