@@ -1,5 +1,5 @@
 ---
-title: "Der Zoll, mit dem niemand mehr rechnete: Trump lenkt das Kupfer zurück in die USA"
+title: "Keiner rechnete mehr damit: Trump erhöht doch die Zölle und treibt den Kupferpreis"
 description: "Ab Neujahr verlangen die USA 15 % Zoll auf raffiniertes Kupfer, 2028 das Doppelte. Der Preis in New York springt, und die Arbitrage nach China steht auf dem Kopf. Wer gewinnt und wer sich verrechnet hat."
 date: 2026-12-31 11:32
 author: "Kilian Treß"
@@ -8,11 +8,12 @@ category: Analyse
 typ: artikel
 quelle_name: "Weißes Haus (Proklamation vom 30. Dezember 2026), Reuters, Financial Times, CRU, SMM, Aktien-Hub"
 kein_logo: ja
-image: assets/magazin/kupferzoll-chuquicamata-panorama-foto.jpg
-image_alt: "Blick in den riesigen Kupfertagebau Chuquicamata in Chile mit seinen Terrassen unter blauem Himmel"
-image_credit: "Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0 (Ausschnitt)"
-image_source: "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_110-112_PAN.JPG"
-image_lizenz: "CC BY-SA 4.0"
+image: assets/magazin/kupferzoll-containerhafen-hamburg-foto.jpg
+image_alt: "Containerschiffe von Maersk und MSC unter den Kränen eines Hafenterminals"
+image_credit: "Foto: Dominik Luckmann"
+image_artist_url: "https://unsplash.com/de/@exdigy"
+image_source: "https://unsplash.com/photos/SInhLTQouEk"
+image_lizenz: "Unsplash"
 story_chart: assets/magazin/kupferzoll-aufschlag-new-york-london.png
 story_kopf: "Kupfer: New York +10 % nach Trumps Zoll"
 story_text: "Trump verlangt ab Neujahr 15 Prozent Zoll auf raffiniertes Kupfer, 2028 sollen es 30 Prozent sein. Noch Mitte Dezember hatte der Markt das praktisch abgeschrieben.\nWer sein Metall zuletzt aus den USA nach China verschifft hat, ärgert sich jetzt. Wer es in amerikanischen Hallen liegen ließ, gewinnt: Kupfer ist in New York wieder deutlich teurer als in London.\nGanz glaubt der Markt dem Zoll aber nicht. In den USA lagert etwa ein Jahresverbrauch, und Lieferländer wie Chile dürften über Ausnahmen verhandeln."
