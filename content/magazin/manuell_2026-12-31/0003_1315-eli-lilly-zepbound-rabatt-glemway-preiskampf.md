@@ -1,7 +1,7 @@
 ---
-title: "Einen Tag bevor Novos neue Spritze startet: Lilly lockt Zepbound-Kunden mit Rabatt"
+title: "Kurz bevor Novos neue Spritze startet: Lilly lockt Zepbound-Kunden mit Rabatt"
 description: "Eli Lilly senkt den Einstiegspreis für Zepbound um 100 Dollar im Monat, pünktlich zu den guten Vorsätzen und kurz vor dem Start von Glemway. Was der Preiskampf für die Aktie bedeutet."
-date: 2026-12-31 13:15
+date: 2026-12-31 13:12
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
@@ -10,13 +10,11 @@ quelle_name: "Eli Lilly (Mitteilung vom 31. Dezember 2026, Quartalsbericht Q3 20
 logo_name: "Eli Lilly"
 logo_symbol: LLY
 logo_file: assets/logos/lly.png
-foto_fokus: "injection pen weight loss, Abnehmspritze, Person setzt eine Spritze oder Injektionspen auf hellem Grund, keine Markennamen"
-foto_branche: "Pharma"
 story_chart: assets/magazin/zepbound-rabatt-preisvergleich-selbstzahler.png
 story_kopf: "Lilly gibt 100 $ Rabatt auf Zepbound"
 story_text: "Neujahr ist die Zeit der guten Vorsätze, und Eli Lilly will daran verdienen. Wer die Abnehmspritze Zepbound selbst bezahlt, bekommt in den ersten zwei Monaten je 100 Dollar Rabatt.\nDer Zeitpunkt hat einen zweiten Grund: Anfang Januar bringt Novo Nordisk seine neue Spritze Glemway in die Apotheken, und die ist beim Einstieg noch günstiger.\nBisher geht die Rechnung für Lilly auf. Die Preise sinken, doch die verkaufte Menge wächst viel schneller. Ob das 2027 so bleibt, zeigt der Ausblick im Februar."
 image: https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8aW5qZWN0aW9uJTIwcGVuJTIwYW5kJTIwdGFwZSUyMG1lYXN1cmV8ZW58MXwwfHx8MTc5ODcxODk0Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Close-up of an insulin injection being taken for Type 1 diabetes in South Africa."
+image_alt: "Nahaufnahme: Eine Person setzt sich eine Insulinspritze"
 image_credit: "Foto: Sweet Life auf Unsplash"
 image_source: https://unsplash.com/photos/a-person-holding-an-insulin-injection-0rXHOonM9Ug?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@sweetlifediabetes?utm_source=dividenden-rechner&utm_medium=referral
