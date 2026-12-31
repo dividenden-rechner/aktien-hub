@@ -16,6 +16,11 @@ story_chart: assets/magazin/fsk-kurs-monat-2026-12-31.png
 story_image: assets/magazin/fsk-ausschuettung-nii-2025-2026.png
 story_kopf: "FS KKR: Warum die Dividende so hoch ist"
 story_text: "FS KKR Capital zahlt zum Jahresende 0,44 Dollar regulär plus 0,20 Dollar extra. Aufs Jahr gerechnet sind das bei einem Kurs von knapp 11 Dollar fast 20 Prozent Rendite.\nDer Grund liegt im Kurs: Die Aktie kostet nur 60 Prozent des Substanzwerts. Die Dividende wurde 2026 bereits dreimal angepasst, von 0,70 auf zuletzt 0,44 Dollar im Quartal, und KKR hat im Frühjahr 600 Millionen Dollar an Hilfen zugesagt.\nDer Ertrag deckt die reguläre Ausschüttung gerade so, und zwar mit Hilfe einer Sonderzahlung von Belk und einem Gebührenverzicht. Ohne diese Stützen läge er unter 0,44 Dollar."
+image: https://images.unsplash.com/photo-1777652062282-9b2985cd28d9?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8aGVhdnklMjBzdGVlbCUyMGJhbmslMjB2YXVsdCUyMGRvb3IlMjBvcGVufGVufDF8MHx8fDE3OTg3MzYzNTR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: A gleaming golden vault door stands open"
+image_credit: "Foto: Lu auf Unsplash"
+image_source: https://unsplash.com/photos/a-gleaming-golden-vault-door-stands-open-Hk8kt6aVxQY?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@lucaakalu?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Fast 20 Prozent Rendite: Wer im Dezember nach Dividenden sucht, stößt auf FS KKR Capital (Kürzel FSK) und wundert sich. Ein Konzern, hinter dem der Finanzinvestor KKR steht, zahlt auf den aktuellen Kurs von knapp 11 Dollar gerechnet rund ein Fünftel pro Jahr. So eine Zahl ruft die Frage nach dem Haken fast von selbst herbei. Die Antwort liegt im Portfolio, in den ausgefallenen Krediten und in der Hilfe, die KKR in diesem Jahr schon geleistet hat.
 
