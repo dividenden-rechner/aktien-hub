@@ -20,102 +20,53 @@ image_credit: "Foto: Rawpixel (gemeinfrei)"
 image_source: https://www.rawpixel.com/
 image_lizenz: "Rawpixel, gemeinfrei, von Divi bereitgestellt"
 ---
-Warren Buffett konnte schwierige Dinge schnell und einfach erklären, und er sah sie oft anders als die meisten anderen. Dass er sich früh erklärte, zeigt ein Aufsatz, den er mit 21 Jahren schrieb. Er erschien im Dezember 1951 in der Fachzeitung The Commercial and Financial Chronicle unter dem Titel „The Security I Like Best“ und begründete, warum ihn der Autoversicherer Geico besonders reizte.
+Warren Buffett hatte lange Angst davor, vor Publikum zu sprechen. Erst ein Rhetorikkurs von Dale Carnegie half ihm. Später erklärte er einigen der wichtigsten Leute der Welt, wie die Wirtschaft funktioniert. Im Juli 2010 sprach er im Oval Office mit Barack Obama über die Lage der Wirtschaft.
 
-Das Reden vor Publikum fiel ihm lange schwer. Er hatte nach eigener Aussage Angst davor und besuchte später einen Rhetorikkurs von Dale Carnegie. Dass er trotzdem zu einem der gefragtesten Erklärer der Börse wurde, lag an seiner Art, Bilder und Vergleiche zu benutzen, die jeder sofort versteht.
-
-Im Juli 2010 traf er sich mit Barack Obama im Oval Office. Berichten zufolge ging es um die Wirtschaft und die Reform der Energiepolitik. Buffett soll dabei gewarnt haben, die Wirtschaft sei erst zu etwa 40 bis 50 Prozent wieder auf den Beinen.
-
-Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
-
-![Kursverlauf der Berkshire-Aktie vom 1. bis zum 30. Dezember 2026, Schlusskurse in Euro](/assets/magazin/buffett-berkshire-kurs-dezember-2026.png)
+Schon mit 21 Jahren zeigte er, wie er denkt. Damals schrieb er, welche Aktie er am liebsten hielt: den Autoversicherer Geico. Wer den Aufsatz nicht selbst lesen will, bekommt hier die Kurzfassung.
 
 !!! kurz "Kurz gesagt"
-    **Die Idee:** Geico verkaufte Autoversicherungen direkt und ohne Vertreter. Der Kostenvorteil ließ 1949 einen Gewinn von 27,5 Prozent der Prämien übrig, der Branchenschnitt lag bei 6,7 Prozent.
-    **Der Preis:** Die Aktie kostete damals rund das Achtfache des Gewinns von 1950.
-    **Der Verlauf:** Buffett verkaufte 1952 zu früh, Geico geriet 1976 an den Rand der Pleite und kam danach Schritt für Schritt zu Berkshire.
-    **Heute:** Geico verdient im dritten Quartal 2026 spürbar weniger. Die Schaden-Kosten-Quote stieg von 84,3 auf 91,4 Prozent.
+    **Die Idee:** Geico verkaufte Autoversicherungen direkt an die Kunden, ohne Vertreter.
+    **Der Preis:** Buffett zahlte etwa das Achtfache des Gewinns von 1950.
+    **Heute:** Die Schaden-Kosten-Quote stieg im dritten Quartal 2026 auf 91,4 Prozent.
 
-## Was Buffett 1951 schrieb
+## Die Idee
 
-Der Artikel beginnt mit einer These gegen die Stimmung der Zeit. Die meisten Branchen hätten fünf Jahre Hochkonjunktur und Rekorddividenden erlebt, der Autoversicherer dagegen nicht. Nach den hohen Verlusten der unmittelbaren Nachkriegszeit hatte sich die Lage 1949 gebessert, 1950 rutschten die Schadenversicherer aber wieder ins zweitschlechteste Jahr seit 15 Jahren. Auf Basis der normalen Ertragskraft und des Vermögens erschienen Buffett viele dieser Aktien unterbewertet. Hinzu kam, dass die Autoversicherung für die meisten Käufer als Notwendigkeit galt und die Verträge jedes Jahr zu neuen Tarifen erneuert wurden.
+Nach dem Zweiten Weltkrieg wollten in den USA fast alle ein Auto kaufen. Neue Autobahnen führten quer durchs Land, und der Verkehr wuchs. Wer ein Auto hat, braucht eine Versicherung, und die wird bei jedem Auto fällig.
+
+Das Bild dafür ist der Schaufelverkäufer. Zur Zeit des Goldrauschs verdienten oft die mehr, die Schaufeln verkauften, als die Goldsucher selbst. Ein Autoversicherer verdient an jedem Auto, egal wer am Ende gewinnt.
+
+## Was an der Idee besonders war
+
+Geico verkaufte seine Policen direkt, ohne Vertreter, die Provisionen kassieren. Das senkte die Kosten, und das Unternehmen konnte günstiger anbieten und trotzdem mehr verdienen. Buffett sah darin einen Vorteil, den Konkurrenten mit Vertretern nur schwer nachbauen konnten.
+
+Dazu kam der Preis. Buffett zahlte nur das Achtfache des Gewinns eines schwachen Jahres. Er war überzeugt, dass der Kurs das Wachstum des Unternehmens noch nicht enthielt.
+
+## Der Artikel von 1951
 
 ![Der Artikel „The Security I Like Best“ von Warren Buffett in der Commercial and Financial Chronicle vom 6. Dezember 1951](/assets/magazin/buffett-geico-1951-chronicle.jpg)
 *Faksimile: Warren E. Buffett, „The Security I Like Best“, The Commercial and Financial Chronicle, 6. Dezember 1951.*
 
-Geico, damals noch mit dem vollen Namen Government Employees Insurance Company, bediente eine ausgewählte Kundschaft: Beamte und Angestellte des Bundes, der Bundesstaaten und der Kommunen, Offiziere, Veteranen, Hochschullehrer und Aktionäre. Das Unternehmen hatte weder Vertreter noch Filialen. Die Versicherten bekamen ihre Policen mit Rabatten von bis zu 30 Prozent auf die üblichen Tarife, Schäden bearbeiteten rund 500 Mitarbeiter im ganzen Land. Das war der Kern von Buffetts Überlegung: Wer keine Provisionen zahlt, kann billiger anbieten und verdient dennoch mehr.
+Der Artikel erschien am 6. Dezember 1951 in der Fachzeitung The Commercial and Financial Chronicle. Buffett war im Januar desselben Jahres nach Washington gefahren und hatte sich die Firma angeschaut, bevor er schrieb. Sein Argument war einfach: Geico war gut geführt, hatte einen Kostenvorteil und wurde an der Börse zu billig gehandelt.
 
-Die Zahlen, die er dafür anführte, sind deutlich:
+## Was das für Aktionäre heute bedeutet
 
-| Jahr | Prämieneinnahmen | Versicherte |
-|---|---|---|
-| 1936 | 103.697 Dollar | 3.754 |
-| 1940 | 768.058 Dollar | 25.514 |
-| 1945 | 1,64 Millionen Dollar | 51.697 |
-| 1950 | 8,02 Millionen Dollar | 143.944 |
+Ein Autoversicherer verdient nur dann, wenn die Prämien höher sind als die Schäden und die Kosten zusammen. Man kauft deshalb nicht die Geschichte, sondern die Zahlen dahinter. Die Frage ist, ob der Kostenvorteil bleibt, wenn die Konkurrenz aufholt.
 
-*Wachstum von Geico bis 1950, wie in Buffetts Artikel angegeben.*
+![Berkshire Hathaway: Kursverlauf der Berkshire-Aktie vom 1. bis zum 30. Dezember 2026](/assets/magazin/buffett-berkshire-kurs-dezember-2026.png)
 
-Entscheidender war die Marge. 1949 blieben Geico nach Abzug von Schäden und Kosten 27,5 Prozent der verdienten Prämien als Gewinn aus dem Versicherungsgeschäft, im Schnitt von 135 Schadenversicherern waren es 6,7 Prozent. 1950 fiel Geico auf 18,0 Prozent, die Branche auf 3,0 Prozent. Im ersten Halbjahr 1951 schrieben fast alle Versicherer in Haftpflicht und Sachschäden rote Zahlen, Geico verdiente knapp über 9 Prozent. Dazu kamen ein Verwaltungsratschef, den Buffett als seinen Lehrer verehrte, und ein Verwaltungsrat, der zusammen etwa ein Drittel der Aktien hielt.
+## Worauf man bei Versicherern schaut
 
-Auch den Preis nannte er offen. Der Gewinn je Aktie lag 1950 bei 3,92 Dollar, ein Jahr zuvor bei 4,71 Dollar, und für 1951 erwartete Buffett einen weiteren Rückgang. Zum aktuellen Kurs, dem Achtfachen des Gewinns von 1950, werde „offenbar nichts für das enorme Wachstumspotenzial“ bezahlt. Das ist die ganze Wette: ein schwaches Jahr der Branche, ein Unternehmen mit besserer Kostenstruktur und ein Preis, der das Wachstum nicht enthielt.
+**Die Schaden-Kosten-Quote.** Sie zeigt, wie viel von jedem eingenommenen Euro übrig bleibt. Unter 100 Prozent verdient der Versicherer mit dem Geschäft selbst Geld. Geico lag im dritten Quartal 2026 bei 91,4 Prozent, im Vorjahr bei 84,3 Prozent.
 
-## Der Samstag in Washington und der zu frühe Verkauf
+**Kundenbindung und Wachstum.** Wer Kunden verliert, verliert später auch Prämien. Gute Preise nützen nur, wenn die Kunden bleiben.
 
-Der Artikel war das Ergebnis harter Recherche. Buffett hatte im Januar 1951 an einem Samstag den Zug nach Washington genommen, nachdem er erfahren hatte, dass sein Professor Benjamin Graham bei Geico im Verwaltungsrat saß. Das Büro war geschlossen, er klopfte, bis ein Hausmeister öffnete. Im Haus arbeitete nur Lorimer Davidson, später Vorstandschef von Geico, und nahm sich vier Stunden Zeit für den jungen Studenten.
+**Der Preis über mehrere Jahre.** Der Gewinn eines Versicherers schwankt stark, mit Naturkatastrophen und Schadenhäufigkeit. Ein einzelnes gutes oder schlechtes Jahr sagt wenig.
 
-Buffett kaufte 1951 zusammen 350 Aktien für 10.282 Dollar, zum Jahresende war das Paket 13.125 Dollar wert und machte mehr als 65 Prozent seines Vermögens aus. Er nannte Geico später seine „erste Geschäftsliebe“. Bereits 1952 verkaufte er die Aktien für 15.259 Dollar, ein Gewinn von rund 48 Prozent, und steckte das Geld in einen anderen Versicherer. Hätte er gehalten, wären die Anteile 20 Jahre später etwa 1,3 Millionen Dollar wert gewesen, wie er selbst rechnete.
+## Was Greg Abel heute sagt
 
-## Von der Beinahe-Pleite zum Kernstück von Berkshire
+Greg Abel führt Berkshire Hathaway seit Anfang 2026. In seinem ersten Aktionärsbrief schrieb er sinngemäß, die kräftigen Preiserhöhungen bei Geico hätten die Margen wiederhergestellt, aber die Kundenbindung gekostet. Die Preissenkungen der Konkurrenz könnten diesen Druck bis ins Jahr 2026 verlängern.
 
-Die Geschichte von Geico verlief danach nicht geradlinig. Mitte der 1970er Jahre geriet das Unternehmen an den Rand der Pleite, die Aktie verlor mehr als 95 Prozent. Buffett holte mit Jack Byrne einen neuen Chef und kaufte nach und nach Anteile: Zwischen 1976 und 1980 erwarb Berkshire gut ein Drittel für 47 Millionen Dollar. Weil Geico eigene Aktien zurückkaufte, stieg der Anteil mit den Jahren auf rund die Hälfte, ohne dass Berkshire nachkaufen musste. Am 2. Januar 1996 übernahm Berkshire den Rest für 2,3 Milliarden Dollar, 70 Dollar je Aktie. Der Marktanteil von Geico stieg danach von 2,5 auf 8,1 Prozent.
-
-Der Fall von 1976 gehört zur Lehre dazu. Auch ein Unternehmen mit überlegenem Geschäftsmodell kann in Schieflage geraten. Der Kostenvorteil allein schützt nicht vor Rückschlägen, deshalb prüfte Buffett Geico später noch einmal von Grund auf.
-
-## Geico in Zahlen: vom Verlustjahr zum Rekord und zurück
-
-Wie schwer der Kostenvorteil wiegt, zeigt die Entwicklung seit 2020. Geico erzielte 2020 mit rund 35 Milliarden Dollar Prämien einen Gewinn von 3,4 Milliarden Dollar vor Steuern. Dann folgte der Absturz: 2021 blieben 1,3 Milliarden, 2022 stand ein Verlust von 1,9 Milliarden Dollar. Die Schadenquote stieg 2022 um 10,9 Punkte auf 93,1 Prozent, die Schaden-Kosten-Quote auf 104,8 Prozent, Geico gab also mehr aus, als es an Prämien einnahm.
-
-![Geico: Prämien und Gewinn aus dem Versicherungsgeschäft von 2020 bis 2025](/assets/magazin/geico-praemien-gewinn-2020-2025.png)
-*Prämien 2020, 2024 und 2025 aus den veröffentlichten Wachstumsraten berechnet und gerundet.*
-
-Die Wende kam mit höheren Preisen je Vertrag, selteneren Schäden und geringeren Werbeausgaben. 2023 verdiente Geico wieder 3,6 Milliarden Dollar, 2024 mit 7,8 Milliarden Dollar so viel wie nie zuvor. Die Schaden-Kosten-Quote fiel auf 81,5 Prozent, ein Wert, der deutlich näher an den rechnerischen 72,5 Prozent von 1949 liegt. Die Kostenquote sank auf 9,7 Prozent. Dazu trug ein harter Sparkurs bei: Die Belegschaft schrumpfte 2023 um 20 und 2024 um 8 Prozent, von mehr als 42.000 Beschäftigten im Jahr 2020 auf rund 28.000. Buffett lobte im Aktionärsbrief zum Jahr 2024, Geico sei „ein lange gehaltenes Juwel“ gewesen, das „aufpoliert“ werden musste, und dankte dem damaligen Geico-Chef Todd Combs.
-
-![Geico: Schaden-Kosten-Quote von 2020 bis 2025](/assets/magazin/geico-schaden-kosten-quote-2020-2025.png)
-*Schaden-Kosten-Quote in Prozent der verdienten Prämien, Berkshire Hathaway.*
-
-2025 ging der Gewinn auf 6,8 Milliarden Dollar zurück, die Quote stieg auf 84,7 Prozent. Die Kostenquote sprang um 2,7 Punkte auf 12,4 Prozent, weil Geico mehr für Werbung und neue Kunden ausgab und die Belegschaft erstmals seit 2020 wieder um knapp 5 Prozent auf 29.541 wuchs. Die Prämien stiegen um 5,3 Prozent, getragen von mehr Verträgen. Ein Schwachpunkt bleibt die Schadenseite: Während State Farm, Progressive und Allstate ihre Schadenquoten 2025 um 2 bis fast 10 Punkte verbesserten, verschlechterte sich die von Geico leicht. Beim Wachstum liegt Geico zurück: Progressive hat Geico 2022 bei den gezeichneten Prämien überholt und kam 2024 auf 60 Milliarden Dollar, Geico auf knapp 42 Milliarden Dollar.
-
-### Was der heutige Berkshire-Chef sagt
-
-Greg Abel, seit Jahresbeginn 2026 Konzernchef, hat sich zu Geico klar geäußert. In seinem ersten Aktionärsbrief Ende Februar schrieb er: „Die breiten Preiserhöhungen bei Geico in den vergangenen Jahren haben die Margen wiederhergestellt, aber auf Kosten einer geringeren Kundenbindung.“ Die Preissenkungen der Wettbewerber könnten diesen Druck bis ins Jahr 2026 verlängern. Und weiter: „Die Rückgewinnung der Kundenbindung bei gleichzeitiger Disziplin im Versicherungsgeschäft wird Zeit brauchen.“ Zugleich verwies er darauf, dass Geico bei den Kosten 7 bis 9 Punkte unter den Wettbewerbern liegt und weiter in Technik investiert.
-
-Auf der Hauptversammlung im Mai wurde er konkreter. Die ersten drei Monate 2026 nannte er mit einer Schaden-Kosten-Quote von 87,3 Prozent „außergewöhnlich“, der Gewinn vor Steuern lag aber mit mehr als 1,4 Milliarden Dollar um 35 Prozent unter dem Vorjahr. Die Zahl der Verträge wuchs um 2 Prozent, bei Progressive waren es nach Abels Angaben 11 Prozent. Es werde „nicht einfach sein, den Wachstumsmotor einfach wieder anzuwerfen“, sagte er, und: „Wir wollen jeden Geico-Kunden halten.“ Geico muss demnach drei Ziele ausbalancieren: risikogerechte Preise, Kundenbindung und Wachstum. Die neue Geico-Chefin Nancy Pierce, seit Dezember 2025 im Amt, nennt Kundentreue und Kundenbindung ihren Schwerpunkt. Ihr Vorgänger Todd Combs hat zu JPMorgan Chase gewechselt.
-
-Beide Aussagen stammen aus dem ersten Halbjahr 2026. Seitdem hat sich die Marge weiter verengt: Im dritten Quartal lag die Quote bei 91,4 Prozent nach 84,3 Prozent im Vorjahr.
-
-## Geico heute: der Kostenvorteil wird teurer
-
-Im dritten Quartal 2026 zeigt sich, dass Buffetts Argument von 1951 Pflege braucht. Geico verdiente vor Steuern mit seinem Versicherungsgeschäft 982 Millionen Dollar, 45 Prozent weniger als ein Jahr zuvor. Die Schaden-Kosten-Quote stieg auf 91,4 Prozent nach 84,3 Prozent. Die Schadenquote legte um 5,1 Punkte auf 76,6 Prozent zu, weil Unfälle häufiger und teurer werden und die Prämie je Police sank. Über neun Monate nahm die Häufigkeit von Personenschäden um 4 bis 6 Prozent zu, die Höhe der Schäden um 9 bis 11 Prozent. Die Kostenquote kletterte von 12,8 auf 14,8 Prozent, vor allem wegen höherer Provisionen und Werbung. Die Prämien sanken leicht um 0,3 Prozent auf 11,7 Milliarden Dollar.
-
-Berkshire insgesamt verdiente im Quartal operativ 12,7 Milliarden Dollar, 5,8 Prozent weniger als ein Jahr zuvor, und kaufte für 9,6 Milliarden Dollar eigene Aktien zurück. Greg Abel führt den Konzern inzwischen seit drei Quartalen. Ein Berkshire-Investor wertet die schwächere Marge zum Teil als Folge von mehr Werbung für neue Kunden und hatte damit gerechnet. An der Börse hielt der Tod des Gründers den Kurs nicht auf: Die B-Aktie lag am Dienstag, 1. Dezember, bei 530,40 Euro und am 21. Dezember bei 540,60 Euro, ein Plus von 1,9 Prozent.
-
-![Berkshire Hathaway: Kursverlauf der letzten vier Wochen](/assets/magazin/berkshire-kurs-vier-wochen.png)
-*Kursdaten (aggregiert), Schlusskurse der B-Aktie in Euro*
-
-## Worauf Anleger bei Versicherern schauen sollten
-
-Buffetts Artikel ist eine Anleitung, die sich auf heutige Versicherer übertragen lässt. Fünf Kennzahlen tragen sie.
-
-**Die Schaden-Kosten-Quote.** Sie setzt Schäden und Kosten in Beziehung zu den Prämien. Unter 100 Prozent verdient der Versicherer mit dem Geschäft selbst Geld. Buffetts 27,5 Prozent Gewinnmarge von 1949 entsprechen rechnerisch einer Quote von etwa 72,5 Prozent. Geico liegt heute bei 91,4 Prozent, ist also weiter profitabel, aber weit entfernt von damals. Wer Versicherer vergleicht, sollte die Quote über mehrere Jahre betrachten.
-
-**Das Kurs-Gewinn-Verhältnis über den Zyklus.** Buffett kaufte zum Achtfachen des Gewinns eines schwachen Jahres. Versicherergewinne schwanken mit Naturkatastrophen und Schadenhäufigkeit, ein einzelnes gutes Jahr täuscht. Im Aktien-Hub liegen Allstate beim 6,0-Fachen, Travelers beim 10,2-Fachen, Progressive beim 11,7-Fachen und Chubb beim 12,8-Fachen. Je niedriger der Wert, desto mehr Skepsis steckt im Kurs.
-
-**Das Kurs-Buchwert-Verhältnis.** Grahams Investmentgesellschaft kaufte 1948 die Hälfte von Geico mit zehn Prozent Abschlag auf den Buchwert. Bei Versicherern ist das Eigenkapital der Maßstab. Ein hohes KBV wie bei Progressive mit 4,49 ist nur gerechtfertigt, wenn das Unternehmen dauerhaft hohe Eigenkapitalrenditen erzielt.
-
-**Die Kostenquote.** Sie war 1951 der Kern der Idee und ist es bis heute. Steigt sie, wie bei Geico von 12,8 auf 14,8 Prozent, muss das Wachstum dies rechtfertigen.
-
-**Wachstum bei sauberer Kalkulation.** Zahl der Versicherten und Prämien zeigen, ob ein Anbieter Marktanteile gewinnt. Entscheidend ist, dass er dafür nicht die Preise unter die Schadenkosten drückt.
+Auf der Hauptversammlung im Mai sagte er, es werde nicht einfach sein, das Wachstum von Geico wieder anzuwerfen. Geico müsse Preise, Kundenbindung und Wachstum im Gleichgewicht halten. Das ist genau die Aufgabe, die Buffett 1951 beschrieben hätte: Der Kostenvorteil muss bleiben, auch wenn der Wettbewerb härter wird.
 
 ## Autoversicherer im Vergleich
 
