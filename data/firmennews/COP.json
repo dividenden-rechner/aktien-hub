@@ -1,7 +1,15 @@
 {
  "hub": "COP",
  "name": "ConocoPhillips",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEZWcEhCcElkZUtMczdsUHlLcjdLbTR5VVgyN0pKX3dGcUIydWxJLXktY0cyeEY2ekpLQWpUS1JQNVhLNFVKeFVkckJVcnVLWW8xRTg5R2tUWml3bmIwaC0yakdvY3NoQTFsQ2F2eHpuV051QzlUX3h4MHY4dWpTRTRaaXFKUDd3TXRqcDJSSzZzRkMyR2o3RFdWTnV0a3NCZ1EyODVUUXl1QWR1ZDlaZVp3?oc=5",
+   "datum": "2026-12-31",
+   "sprache": "en"
+  }
+ ]
 }

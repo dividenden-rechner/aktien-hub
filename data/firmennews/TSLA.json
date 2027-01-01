@@ -1,26 +1,33 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Tesla Is Expected to Snap a Two-Year Slump in Vehicle Sales",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3pDYUJocUFDODV3U2N5YlVZRk92bDJjZ2E5bHdiMlA4Y0pkdFFpWUJaRDc2R0ZuSVp6UXJiY3JWVkxDYUN0aGhmVUwwQ20zT0hzaTg3RzRURUM5OUNUOWF0MjBtTllSVnd1aGQ0bjd1WDlSUE5aWmlwRi1WNTFUcFV3S0loaXByRFZRbFNpeTlLZjl1SWJBbk9GRWZhSTY0dTJvM0prR25mWFF6NWlN?oc=5",
    "datum": "2026-12-31",
    "sprache": "en"
   },
   {
+   "titel": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnBQdlBvT0xnVzNOdjlESjBDcUxYRzl5cHBITFl2ZjAyYTQtcVRrOEMzOEUxNk15OEhHSjRXZmNWOUNwNXByRldWTVhEby04aGg5NG9PVURoR1RpM2cxQXozTERmVWZnX3hVdlN2dFlJM3JheDYtOHhvZDVyRnJTMWdWXy1GRUdXWlFXQTVtUkJrbXNFTWdNTXdlbXk1bFRnYllFRFY4dzZuSXZnd1JhdE9GSl9lWnZjSVpzbU5lS3dnaFdBamRaUHhKWFRvWXpKeEFPVw?oc=5",
+   "datum": "2026-12-30",
+   "sprache": "en"
+  },
+  {
    "titel": "Tesla Stock Faces Rare Yearly Drop as AI, Merger Hopes Atrophy",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZldDaVQxemJnNnB0SllzU1ZFeTh1eWtfMGdIS2szUXBVVjEtZGFRaGFZc2ZmYmdRZTRudk4yYkF3YkU2aFJTNVNzelRxNFkteE1KcVE3Z2dZc1g0TkE2bEZWaENCWHFDN2VDcWVYZ19RUkZYbWlrTEdqQzVScW5VS1pRTi1pQUQzTWFUcmFoRklZTjJsX2c5UHhUSEFRMmwxdzJLQXB4VWtaWGZpanJWQ2tB?oc=5",
    "datum": "2026-12-30",
    "sprache": "en"
   },
   {
    "titel": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
    "datum": "2026-12-30",
    "sprache": "en"
@@ -30,20 +37,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5",
    "datum": "2026-12-29",
-   "sprache": "en"
-  },
-  {
-   "titel": "US judge closes Musk, Tesla fund created through SEC settlement",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWxnWXVwQTJMRUtvV2VleU9vaGtPSTRPMGNDNFdWRXROcHI5NHhUenQ4V0NLTWs0Ql8wX3dlUVpTNmd0TEphSkRYRW82TmFsZjloTnJyeEdQU1RBT2kzYXk1WE9ncnRZOVl3Z2ZuNFBKLVk0aXA3amtNbkhrRDZ4RzF5YVlhX25FWkJXS1lBSmppdWZ6UkMxWlJ0YWlkdWJHcE42UnV2X2FxTmItckNpQjhacTdjUQ?oc=5",
-   "datum": "2026-12-28",
-   "sprache": "en"
-  },
-  {
-   "titel": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
-   "quelle": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
-   "datum": "2026-12-28",
    "sprache": "en"
   }
  ]

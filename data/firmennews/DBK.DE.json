@@ -1,7 +1,7 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -17,20 +17,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
    "datum": "2026-12-30",
    "sprache": "en"
-  },
-  {
-   "titel": "(m+) Deutsche Bank: Was wirklich hinter dem Vorstandsumbau steckt",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUw5Ri0xb0tEdjE1bkJKMDFrdXh3UWRBMVZoTlR0VC1NWm5ReXZseXJRRDhSc19VUE1sMy1nUFlCd2lHdG5YRm1IMkt4YlJfcGVkQmdxbmJQb3VzWWlwSUlLNTFFUTltSWwxTWhkZHZTTWc5U2g1MENQcXlJSHp1aHZKQmstdHZhdmZraHQtaDE0eTEzbDI5SXR2SDZpZWFaN19LOHhGWGtNN0ZGRjctNEg2WUM3RTRLeGQ2Q3ktVGxYV2ZiLThlWGxpSzRoVHpGVmRUMVNfazd6bm5kMGc?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "de"
-  },
-  {
-   "titel": "Deutsche Bank Datenleck: Wie gelangten die Daten nach außen?",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlpWQTJZbHJBa0ZEYnJETloteVBCM3dCN1o2X1dRYWRvdjFDeDQ2RDRES3d5N2VqdmJZeGF5akFZYkpSb2RlNEx0VE1zb0x0cHFFdmIyMVVyd1pCaFZMVGdDa3FXVkx4SjNfaW5EdEkyNUVndnlCLUROZmpHYnFvWjFGeGNsbnY5eEJfUURvSVUwRHVkZW5zLTUxWklWb2RXdEhId3NFVl9vaXVReTd4VmRvaw?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "de"
   }
  ]
 }

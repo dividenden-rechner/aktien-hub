@@ -1,16 +1,9 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5",
-   "datum": "2026-12-30",
-   "sprache": "en"
-  },
   {
    "titel": "In Indiana, data centers are lowering power bills – and becoming a national model",
    "quelle": "Unternehmen",
@@ -31,22 +24,6 @@
    "quelle": "Unternehmen",
    "link": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
    "datum": "2026-12-18",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "From training to certification: How AWS helped produce the world's largest group of certified AI practitioners",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/from-training-to-certification-how-aws-helped-produce-southeast-asias-largest-group-of-certified-ai-practitioners",
-   "datum": "2026-12-18",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Keystone AI + Quantum Factory Announces Collaboration with AWS to Expand AI Computing Access for Pennsylvania Researchers",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/keystone-ai-quantum-factory-announces-collaboration-with-aws-to-expand-ai-computing-access-for-pennsylvania-researchers",
-   "datum": "2026-12-17",
    "sprache": "en",
    "typ": "pm"
   }

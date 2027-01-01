@@ -1,7 +1,15 @@
 {
  "hub": "PAH3.DE",
  "name": "Porsche Automobil Holding",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Licensable picture: President and CEO of Porsche Automobil Holding SE Winterkorn and CEO of German carmaker Porsche Mueller pose for the media before the annual shareholders meeting of Porsche in Leipzig",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPQnBSa3JJMG1BemNfY3VLdmk5NUtGa1RSZXFLUHE3S04xZXE1c25jOVpUZ2pHWWdqWHo5eWE0WjZoRlZVZF9PQ1p4Zm1SY0FJcW1KWU9QNDllempOeTZBX0p5MjBQRFh6cmFCLXlLOTRvc1B0OTRLNm5VQ0ZXLWRXYTVtS1l0UEdRaXA5YjI4YmxEUjhaNk9FSDNPbG5JLXNvR1ZfZDNXTzVQM2dmd0pZWXhhLTdjR0x2a3ZGdnBLcnVMU0YzV0dZSlhyeExhazBXdVlIVG4ybm1MQ25QYUVCRFdPSWtreFhzcnEyT3dZLWdoVHN1TDFmQnFycmJTa3BySmtNN3pQaWVXRmVOUGlvOGRIeTE5Y1l0aWI5T2pMNjFDajZjWkdiY1JuM3c1U3pqUGp2RVJHZ1ZXLVQyVHpDNnJpSGVVMF92cW5JOVV3am95VEpib0Zxc3Q5c2pIOFVhQUVMVTJXWU8tajM0WE5IOG1FaG90amJ2V1ctNWt1eWRNZFN5aWc1QmVqVUVsZVoyYUhXNi0zY3RSQUNFeDNZYnZ2Q0NELVhGX29OcVU5R3ZnekRseThvS3FyRmQyOXNOd0I2THVoeEQwTjlFZlVDWWVROHJIclZYRVp6T0ZFV1NHNkE2Q1hPRjRjRDdEcG1rdjln?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "en"
+  }
+ ]
 }

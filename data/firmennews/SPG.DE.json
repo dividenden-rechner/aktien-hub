@@ -1,9 +1,16 @@
 {
  "hub": "SPG.DE",
  "name": "Springer Nature",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Springer Nature",
+   "quelle": "Economist Writing Every Day",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40UHh4TmtFYjNiWnpwYkpJdU5neXFJbGx4bTYtTkFnX2JxTlRDYWd4bjBZajZVMnI1Ui1TLVZ1cTNwVkJxSExJUi1oQTdrQ3hGX2dBMDF1X252RDJDdVpuWkE0b1UzOWFU?oc=5",
+   "datum": "2026-12-31",
+   "sprache": "en"
+  },
   {
    "titel": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
    "quelle": "The New York Times",
@@ -17,6 +24,13 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXlXc0RpdTZyamtzSEhMYi10cHNDODE3YXp3SHh1N1pjT215dzIxN3FEMVg3U3k4b3hJV3BIUW1kNVFRb0ZXTWhzb1RiUUtLZzBUOFl4U1hJUWZPTE9RQ1AwX2k1dUVmSUFieGxkWHpERUFEUTEyVmNYcm5zTGtJOU92WjNCY1BvTUYwYy1lMHp2aTdKQjBOTEZqNk1wbVk?oc=5",
    "datum": "2026-12-28",
    "sprache": "de"
+  },
+  {
+   "titel": "Large Research Publisher Offline Due To Cybersecurity Incident",
+   "quelle": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
+   "datum": "2026-12-26",
+   "sprache": "en"
   }
  ]
 }

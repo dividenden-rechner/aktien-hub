@@ -1,13 +1,20 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Bayer-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmEyRXhTREVsejh2TTlkTGhkX1BabmQ1aUpCM1ZXTlNkbm04ZG5IdVYwNWhEVUxtdHhmN0lldjF3Wkp3eDhOdHpIa05laVZhdWZWZVRzNUZaU09MV25GQ1RpVVdWV29JZlFJSEpGMVFsTTI4R3lrYzZJOGV0X1pXa2FkN2VJQUpxY2luYktUS0JOUmhWVERkLWROWE1Ma2FJMko3SE80Vm54WlRm?oc=5",
+   "datum": "2026-12-30",
+   "sprache": "de"
+  },
+  {
+   "titel": "Wie schnell Verlierer zu Siegern werden",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3RYUlRYcWlPSGw3Tmk3YzBqbDZwMVJhMEpYUmp4ZW5xOWhnSTlncEdpQVdxWl9NQk5LVUo5OEVtNDhJY2p3MWl2YkhNRjlWWlNJNmxURWx5ZkxkYi1maGpsbU5jX1JfMjdOQUFyYlJmWUNsZEVHM2V5QWdoU0FJYTdfQ3R6b3RrSjNpMWdR?oc=5",
    "datum": "2026-12-30",
    "sprache": "de"
   },
@@ -38,13 +45,6 @@
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0Z1akNoakMzMHR3R2h2OHlhX0owdG9XVjdYMUZ0dXdKR3RNRFhrSllSekhscUtqNGwzMm0zZWRQcVJjRzBBMVZ6UEtacTRPSGg2Vi1Va3ZKWG5jNTRrQVIyWmJDVC1wY19JUU9tdFBMMTJybUczQVVzTnV4RjV6MUhnUzExcWk5MEYxZG80Mk9IT2M2enNfckNqMUdyWlViS1Fueklpb2wzR3RPbmFDRDYzVjBIUGkxTzlqNFRzVldKZURuQTcwc2liTDFpR2drUFNQRzFnOA?oc=5",
    "datum": "2026-12-26",
    "sprache": "de"
-  },
-  {
-   "titel": "Bayer's CEO on AI: Empowering people, accelerating discovery",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJMzVld21PclRyTVZMWFN3b3Q1MUdPTmtpMHpEalZwai1naXBKcHRfbGF4STdtMXNXcUl2VU9pMGdfSk43b09HV3k5TGxkUFFpZDUwV2pfQlRqNkZJcnZwcXd5bVc4eFE?oc=5",
-   "datum": "2026-12-26",
-   "sprache": "en"
   },
   {
    "titel": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",

@@ -1,12 +1,12 @@
 {
  "hub": "MO",
  "name": "Altria Group, Inc.",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Imperial Brands Says It’s Ready to Agree to a Takeover",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0VQaVZkZEVhM3dpUDJEZDlqV1cyOXNVUVpTbGZ0RnVYaGZ0SkdnTHRfVHlTRnJLZWpCYWlfRHdzRjZOeVB4SUctajZReWE2bl9GcmJDVlNjczIwMGhFRVl4SVJpZGtSMGJvbUVuUW84SjZmSHpBRjR2ODdvLW15VnlrQVkxNDZYYjBxeFhMUUNqZ05RVEp0aGRrdXpBeTRKbnM3OGtYUEg5ZVl5QThqTTJQOA?oc=5",
    "datum": "2026-12-25",
    "sprache": "en"
@@ -16,6 +16,13 @@
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjBEMGNubnEtOGFiNUZxY1JZRHI3WWpNU2FuN0JGZks3cGNnekxEZXJSbVFIdW1tWGNnc29uT0xOSkwxWGxCSmhjYXJWWnFOb1UzaGVTM3ROV0k2ZmYyVWd5RmpGU3BiWEpTTjRXVngwX0JhMW5reDV2OU1TS2w4ZG9qN2dkTDZTa2pGaThqcy1QSTd2aTdzOHpIcUJzMzBEUlRSU0pyLWNfNk1qYWgwdExXOA?oc=5",
    "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "Altria, Japan Tobacco Lift Imperial Bid to About £29 Billion",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmJKWVlDbTFmdEJnT2dVSXE5UFN6MEJPb1RQcngwaHMxaURTMWtheXB5S2t1NzZzcGdxaW5iQzk3eWozWDExLU43M0RtcmdYWS15WkxseTF0dkNCUklwd3dxU2l5eWx5X1EyaG9TT0h6M2MwdWwwSWpvZ0lVaUR0N2RCQjl2MXk0SXlMS0RrLTE0NlVBcHVodGhjTnNPVWFMOWdPWTVtSzFMVjliM0FmQnVlNA?oc=5",
+   "datum": "2026-12-21",
    "sprache": "en"
   }
  ]

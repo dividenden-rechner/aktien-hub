@@ -1,15 +1,7 @@
 {
  "hub": "ABNB",
  "name": "Airbnb, Inc.",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdDJZZmtTdmZBenladUlNQ0NpakFzdGU0YVdPMHR6Rk5DRDRVcmE1aVFkVkljekE5RzNac1BtMHMtaTIycVVURjhmcFhHV3pqTWI5c1VjZVUySFNjS2Y2aldqWklIcl9aeEZwQ2VoX01UX3ptRG5jci1SM2xvTGJoRWVvanpaajdoZ1E?oc=5",
-   "datum": "2026-12-28",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

@@ -1,15 +1,7 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "»Die rasant steigenden Gehälter sind wie goldene Handschellen.«",
-   "quelle": "Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTREbDFMM0RsMnltNzRWaG9ILUdXMDBLdzBFWWRIUml6Zy1udzY1VFlNb2lxNXc1X3BJR2tFUW1zS2FiRGVUMmZVd0xHU0ktaTVDeDVRZTB4SDF0ZXpfcWZIWjZHcXpxMWY1czNaN3hIeTk2ZVQ3RWdlalZKaEVfVDZRUFhJS2xhSGtqZHF1a3psWEp6dnBWalB5cnN6d3pRNzYwNkJJdzlPRHp3bDJQRXNTZzFhV3YwV3VXSXoxTFN4SVZVMUJ0LUF6UEJBM2V4cEY2cml3V3BlaDYzaTBUTldyRjhXQWV1?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

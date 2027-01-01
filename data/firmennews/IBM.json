@@ -1,7 +1,7 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -9,14 +9,6 @@
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3103",
    "datum": "2026-12-29",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3101",
-   "datum": "2026-12-18",
    "sprache": "en",
    "typ": "pm"
   }
