@@ -28,6 +28,8 @@ Im Juli 2010 traf er sich mit Barack Obama im Oval Office. Berichten zufolge gin
 
 Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
 
+![Kursverlauf der Berkshire-Aktie vom 1. bis zum 30. Dezember 2026, Schlusskurse in Euro](/assets/magazin/buffett-berkshire-kurs-dezember-2026.png)
+
 !!! kurz "Kurz gesagt"
     **Die Idee:** Geico verkaufte Autoversicherungen direkt und ohne Vertreter. Der Kostenvorteil ließ 1949 einen Gewinn von 27,5 Prozent der Prämien übrig, der Branchenschnitt lag bei 6,7 Prozent.
     **Der Preis:** Die Aktie kostete damals rund das Achtfache des Gewinns von 1950.
