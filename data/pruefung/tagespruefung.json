@@ -1,0 +1,330 @@
+{
+ "stand": "2027-01-01",
+ "firmen": 3688,
+ "befunde": [
+  {
+   "id": "hoch-AGNC",
+   "art": "Rendite",
+   "text": "AGNC INVESTMENT CORP.: 17,60 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-ARR",
+   "art": "Rendite",
+   "text": "ARMOUR RESIDENTIAL REIT, INC.: 24,30 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-DX",
+   "art": "Rendite",
+   "text": "DYNEX CAPITAL, INC.: 20,08 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-GOOD",
+   "art": "Rendite",
+   "text": "GLADSTONE COMMERCIAL CORP: 13,51 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-IIPR",
+   "art": "Rendite",
+   "text": "Innovative Industrial Properties, Inc.: 16,82 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-NLY",
+   "art": "Rendite",
+   "text": "ANNALY CAPITAL MANAGEMENT INC: 16,68 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-NXRT",
+   "art": "Rendite",
+   "text": "NexPoint Residential Trust, Inc.: 13,79 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-RYN",
+   "art": "Rendite",
+   "text": "RAYONIER INC.: 13,16 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "sprung-SEIC-1.12",
+   "art": "Dividende",
+   "text": "SEI INVESTMENTS COMPANY: Dividende je Aktie springt von 2,24 auf 1,12 USD.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-STWD",
+   "art": "Rendite",
+   "text": "Starwood Property Trust, Inc.: 17,10 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "sprung-WTRG-1.4424",
+   "art": "Dividende",
+   "text": "Essential Utilities, Inc.: Dividende je Aktie springt von 10,74 auf 1,44 USD.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-RMS.PA-2025",
+   "art": "Teilzahlung",
+   "text": "Hermès International: 16,00 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 26,62.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-GLE.PA-2025",
+   "art": "Teilzahlung",
+   "text": "Société Générale SA: 1,61 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 2,31.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-AGS.BR-2022",
+   "art": "Teilzahlung",
+   "text": "Ageas: 3,00 je Aktie für 2022 gespeichert, ausgezahlt wurden rechnerisch 4,15.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-ORK.OL-2025",
+   "art": "Teilzahlung",
+   "text": "Orkla: 6,00 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 10,16.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-EBS.VI-2025",
+   "art": "Teilzahlung",
+   "text": "Erste Group: 0,75 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 3,28.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-TW.L",
+   "art": "Rendite",
+   "text": "Taylor Wimpey: 12,67 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-PSN.L-2023",
+   "art": "Teilzahlung",
+   "text": "Persimmon: 0,20 je Aktie für 2023 gespeichert, ausgezahlt wurden rechnerisch 0,79.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-VOLV-A.ST-2025",
+   "art": "Teilzahlung",
+   "text": "Aktiebolaget Volvo: 13,00 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 18,50.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-SW.PA-2026",
+   "art": "Teilzahlung",
+   "text": "SODEXO: 1,74 je Aktie für 2026 gespeichert, ausgezahlt wurden rechnerisch 2,68.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-ABS2.DE-2025",
+   "art": "Teilzahlung",
+   "text": "PORR AG: 0,90 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 1,30.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-WAWI.OL",
+   "art": "Rendite",
+   "text": "WALLENIUS WILHELMSEN ASA: 12,86 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-MFEA.MI",
+   "art": "Rendite",
+   "text": "MFE-MEDIAFOREUROPE N.V.: 12,04 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-NK.PA-2025",
+   "art": "Teilzahlung",
+   "text": "IMERYS: 0,75 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 1,46.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-NL0012650360-2025",
+   "art": "Teilzahlung",
+   "text": "RHI Magnesita N.V.: 1,20 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 1,75.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-AFG.OL-2025",
+   "art": "Teilzahlung",
+   "text": "AF GRUPPEN ASA: 6,50 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 8,96.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-KOG.OL-2025",
+   "art": "Teilzahlung",
+   "text": "KONGSBERG GRUPPEN ASA: 2,20 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 4,40.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-BE0974338700-2025",
+   "art": "Teilzahlung",
+   "text": "Titan: 1,10 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 2,98.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-AT00000AMAG3-2025",
+   "art": "Teilzahlung",
+   "text": "AMAG Austria Metall AG: 0,75 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 1,19.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-HAUTO.OL",
+   "art": "Rendite",
+   "text": "HÖEGH AUTOLINERS ASA: 12,28 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-BONHR.OL-2025",
+   "art": "Teilzahlung",
+   "text": "Bonheur ASA: 7,30 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 12,11.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-ES0105287009",
+   "art": "Rendite",
+   "text": "AEDAS HOMES SA: 13,39 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-ES0105287009-2023",
+   "art": "Teilzahlung",
+   "text": "AEDAS HOMES SA: 1,15 je Aktie für 2023 gespeichert, ausgezahlt wurden rechnerisch 2,36.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-CMBT.BR-2024",
+   "art": "Teilzahlung",
+   "text": "CMB.TECH: 1,15 je Aktie für 2024 gespeichert, ausgezahlt wurden rechnerisch 5,75.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-GTT.PA-2024",
+   "art": "Teilzahlung",
+   "text": "GAZTRANSPORT ET TECHNIGAZ: 3,67 je Aktie für 2024 gespeichert, ausgezahlt wurden rechnerisch 6,16.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-ES0105122024-2022",
+   "art": "Teilzahlung",
+   "text": "METROVACESA SA: 1,05 je Aktie für 2022 gespeichert, ausgezahlt wurden rechnerisch 1,52.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-ES0134950F36-2025",
+   "art": "Teilzahlung",
+   "text": "FAES FARMA SA: 0,04 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 0,18.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-SECT-B.ST-2026",
+   "art": "Teilzahlung",
+   "text": "SECTRA Aktiebolag: 1,30 je Aktie für 2026 gespeichert, ausgezahlt wurden rechnerisch 2,10.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-MIPS.ST-2025",
+   "art": "Teilzahlung",
+   "text": "Mips AB: 2,50 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 6,49.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-AYV.PA-2025",
+   "art": "Teilzahlung",
+   "text": "AYVENS: 0,37 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 0,71.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-BILL.ST-2025",
+   "art": "Teilzahlung",
+   "text": "Billerud Aktiebolag (publ): 2,00 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 3,50.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-ES0180907000-2025",
+   "art": "Teilzahlung",
+   "text": "UNICAJA BANCO SA: 0,07 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 0,14.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "teil-SOMA.OL-2025",
+   "art": "Teilzahlung",
+   "text": "SOLSTAD MARITIME ASA: 0,03 je Aktie für 2025 gespeichert, ausgezahlt wurden rechnerisch 0,23.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-1YE.DE",
+   "art": "Rendite",
+   "text": "ENERGEAN PLC: 13,55 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-GRS419003009",
+   "art": "Rendite",
+   "text": "ALLWYN AG: 14,70 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-0288.HK",
+   "art": "Rendite",
+   "text": "WH GROUP: 13,22 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-0819.HK",
+   "art": "Rendite",
+   "text": "TIANNENG POWER: 12,67 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-PTBA.JK",
+   "art": "Rendite",
+   "text": "PT Bukit Asam (Persero) Tbk: 12,04 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-CEEB3.SA",
+   "art": "Rendite",
+   "text": "COELBA: 12,66 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-ENMT3.SA",
+   "art": "Rendite",
+   "text": "ENERGISA MATO GROSSO - DISTRIBUIDORA DE ENERGIA S.A.: 12,48 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-EZTC3.SA",
+   "art": "Rendite",
+   "text": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A: 14,64 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-MTRE3.SA",
+   "art": "Rendite",
+   "text": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.: 14,22 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-ROMI3.SA",
+   "art": "Rendite",
+   "text": "ROMI S.A.: 12,96 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "hoch-WLMM3.SA",
+   "art": "Rendite",
+   "text": "WLM: 13,02 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  }
+ ]
+}
