@@ -20,7 +20,11 @@ image_credit: "Foto: Rawpixel (gemeinfrei)"
 image_source: https://www.rawpixel.com/
 image_lizenz: "Rawpixel, gemeinfrei, von Divi bereitgestellt"
 ---
-Buffett hat immer gern zugehört, schon zu Beginn seiner Investmentzeit. Was er 2010 mit Barack Obama im Oval Office über Aktien besprach, ist wahrscheinlich nirgends überliefert. Überliefert ist dagegen ein Zeitungsartikel, den er 1951 mit 21 Jahren schrieb.
+Warren Buffett konnte schwierige Dinge schnell und einfach erklären, und er sah sie oft anders als die meisten anderen. Dass er sich früh erklärte, zeigt ein Aufsatz, den er mit 21 Jahren schrieb. Er erschien im Dezember 1951 in der Fachzeitung The Commercial and Financial Chronicle unter dem Titel „The Security I Like Best“ und begründete, warum ihn der Autoversicherer Geico besonders reizte.
+
+Das Reden vor Publikum fiel ihm lange schwer. Er hatte nach eigener Aussage Angst davor und besuchte später einen Rhetorikkurs von Dale Carnegie. Dass er trotzdem zu einem der gefragtesten Erklärer der Börse wurde, lag an seiner Art, Bilder und Vergleiche zu benutzen, die jeder sofort versteht.
+
+Im Juli 2010 traf er sich mit Barack Obama im Oval Office. Berichten zufolge ging es um die Wirtschaft und die Reform der Energiepolitik. Buffett soll dabei gewarnt haben, die Wirtschaft sei erst zu etwa 40 bis 50 Prozent wieder auf den Beinen.
 
 Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
 
