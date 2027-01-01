@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Europa: Top 10 Dividendenaktien"
-description: "Größtes Umsatzwachstum Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Größtes Umsatzwachstum Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/modern-retail-store-interior-with-disp
 image_artist_url: https://unsplash.com/@zooeyli?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Europa, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -26,25 +26,25 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 | Firma | Umsatz 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/EJT1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="EJT1.DE" data-ph="E"></span> [Easyjet](/aktien-hub/easyjet/) | 49,1 % | 1,9 % | +0,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,2 % | +5,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/IAG.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="IAG.MC" data-ph="I"></span> [International Consolidated Airlines](/aktien-hub/international-consolidated-airlines-group-s-a/) | 33,6 % | 1,8 % | +2,4 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/AKER.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="AKER.OL" data-ph="A"></span> [Aker](/aktien-hub/aker/) | 33,2 % | 10,2 % | -0,1 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> [Londonmetric Property](/aktien-hub/londonmetric-property/) | 30,6 % | 5,6 % | +2,9 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/EQT.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT.ST" data-ph="E"></span> [EQT](/aktien-hub/eqt-eqt-st/) | 30,0 % | 1,6 % | -0,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/KBHL.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="KBHL.CO" data-ph="K"></span> [Københavns Lufthavne](/aktien-hub/kbenhavns-lufthavne/) | 28,5 % | 0,5 % | +3,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/AC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AC.PA" data-ph="A"></span> [Accor](/aktien-hub/accor/) | 28,3 % | 2,7 % | +2,7 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/ES0125220311.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0125220311" data-ph="A"></span> [Acciona](/aktien-hub/acciona/) | 25,6 % | 2,6 % | +0,3 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/AMS.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AMS.MC" data-ph="A"></span> [Amadeus IT Group Sociedad Anonima](/aktien-hub/amadeus-it-group-sociedad-anonima/) | 24,6 % | 2,2 % | -1,7 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/EJT1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="EJT1.DE" data-ph="E"></span> [Easyjet](/aktien-hub/easyjet/) | 49,1 % | 1,9 % | +1,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,2 % | +5,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/IAG.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="IAG.MC" data-ph="I"></span> [International Consolidated Airlines](/aktien-hub/international-consolidated-airlines-group-s-a/) | 33,6 % | 1,8 % | +3,6 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/AKER.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="AKER.OL" data-ph="A"></span> [Aker](/aktien-hub/aker/) | 33,2 % | 10,2 % | -0,2 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> [Londonmetric Property](/aktien-hub/londonmetric-property/) | 30,6 % | 5,5 % | +4,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/EQT.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT.ST" data-ph="E"></span> [EQT](/aktien-hub/eqt-eqt-st/) | 30,0 % | 1,7 % | -0,8 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/KBHL.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="KBHL.CO" data-ph="K"></span> [Københavns Lufthavne](/aktien-hub/kbenhavns-lufthavne/) | 28,5 % | 0,5 % | +2,7 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/AC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AC.PA" data-ph="A"></span> [Accor](/aktien-hub/accor/) | 28,3 % | 2,7 % | +4,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/ES0125220311.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0125220311" data-ph="A"></span> [Acciona](/aktien-hub/acciona/) | 25,6 % | 2,7 % | +0,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/AMS.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AMS.MC" data-ph="A"></span> [Amadeus IT Group Sociedad Anonima](/aktien-hub/amadeus-it-group-sociedad-anonima/) | 24,6 % | 2,2 % | -2,6 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Easyjet
 
-easyJet ist eine britisch-europäische Billigfluggesellschaft mit Flugverbindungen vor allem innerhalb Europas. Die Erlöse stammen aus Ticketverkäufen und Zusatzleistungen wie Gepäck und Sitzplatzwahl. Der Umsatz wuchs über fünf Jahre im Schnitt um 49,1 % pro Jahr. Im Fünfjahresschnitt gilt: die Dividende wuchs um 71,7 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 6,2 %, der Gewinn sank um 96,0 %.
+easyJet ist eine britisch-europäische Billigfluggesellschaft mit Flugverbindungen vor allem innerhalb Europas. Die Erlöse stammen aus Ticketverkäufen und Zusatzleistungen wie Gepäck und Sitzplatzwahl. Der Umsatz wuchs über fünf Jahre im Schnitt um 49,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 6,2 %, der Gewinn sank um 96,0 %. Die Hub-Kennzahlen: Rendite 1,9 %, Börsenwert 6,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/easyjet/" title="Kennzahlen und Charts zu Easyjet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/easyjet/" title="Dividendenhistorie von Easyjet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -56,7 +56,7 @@ London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem 
 
 ### 3. International Consolidated Airlines
 
-IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Der Umsatz wuchs über fünf Jahre im Schnitt um 33,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,5 % und beim Gewinn ein Plus von 22,3 %. Zur Bewertung: KGV 7,9, Rendite 1,8 %, Börsenwert 26,3 Mrd. €.
+IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Der Umsatz wuchs über fünf Jahre im Schnitt um 33,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,5 % und beim Gewinn ein Plus von 22,3 %. Zur Bewertung: KGV 7,9, Rendite 1,8 %, Börsenwert 26,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/international-consolidated-airlines-group-s-a/" title="Kennzahlen und Charts zu International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/international-consolidated-airlines-group-s-a/" title="Dividendenhistorie von International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -74,19 +74,19 @@ LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandel
 
 ### 6. EQT
 
-EQT AB ist ein schwedischer Finanzinvestor, der Beteiligungen an Unternehmen und Infrastruktur verwaltet. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 30,0 % zu. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 6,2 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 13,9 % und die Dividende wuchs um 18,6 % pro Jahr. Zur Bewertung: KGV 43,6, Rendite 1,6 %, Börsenwert 31,8 Mrd. €.
+EQT AB ist ein schwedischer Finanzinvestor, der Beteiligungen an Unternehmen und Infrastruktur verwaltet. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 30,0 % zu. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 6,2 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 13,9 % und die Dividende wuchs um 18,6 % pro Jahr. Zur Bewertung: KGV 43,5, Rendite 1,7 %, Börsenwert 31,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/eqt-eqt-st/" title="Kennzahlen und Charts zu EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/eqt-eqt-st/" title="Dividendenhistorie von EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Københavns Lufthavne
 
-Københavns Lufthavne betreibt den Flughafen Kopenhagen. Die Erlöse stammen aus Landegebühren, Passagiergebühren, Einzelhandel und Parkplätzen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 28,5 % zu. Københavns Lufthavne steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 19,6 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,7 % und die Dividende wuchs um 80,0 % jährlich.
+Københavns Lufthavne betreibt den Flughafen Kopenhagen. Die Erlöse stammen aus Landegebühren, Passagiergebühren, Einzelhandel und Parkplätzen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 28,5 % zu. Københavns Lufthavne steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 19,6 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,7 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/kbenhavns-lufthavne/" title="Kennzahlen und Charts zu Københavns Lufthavne"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/kbenhavns-lufthavne/" title="Dividendenhistorie von Københavns Lufthavne"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Accor
 
-Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Mit 28,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Accor zu den dynamischsten Firmen der Liste. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 8,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 0,6 %, der Gewinn sank um 26,4 %. Im Aktien-Hub stehen KGV 31,0, Rendite 2,7 %, Börsenwert 11,7 Mrd. €.
+Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Mit 28,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Accor zu den dynamischsten Firmen der Liste. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 8,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 0,6 %, der Gewinn sank um 26,4 %. Im Aktien-Hub stehen KGV 31,2, Rendite 2,7 %, Börsenwert 11,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/accor/" title="Kennzahlen und Charts zu Accor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/accor/" title="Dividendenhistorie von Accor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Acciona baut Infrastruktur und betreibt erneuerbare Energien und Wasseranlagen i
 
 ### 10. Amadeus IT Group Sociedad Anonima
 
-Amadeus entwickelt die Buchungssysteme, über die Reisebüros, Airlines und Hotels Flüge und Zimmer verkaufen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 24,6 % zu. Amadeus IT Group Sociedad Anonima steigerte im Geschäftsjahr 2025 den Umsatz um 6,1 % und den Gewinn um 6,6 %. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 4,3 % pro Jahr. Im Aktien-Hub stehen KGV 20,5, Rendite 2,2 %, Börsenwert 27,4 Mrd. €.
+Amadeus entwickelt die Buchungssysteme, über die Reisebüros, Airlines und Hotels Flüge und Zimmer verkaufen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 24,6 % zu. Amadeus IT Group Sociedad Anonima steigerte im Geschäftsjahr 2025 den Umsatz um 6,1 % und den Gewinn um 6,6 %. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 4,3 % pro Jahr. Im Aktien-Hub stehen KGV 20,4, Rendite 2,2 %, Börsenwert 27,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/amadeus-it-group-sociedad-anonima/" title="Kennzahlen und Charts zu Amadeus IT Group Sociedad Anonima"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/amadeus-it-group-sociedad-anonima/" title="Dividendenhistorie von Amadeus IT Group Sociedad Anonima"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

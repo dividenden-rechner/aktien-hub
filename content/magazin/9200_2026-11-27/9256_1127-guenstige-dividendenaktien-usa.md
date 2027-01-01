@@ -1,8 +1,8 @@
 ---
 title: "Günstige Dividendenaktien USA: Niedriges KGV und solide Rendite"
-description: "Günstige Dividendenaktien USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Günstige Dividendenaktien USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/empire-state-building-in-new-york-aTWN
 image_artist_url: https://unsplash.com/@vork?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus den USA mit dem niedrigsten KGV bei solider Rendite.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 | Firma | KGV | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 4,1 | 6,9 % | -10,0 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 5,6 | 5,4 % | +5,1 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/apa.png" alt="" width="30" height="30" loading="lazy" data-sym="APA" data-ph="A"></span> [APA](/aktien-hub/apa/) | 7,0 | 2,3 % | -4,4 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/exe.png" alt="" width="30" height="30" loading="lazy" data-sym="EXE" data-ph="E"></span> [Expand Energy](/aktien-hub/expand-energy/) | 7,2 | 3,8 % | -2,7 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/cmcsa.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 8,6 | 4,8 % | +8,3 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/mkc.png" alt="" width="30" height="30" loading="lazy" data-sym="MKC" data-ph="M"></span> [Mccormick & CO](/aktien-hub/mccormick/) | 8,7 | 3,8 % | -1,3 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/cvs.png" alt="" width="30" height="30" loading="lazy" data-sym="CVS" data-ph="C"></span> [CVS HEALTH](/aktien-hub/cvs-health/) | 9,4 | 3,3 % | -0,4 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/cpt.png" alt="" width="30" height="30" loading="lazy" data-sym="CPT" data-ph="C"></span> [Camden Property Trust](/aktien-hub/camden-property-trust/) | 9,5 | 4,2 % | +6,1 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/RF.png" alt="" width="30" height="30" loading="lazy" data-sym="RF" data-ph="R"></span> [Regions Financial](/aktien-hub/regions-financial/) | 9,6 | 4,4 % | -9,3 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/trow.png" alt="" width="30" height="30" loading="lazy" data-sym="TROW" data-ph="P"></span> [Price T Rowe](/aktien-hub/t-rowe-price/) | 9,6 | 5,5 % | -8,6 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 4,1 | 6,9 % | -7,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 5,6 | 5,4 % | +5,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/apa.png" alt="" width="30" height="30" loading="lazy" data-sym="APA" data-ph="A"></span> [APA](/aktien-hub/apa/) | 6,9 | 2,4 % | -7,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/exe.png" alt="" width="30" height="30" loading="lazy" data-sym="EXE" data-ph="E"></span> [Expand Energy](/aktien-hub/expand-energy/) | 7,2 | 3,8 % | -2,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/cmcsa.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 8,6 | 4,8 % | +10,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/mkc.png" alt="" width="30" height="30" loading="lazy" data-sym="MKC" data-ph="M"></span> [Mccormick & CO](/aktien-hub/mccormick/) | 8,7 | 3,8 % | +3,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/cpt.png" alt="" width="30" height="30" loading="lazy" data-sym="CPT" data-ph="C"></span> [Camden Property Trust](/aktien-hub/camden-property-trust/) | 9,2 | 4,3 % | +3,9 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/cvs.png" alt="" width="30" height="30" loading="lazy" data-sym="CVS" data-ph="C"></span> [CVS HEALTH](/aktien-hub/cvs-health/) | 9,3 | 3,3 % | -0,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/RF.png" alt="" width="30" height="30" loading="lazy" data-sym="RF" data-ph="R"></span> [Regions Financial](/aktien-hub/regions-financial/) | 9,5 | 4,5 % | -10,6 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/EOG.png" alt="" width="30" height="30" loading="lazy" data-sym="EOG" data-ph="E"></span> [EOG Resources](/aktien-hub/eog-resources/) | 9,6 | 2,7 % | +0,4 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -56,7 +56,7 @@ Edison International ist der Mutterkonzern des kalifornischen Stromversorgers So
 
 ### 3. APA
 
-APA Corporation fördert Öl und Gas in den USA, Ägypten und der Nordsee. Ein KGV von 7,0 und 2,3 % Rendite machen APA zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: die Dividende wuchs um 58,5 % jährlich.
+APA Corporation fördert Öl und Gas in den USA, Ägypten und der Nordsee. Ein KGV von 6,9 und 2,4 % Rendite machen APA zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: die Dividende wuchs um 58,5 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/apa/" title="Kennzahlen und Charts zu APA"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/apa/" title="Dividendenhistorie von APA"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/apa-corporation-q3-2026-zahlen/" title="APA Corporation erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,94 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -78,29 +78,29 @@ McCormick ist der weltgrößte Gewürzhersteller und verkauft Marken wie Schwart
 
 <div class="mehr"><a class="mk" href="/aktien-hub/mccormick/" title="Kennzahlen und Charts zu Mccormick & CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mccormick/" title="Dividendenhistorie von Mccormick & CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/mccormick-chris-wirth-chief-integration-officer/" title="McCormick ernennt Chris Wirth zum künftigen Chief Integration Officer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 7. CVS HEALTH
+### 7. Camden Property Trust
 
-CVS Health betreibt Apotheken, die Krankenversicherung Aetna und einen Medikamenteneinkauf für Versicherer. Das KGV beträgt 9,4, dazu kommen 3,3 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,4 %, der Gewinn schrumpfte um 24,4 % und die Dividende wuchs um 5,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,8 % und beim Gewinn ein Minus von 61,7 %.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/cvs-health/" title="Kennzahlen und Charts zu CVS HEALTH"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/cvs-health/" title="Dividendenhistorie von CVS HEALTH"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/cvs-health-q3-2026-aufspaltung-prognose/" title="CVS Health: Starke Zahlen, höhere Prognose, und plötzlich soll der Konzern geteilt werden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
-
-### 8. Camden Property Trust
-
-Camden Property Trust (USA) gehört zur Branche Wohnimmobilien. Mit einem KGV von 9,5 ist die Aktie niedrig bewertet, die Rendite liegt bei 4,2 %. Im Geschäftsjahr 2025 stieg der Umsatz um 81,7 %, der Gewinn stieg um 135,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,7 %, der Gewinn wuchs um 25,4 % und die Dividende wuchs um 4,8 % pro Jahr.
+Camden Property Trust (USA) gehört zur Branche Wohnimmobilien. Mit einem KGV von 9,2 ist die Aktie niedrig bewertet, die Rendite liegt bei 4,3 %. Im Geschäftsjahr 2025 stieg der Umsatz um 81,7 %, der Gewinn stieg um 135,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,7 %, der Gewinn wuchs um 25,4 % und die Dividende wuchs um 4,8 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/camden-property-trust/" title="Kennzahlen und Charts zu Camden Property Trust"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/camden-property-trust/" title="Dividendenhistorie von Camden Property Trust"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/camden-property-trust-q3-2026-zahlen/" title="Camden Property Trust erzielt im dritten Quartal Nettogewinn von 8,71 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
+### 8. CVS HEALTH
+
+CVS Health betreibt Apotheken, die Krankenversicherung Aetna und einen Medikamenteneinkauf für Versicherer. Das KGV beträgt 9,3, dazu kommen 3,3 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,4 %, der Gewinn schrumpfte um 24,4 % und die Dividende wuchs um 5,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,8 % und beim Gewinn ein Minus von 61,7 %.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/cvs-health/" title="Kennzahlen und Charts zu CVS HEALTH"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/cvs-health/" title="Dividendenhistorie von CVS HEALTH"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/cvs-health-q3-2026-aufspaltung-prognose/" title="CVS Health: Starke Zahlen, höhere Prognose, und plötzlich soll der Konzern geteilt werden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
+
 ### 9. Regions Financial
 
-Regions Financial (USA) gehört zur Branche Banken. Ein KGV von 9,6 und 4,4 % Rendite machen Regions Financial zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 14,5 % und die Dividende wuchs um 10,7 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+Regions Financial (USA) gehört zur Branche Banken. Ein KGV von 9,5 und 4,5 % Rendite machen Regions Financial zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 14,5 % und die Dividende wuchs um 10,7 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/regions-financial/" title="Kennzahlen und Charts zu Regions Financial"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/regions-financial/" title="Dividendenhistorie von Regions Financial"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 10. Price T Rowe
+### 10. EOG Resources
 
-T. Rowe Price verwaltet Investmentfonds und Altersvorsorge für Privatanleger in den USA. Das KGV beträgt 9,6, dazu kommen 5,5 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,1 % und beim Gewinn ein Minus von 0,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,3 %, der Gewinn schrumpfte um 2,5 % und die Dividende wuchs um 7,1 % pro Jahr.
+EOG Resources fördert Öl und Erdgas in den USA und gilt als einer der kosteneffizientesten Förderer des Landes. Ein KGV von 9,6 und 2,7 % Rendite machen EOG Resources zu einem der günstigeren Werte. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 15,5 % und die Dividende wuchs um 21,6 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,5 %, der Gewinn sank um 22,2 %.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/t-rowe-price/" title="Kennzahlen und Charts zu Price T Rowe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/t-rowe-price/" title="Dividendenhistorie von Price T Rowe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/eog-resources/" title="Kennzahlen und Charts zu EOG Resources"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/eog-resources/" title="Dividendenhistorie von EOG Resources"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

@@ -1,8 +1,8 @@
 ---
 title: "Stärkstes Dividendenwachstum Großbritannien: Die Top 10 der letzten fünf Jahre"
-description: "Stärkstes Dividendenwachstum Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Stärkstes Dividendenwachstum Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-building-with-columns-and-a-flag-AOj
 image_artist_url: https://unsplash.com/@alicja_photos?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus Großbritannien, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.
 
@@ -26,25 +26,25 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 | Firma | Wachstum 5 J. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 38,3 % | 7,9 % | -10,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,6 % | +0,6 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,4 % | +1,0 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,4 % | -1,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/JD.L.png" alt="" width="30" height="30" loading="lazy" data-sym="JD.L" data-ph="J"></span> [JD Sports Fashion](/aktien-hub/jd-sports-fashion/) | 28,6 % | 1,3 % | -8,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/WTB.L.png" alt="" width="30" height="30" loading="lazy" data-sym="WTB.L" data-ph="W"></span> [Whitbread](/aktien-hub/whitbread/) | 28,5 % | 3,5 % | -2,8 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/BT-A.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BT-A.L" data-ph="B"></span> [BT](/aktien-hub/bt-group/) | 27,2 % | 2,7 % | +7,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 24,7 % | 1,1 % | +2,6 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/HBR.L.png" alt="" width="30" height="30" loading="lazy" data-sym="HBR.L" data-ph="H"></span> [Harbour Energy](/aktien-hub/harbour-energy/) | 24,0 % | 7,4 % | +5,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/GB0001367019.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0001367019" data-ph="B"></span> [British Land Company Public Limited Company(the)](/aktien-hub/british-land/) | 22,8 % | 5,1 % | +1,6 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 38,3 % | 7,9 % | -9,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,5 % | +1,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,4 % | -1,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,4 % | +1,7 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/JD.L.png" alt="" width="30" height="30" loading="lazy" data-sym="JD.L" data-ph="J"></span> [JD Sports Fashion](/aktien-hub/jd-sports-fashion/) | 28,6 % | 1,3 % | -7,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/WTB.L.png" alt="" width="30" height="30" loading="lazy" data-sym="WTB.L" data-ph="W"></span> [Whitbread](/aktien-hub/whitbread/) | 28,5 % | 3,5 % | -0,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/BT-A.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BT-A.L" data-ph="B"></span> [BT](/aktien-hub/bt-group/) | 27,2 % | 2,7 % | +3,9 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 24,7 % | 1,1 % | +3,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/HBR.L.png" alt="" width="30" height="30" loading="lazy" data-sym="HBR.L" data-ph="H"></span> [Harbour Energy](/aktien-hub/harbour-energy/) | 24,0 % | 7,6 % | +4,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/GB0001367019.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0001367019" data-ph="B"></span> [British Land Company Public Limited Company(the)](/aktien-hub/british-land/) | 22,8 % | 5,1 % | +0,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. J Sainsbury
 
-Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt zudem Argos. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,3 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,0 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 2,7 %, der Gewinn stieg um 55,3 %. Im Aktien-Hub stehen KGV 18,3, Rendite 7,9 %, Börsenwert 8,6 Mrd. €.
+Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt zudem Argos. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,3 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,0 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 2,7 %, der Gewinn stieg um 55,3 %. Im Aktien-Hub stehen KGV 18,2, Rendite 7,9 %, Börsenwert 8,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/j-sainsbury/" title="Kennzahlen und Charts zu J Sainsbury"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/j-sainsbury/" title="Dividendenhistorie von J Sainsbury"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ BT (Großbritannien) gehört zur Branche Telekommunikation. Die Dividende ist in
 
 ### 8. Antofagasta
 
-Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Jahr für Jahr hob Antofagasta die Dividende zuletzt im Schnitt um 24,7 % an. Antofagasta steigerte im Geschäftsjahr 2025 den Umsatz um 30,3 % und den Gewinn um 60,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % jährlich. Im Aktien-Hub stehen KGV 27,6, Rendite 1,1 %, Börsenwert 34,4 Mrd. €.
+Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Jahr für Jahr hob Antofagasta die Dividende zuletzt im Schnitt um 24,7 % an. Antofagasta steigerte im Geschäftsjahr 2025 den Umsatz um 30,3 % und den Gewinn um 60,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % jährlich. Im Aktien-Hub stehen KGV 27,8, Rendite 1,1 %, Börsenwert 34,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/antofagasta/" title="Kennzahlen und Charts zu Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/antofagasta/" title="Dividendenhistorie von Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

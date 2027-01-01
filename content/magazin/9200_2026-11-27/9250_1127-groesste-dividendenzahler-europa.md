@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler Europa: Wer am meisten ausschüttet"
-description: "Größte Dividendenzahler Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Größte Dividendenzahler Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-view-of-city-during-daytime-Gfp
 image_artist_url: https://unsplash.com/@jphil?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus Europa, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 | Firma | Ausschüttung | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hsbc.png" alt="" width="30" height="30" loading="lazy" data-sym="HSBC" data-ph="H"></span> [Hsbc](/aktien-hub/hsbc-holdings/) | 13,5 Mrd. $ | 4,9 % | -3,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/NESN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NESN.SW" data-ph="N"></span> [Nestlé](/aktien-hub/nestl/) | 9,1 Mrd. $ | 3,6 % | -1,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/ROG.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ROG.SW" data-ph="R"></span> [Roche](/aktien-hub/roche/) | 8,9 Mrd. $ | 2,4 % | -1,5 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/ROP.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ROP.SW" data-ph="R"></span> [Roche](/aktien-hub/roche-holding/) | 8,9 Mrd. $ | 2,4 % | +0,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | 8,5 Mrd. $ | 2,9 % | +7,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | 8,1 Mrd. $ | 3,9 % | +3,2 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/nvs.png" alt="" width="30" height="30" loading="lazy" data-sym="NVS" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 7,8 Mrd. $ | 2,6 % | +1,4 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/NOVO-B.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVO-B.CO" data-ph="N"></span> [Novo Nordisk](/aktien-hub/novo-nordisk/) | 7,4 Mrd. $ | 4,1 % | +0,8 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/MC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="MC.PA" data-ph="L"></span> [LVMH Moët Hennessy Louis Vuitton](/aktien-hub/lvmh/) | 6,9 Mrd. $ | 3,5 % | -7,6 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 6,9 Mrd. $ | 3,4 % | +7,8 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hsbc.png" alt="" width="30" height="30" loading="lazy" data-sym="HSBC" data-ph="H"></span> [Hsbc](/aktien-hub/hsbc-holdings/) | 13,5 Mrd. $ | 4,9 % | -2,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/NESN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NESN.SW" data-ph="N"></span> [Nestlé](/aktien-hub/nestl/) | 9,0 Mrd. $ | 3,6 % | -0,7 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/ROG.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ROG.SW" data-ph="R"></span> [Roche](/aktien-hub/roche/) | 8,9 Mrd. $ | 2,3 % | +1,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/ROP.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ROP.SW" data-ph="R"></span> [Roche](/aktien-hub/roche-holding/) | 8,9 Mrd. $ | 2,4 % | +0,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | 8,5 Mrd. $ | 2,9 % | +5,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | 8,1 Mrd. $ | 4,0 % | +1,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/nvs.png" alt="" width="30" height="30" loading="lazy" data-sym="NVS" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 7,8 Mrd. $ | 2,6 % | +4,6 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/NOVO-B.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVO-B.CO" data-ph="N"></span> [Novo Nordisk](/aktien-hub/novo-nordisk/) | 7,3 Mrd. $ | 4,1 % | +0,8 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/MC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="MC.PA" data-ph="L"></span> [LVMH Moët Hennessy Louis Vuitton](/aktien-hub/lvmh/) | 6,8 Mrd. $ | 3,5 % | -6,7 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 6,8 Mrd. $ | 3,4 % | +8,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -50,7 +50,7 @@ Hsbc (Großbritannien) gehört zur Branche Banken. Hsbc schüttete zuletzt etwa 
 
 ### 2. Nestlé
 
-Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Nestlé schüttete zuletzt etwa 9,1 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,0 % unter und der Gewinn 17,0 % unter dem Vorjahr. Zur Bewertung: KGV 24,7, Rendite 3,6 %, Börsenwert 240,9 Mrd. €.
+Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Nestlé schüttete zuletzt etwa 9,0 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,0 % unter und der Gewinn 17,0 % unter dem Vorjahr. Zur Bewertung: KGV 24,7, Rendite 3,6 %, Börsenwert 242,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/nestl/" title="Kennzahlen und Charts zu Nestlé"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/nestl/" title="Dividendenhistorie von Nestlé"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -62,7 +62,7 @@ Roche ist ein Schweizer Pharma- und Diagnostikkonzern mit Krebsmedikamenten und 
 
 ### 4. Roche
 
-Roche ist ein börsennotierter Konzern aus der Schweiz. Zuletzt flossen rund 8,9 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,1 %, der Gewinn schrumpfte um 2,1 % und die Dividende wuchs um 1,5 % pro Jahr. Roche steigerte im Geschäftsjahr 2025 den Umsatz um 1,7 % und den Gewinn um 55,6 %. Im Aktien-Hub stehen KGV 25,3, Rendite 2,4 %, Börsenwert 352,8 Mrd. €.
+Roche ist ein börsennotierter Konzern aus der Schweiz. Zuletzt flossen rund 8,9 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,1 %, der Gewinn schrumpfte um 2,1 % und die Dividende wuchs um 1,5 % pro Jahr. Roche steigerte im Geschäftsjahr 2025 den Umsatz um 1,7 % und den Gewinn um 55,6 %. Im Aktien-Hub stehen KGV 25,3, Rendite 2,4 %, Börsenwert 353,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/roche-holding/" title="Kennzahlen und Charts zu Roche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/roche-holding/" title="Dividendenhistorie von Roche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -80,25 +80,25 @@ TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom 
 
 ### 7. Novartis
 
-Novartis ist ein Schweizer Pharmakonzern, der sich nach Abspaltung von Sandoz auf neue Medikamente konzentriert. Die Ausschüttung summiert sich auf rund 7,8 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 11,6 % und die Dividende wuchs um 5,6 % pro Jahr. Die Hub-Kennzahlen: KGV 21,3, Rendite 2,6 %, Börsenwert 278,7 Mrd. €.
+Novartis ist ein Schweizer Pharmakonzern, der sich nach Abspaltung von Sandoz auf neue Medikamente konzentriert. Die Ausschüttung summiert sich auf rund 7,8 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 11,6 % und die Dividende wuchs um 5,6 % pro Jahr. Die Hub-Kennzahlen: KGV 21,1, Rendite 2,6 %, Börsenwert 278,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/novartis/" title="Kennzahlen und Charts zu Novartis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/novartis/" title="Dividendenhistorie von Novartis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/novartis-studienergebnisse-rhapsido-recharge/" title="Novartis: Gemischte Phase-III-Ergebnisse für Rhapsido bei Hauterkrankung"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 8. Novo Nordisk
 
-Novo Nordisk ist der Hersteller von Insulin und Abnehmmitteln wie Ozempic und Wegovy. Zuletzt flossen rund 7,4 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 19,5 %, der Gewinn wuchs um 19,4 % und die Dividende wuchs um 20,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,4 % und beim Gewinn ein Plus von 1,4 %.
+Novo Nordisk ist der Hersteller von Insulin und Abnehmmitteln wie Ozempic und Wegovy. Zuletzt flossen rund 7,3 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 19,5 %, der Gewinn wuchs um 19,4 % und die Dividende wuchs um 20,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,4 % und beim Gewinn ein Plus von 1,4 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/novo-nordisk/" title="Kennzahlen und Charts zu Novo Nordisk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/novo-nordisk/" title="Dividendenhistorie von Novo Nordisk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/novo-nordisk-frehemgo-eu-zulassung-kurz/" title="Novo Nordisk: EU-Zulassung für Frehemgo bei Hämophilie A"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 9. LVMH Moët Hennessy Louis Vuitton
 
-LVMH ist der weltgrößte Luxuskonzern mit Marken wie Louis Vuitton, Dior, Moët & Chandon und Sephora. Die Ausschüttung summiert sich auf rund 6,9 Mrd. US-Dollar im Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 4,6 % und beim Gewinn ein Minus von 13,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,1 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 16,7 % pro Jahr. Im Aktien-Hub stehen KGV 17,0, Rendite 3,5 %, Börsenwert 184,3 Mrd. €.
+LVMH ist der weltgrößte Luxuskonzern mit Marken wie Louis Vuitton, Dior, Moët & Chandon und Sephora. Die Ausschüttung summiert sich auf rund 6,8 Mrd. US-Dollar im Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 4,6 % und beim Gewinn ein Minus von 13,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,1 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 16,7 % pro Jahr. Im Aktien-Hub stehen KGV 17,0, Rendite 3,5 %, Börsenwert 184,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/lvmh/" title="Kennzahlen und Charts zu LVMH Moët Hennessy Louis Vuitton"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/lvmh/" title="Dividendenhistorie von LVMH Moët Hennessy Louis Vuitton"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/china-luxus-wankt-lvmh-bain-bcg/" title="Warum China bei Luxus wankt, und weshalb LVMH es als Erstes spürt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a><a class="mk" href="https://www.youtube.com/watch?v=v0Cu7NOeUno" title="LVMH Moët Hennessy Louis Vuitton im Sieben-Punkte-Check auf YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.5" width="22" height="15" rx="4.2" fill="#e62117"/><path d="M10 9.2v5.6l5-2.8z" fill="#fff"/></svg><span>Video</span></a></div>
 
 ### 10. Deutsche Telekom
 
-Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Deutsche Telekom schüttete zuletzt etwa 6,9 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,3 %, der Gewinn wuchs um 18,2 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,9 % über und der Gewinn 14,3 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 14,9, Rendite 3,4 %, Börsenwert 143,9 Mrd. €.
+Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Deutsche Telekom schüttete zuletzt etwa 6,8 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,3 %, der Gewinn wuchs um 18,2 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,9 % über und der Gewinn 14,3 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 14,9, Rendite 3,4 %, Börsenwert 144,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/deutsche-telekom/" title="Kennzahlen und Charts zu Deutsche Telekom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/deutsche-telekom/" title="Dividendenhistorie von Deutsche Telekom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/deutsche-telekom-q3-2026-zahlen-prognose/" title="Deutsche Telekom: Umsatz +7,5 % auf 31,1 Mrd. Euro, Prognose leicht erhöht – 1,10 Euro Dividende vorgeschlagen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

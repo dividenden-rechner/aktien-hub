@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen USA: Die Top 10 mit Deckung"
-description: "Höchste Dividendenrenditen USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Höchste Dividendenrenditen USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/brown-and-gray-high-rise-buildings-MMd
 image_artist_url: https://unsplash.com/@eejermaine?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus den USA mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/gis.png" alt="" width="30" height="30" loading="lazy" data-sym="GIS" data-ph="G"></span> [General Mills](/aktien-hub/general-mills/) | 7,8 % | 100 % | -11,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 6,9 % | 49 % | -10,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,5 % | 54 % | -4,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/pfe.png" alt="" width="30" height="30" loading="lazy" data-sym="PFE" data-ph="P"></span> [Pfizer](/aktien-hub/pfizer/) | 6,4 % | 83 % | -3,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/pgr.png" alt="" width="30" height="30" loading="lazy" data-sym="PGR" data-ph="P"></span> [Progressive](/aktien-hub/progressive/) | 6,0 % | 54 % | -0,6 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/mo.png" alt="" width="30" height="30" loading="lazy" data-sym="MO" data-ph="A"></span> [Altria](/aktien-hub/altria/) | 5,7 % | 78 % | +3,5 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/gis.png" alt="" width="30" height="30" loading="lazy" data-sym="GIS" data-ph="G"></span> [General Mills](/aktien-hub/general-mills/) | 7,8 % | 100 % | -7,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 6,9 % | 49 % | -7,6 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,5 % | 54 % | -1,0 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/pfe.png" alt="" width="30" height="30" loading="lazy" data-sym="PFE" data-ph="P"></span> [Pfizer](/aktien-hub/pfizer/) | 6,5 % | 83 % | -4,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/pgr.png" alt="" width="30" height="30" loading="lazy" data-sym="PGR" data-ph="P"></span> [Progressive](/aktien-hub/progressive/) | 6,0 % | 54 % | +2,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/mo.png" alt="" width="30" height="30" loading="lazy" data-sym="MO" data-ph="A"></span> [Altria](/aktien-hub/altria/) | 5,8 % | 78 % | +3,9 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/WPC.png" alt="" width="30" height="30" loading="lazy" data-sym="WPC" data-ph="W"></span> [W. P. Carey](/aktien-hub/w-p-carey/) | 5,7 % | – | +1,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/ups.png" alt="" width="30" height="30" loading="lazy" data-sym="UPS" data-ph="U"></span> [United Parcel Service](/aktien-hub/united-parcel-service/) | 5,7 % | 85 % | +6,0 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/OHI.png" alt="" width="30" height="30" loading="lazy" data-sym="OHI" data-ph="O"></span> [Omega Healthcare Investors](/aktien-hub/omega-healthcare-investors/) | 5,5 % | 98 % | +4,9 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 5,5 % | – | +10,7 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/ups.png" alt="" width="30" height="30" loading="lazy" data-sym="UPS" data-ph="U"></span> [United Parcel Service](/aktien-hub/united-parcel-service/) | 5,7 % | 85 % | +4,9 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/OHI.png" alt="" width="30" height="30" loading="lazy" data-sym="OHI" data-ph="O"></span> [Omega Healthcare Investors](/aktien-hub/omega-healthcare-investors/) | 5,6 % | 98 % | +4,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 5,5 % | – | +12,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -62,7 +62,7 @@ Kraft Heinz stellt Lebensmittel her, mit Marken wie Heinz Ketchup, Kraft Käse u
 
 ### 4. Pfizer
 
-Pfizer ist ein US-Pharmakonzern mit Impfstoffen, Krebsmedikamenten und dem Corona-Impfstoff. Mit 6,4 % Rendite gehört Pfizer zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 83 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,5 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 2,4 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,6 % und beim Gewinn ein Minus von 3,2 %.
+Pfizer ist ein US-Pharmakonzern mit Impfstoffen, Krebsmedikamenten und dem Corona-Impfstoff. Mit 6,5 % Rendite gehört Pfizer zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 83 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,5 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 2,4 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,6 % und beim Gewinn ein Minus von 3,2 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/pfizer/" title="Kennzahlen und Charts zu Pfizer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/pfizer/" title="Dividendenhistorie von Pfizer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/pfizer-ausblick-2027-prognose-bestaetigung-2026/" title="Pfizer stellt Ausblick auf das Geschäftsjahr 2027 vor"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a><a class="mk" href="https://www.youtube.com/watch?v=f446Lwwjq7c" title="Pfizer im Sieben-Punkte-Check auf YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.5" width="22" height="15" rx="4.2" fill="#e62117"/><path d="M10 9.2v5.6l5-2.8z" fill="#fff"/></svg><span>Video</span></a></div>
 
@@ -74,7 +74,7 @@ Progressive ist ein großer US-Autoversicherer mit Direktvertrieb und Online-Abs
 
 ### 6. Altria
 
-Altria verkauft Zigaretten wie Marlboro in den USA und besitzt Anteile an Tabakerhitzern und Nikotinbeuteln. Mit 5,7 % Rendite gehört Altria zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 78 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 2,3 %, der Gewinn wuchs um 9,2 % und die Dividende wuchs um 4,1 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 38,3 % unter dem Vorjahr. Die Dividende wurde 57 Jahre in Folge erhöht.
+Altria verkauft Zigaretten wie Marlboro in den USA und besitzt Anteile an Tabakerhitzern und Nikotinbeuteln. Mit 5,8 % Rendite gehört Altria zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 78 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 2,3 %, der Gewinn wuchs um 9,2 % und die Dividende wuchs um 4,1 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 38,3 % unter dem Vorjahr. Die Dividende wurde 57 Jahre in Folge erhöht.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/altria/" title="Kennzahlen und Charts zu Altria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/altria/" title="Dividendenhistorie von Altria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/altria-imperial-japan-tobacco-philip-morris-bat/" title="Japan Tobacco und Altria wollen Imperial Brands gemeinsam kaufen: Was das für Philip Morris und BAT bedeutet"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a><a class="mk" href="https://www.youtube.com/watch?v=P7Wt-gEfZJQ" title="Altria im Sieben-Punkte-Check auf YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.5" width="22" height="15" rx="4.2" fill="#e62117"/><path d="M10 9.2v5.6l5-2.8z" fill="#fff"/></svg><span>Video</span></a></div>
 
@@ -92,7 +92,7 @@ UPS liefert Pakete aus und betreibt Fracht und Lieferketten-Dienste weltweit. Mi
 
 ### 9. Omega Healthcare Investors
 
-Omega Healthcare Investors ist ein börsennotierter Konzern aus den USA. Anleger erhalten aktuell 5,5 % Dividendenrendite; der freie Cashflow reicht für 98 % der Ausschüttung. Omega Healthcare Investors steigerte im Geschäftsjahr 2025 den Umsatz um 13,2 % und den Gewinn um 45,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,9 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 0,0 % pro Jahr.
+Omega Healthcare Investors ist ein börsennotierter Konzern aus den USA. Anleger erhalten aktuell 5,6 % Dividendenrendite; der freie Cashflow reicht für 98 % der Ausschüttung. Omega Healthcare Investors steigerte im Geschäftsjahr 2025 den Umsatz um 13,2 % und den Gewinn um 45,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,9 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 0,0 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/omega-healthcare-investors/" title="Kennzahlen und Charts zu Omega Healthcare Investors"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/omega-healthcare-investors/" title="Dividendenhistorie von Omega Healthcare Investors"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

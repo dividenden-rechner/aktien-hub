@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum USA: Top 10 Dividendenaktien über fünf Jahre"
-description: "Größtes Gewinnwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Größtes Gewinnwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/close-up-photo-of-monitor-displaying-g
 image_artist_url: https://unsplash.com/@bash__profile?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus den USA mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 | Firma | Gewinn 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/eme.png" alt="" width="30" height="30" loading="lazy" data-sym="EME" data-ph="E"></span> [EMCOR](/aktien-hub/emcor-group/) | 57,1 % | 0,2 % | +11,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/avgo.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 47,8 % | 0,7 % | +31,7 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 46,8 % | 0,2 % | +7,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/wfc.png" alt="" width="30" height="30" loading="lazy" data-sym="WFC" data-ph="W"></span> [Wells Fargo &](/aktien-hub/wells-fargo-und/) | 44,6 % | 2,3 % | -0,9 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 43,3 % | 5,4 % | +5,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/udr.png" alt="" width="30" height="30" loading="lazy" data-sym="UDR" data-ph="U"></span> [UDR](/aktien-hub/udr/) | 42,5 % | 4,5 % | +5,7 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hwm.png" alt="" width="30" height="30" loading="lazy" data-sym="HWM" data-ph="H"></span> [Howmet Aerospace](/aktien-hub/howmet-aerospace/) | 42,0 % | 0,1 % | +18,9 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 40,8 % | 4,3 % | +10,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/AMH.png" alt="" width="30" height="30" loading="lazy" data-sym="AMH" data-ph="A"></span> [American Homes 4 Rent](/aktien-hub/american-homes-4-rent/) | 38,8 % | 3,8 % | +7,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/IBKR.png" alt="" width="30" height="30" loading="lazy" data-sym="IBKR" data-ph="I"></span> [Interactive Brokers](/aktien-hub/interactive-brokers-group/) | 38,2 % | 0,4 % | +8,2 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/eme.png" alt="" width="30" height="30" loading="lazy" data-sym="EME" data-ph="E"></span> [EMCOR](/aktien-hub/emcor-group/) | 57,1 % | 0,2 % | +8,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/avgo.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 47,8 % | 0,7 % | +26,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 46,8 % | 0,2 % | +6,0 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/wfc.png" alt="" width="30" height="30" loading="lazy" data-sym="WFC" data-ph="W"></span> [Wells Fargo &](/aktien-hub/wells-fargo-und/) | 44,6 % | 2,4 % | -1,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 43,3 % | 5,4 % | +5,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/udr.png" alt="" width="30" height="30" loading="lazy" data-sym="UDR" data-ph="U"></span> [UDR](/aktien-hub/udr/) | 42,5 % | 4,6 % | +6,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hwm.png" alt="" width="30" height="30" loading="lazy" data-sym="HWM" data-ph="H"></span> [Howmet Aerospace](/aktien-hub/howmet-aerospace/) | 42,0 % | 0,1 % | +16,7 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 40,8 % | 4,3 % | +10,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/AMH.png" alt="" width="30" height="30" loading="lazy" data-sym="AMH" data-ph="A"></span> [American Homes 4 Rent](/aktien-hub/american-homes-4-rent/) | 38,8 % | 3,9 % | +4,7 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/IBKR.png" alt="" width="30" height="30" loading="lazy" data-sym="IBKR" data-ph="I"></span> [Interactive Brokers](/aktien-hub/interactive-brokers-group/) | 38,2 % | 0,4 % | +4,2 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -68,19 +68,19 @@ Wells Fargo ist eine der größten US-Banken mit Privat- und Firmenkunden. Das G
 
 ### 5. Edison International
 
-Edison International ist der Mutterkonzern des kalifornischen Stromversorgers Southern California Edison. Das Gewinnwachstum von 43,3 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,3 % und die Dividende wuchs um 5,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 9,8 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 5,6, Rendite 5,4 %, Börsenwert 23,5 Mrd. €.
+Edison International ist der Mutterkonzern des kalifornischen Stromversorgers Southern California Edison. Das Gewinnwachstum von 43,3 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,3 % und die Dividende wuchs um 5,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 9,8 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 5,6, Rendite 5,4 %, Börsenwert 23,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/edison-international/" title="Kennzahlen und Charts zu Edison International"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/edison-international/" title="Dividendenhistorie von Edison International"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/edison-international-q3-ergebnis-2026/" title="Edison International erzielt im Q3 2026 bereinigten Gewinn von 1,92 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 6. UDR
 
-UDR besitzt Mehrfamilienhäuser in den USA, vor allem an den Küsten und in Großstädten. Das Gewinnwachstum von 42,5 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,6 % und die Dividende wuchs um 3,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,4 %. Die Hub-Kennzahlen: KGV 18,1, Rendite 4,5 %, Börsenwert 11,9 Mrd. €.
+UDR besitzt Mehrfamilienhäuser in den USA, vor allem an den Küsten und in Großstädten. Das Gewinnwachstum von 42,5 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,6 % und die Dividende wuchs um 3,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,4 %. Die Hub-Kennzahlen: KGV 17,9, Rendite 4,6 %, Börsenwert 11,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/udr/" title="Kennzahlen und Charts zu UDR"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/udr/" title="Dividendenhistorie von UDR"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/udr-q3-2026-ergebnisse-prognose/" title="UDR steigert Q3-Nettogewinn auf 0,67 US-Dollar je Aktie und hebt Prognose an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 7. Howmet Aerospace
 
-Howmet Aerospace fertigt Triebwerksteile und Verbindungselemente für Flugzeuge. Das Gewinnwachstum von 42,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 11,1 % und beim Gewinn ein Plus von 30,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,4 % pro Jahr. Im Aktien-Hub stehen KGV 48,8, Rendite 0,1 %, Börsenwert 95,0 Mrd. €.
+Howmet Aerospace fertigt Triebwerksteile und Verbindungselemente für Flugzeuge. Das Gewinnwachstum von 42,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 11,1 % und beim Gewinn ein Plus von 30,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,4 % pro Jahr. Im Aktien-Hub stehen KGV 48,7, Rendite 0,1 %, Börsenwert 95,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/howmet-aerospace/" title="Kennzahlen und Charts zu Howmet Aerospace"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/howmet-aerospace/" title="Dividendenhistorie von Howmet Aerospace"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/howmet-aerospace-q3-2026-zahlen/" title="Howmet Aerospace genehmigt Aktienrückkauf von 5 Mrd. US-Dollar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

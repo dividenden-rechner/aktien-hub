@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Skandinavien: Die Top 10 mit Deckung"
-description: "Höchste Dividendenrenditen Skandinavien: Die Top 10 aus Schweden, Norwegen, Dänemark und Finnland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Höchste Dividendenrenditen Skandinavien: Die Top 10 aus Schweden, Norwegen, Dänemark und Finnland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/city-skyline-with-historic-buildings-a
 image_artist_url: https://unsplash.com/@mai_sthlm?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Schweden, Norwegen, Dänemark und Finnland mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -26,43 +26,43 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/WAWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="WAWI.OL" data-ph="W"></span> [Wallenius Wilhelmsen](/aktien-hub/wallenius-wilhelmsen/) | 13,0 % | 66 % | +13,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SHB-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SHB-A.ST" data-ph="H"></span> [Handelsbanken](/aktien-hub/handelsbanken/) | 9,4 % | – | -1,4 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/VAR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="VAR.OL" data-ph="V"></span> [VÅR Energi](/aktien-hub/vr-energi/) | 9,2 % | 54 % | +4,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/SWED-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SWED-A.ST" data-ph="S"></span> [Swedbank](/aktien-hub/swedbank/) | 7,4 % | – | -1,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/UPM.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="UPM.HE" data-ph="U"></span> [UPM-Kymmene](/aktien-hub/upm-kymmene/) | 7,2 % | 76 % | -3,8 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/TEL.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL.OL" data-ph="T"></span> [Telenor](/aktien-hub/telenor/) | 7,0 % | 66 % | +3,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/ELISA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="ELISA.HE" data-ph="E"></span> [Elisa](/aktien-hub/elisa/) | 6,6 % | 93 % | +12,4 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-A.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2/) | 6,4 % | 51 % | +3,9 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-B.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2-tel2-b-st/) | 6,2 % | 58 % | +3,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/DANSKE.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DANSKE.CO" data-ph="D"></span> [Danske Bank](/aktien-hub/danske-bank/) | 6,1 % | 55 % | +3,9 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/WAWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="WAWI.OL" data-ph="W"></span> [Wallenius Wilhelmsen](/aktien-hub/wallenius-wilhelmsen/) | 12,9 % | 66 % | +11,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/VAR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="VAR.OL" data-ph="V"></span> [VÅR Energi](/aktien-hub/vr-energi/) | 9,4 % | 54 % | +2,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/SHB-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SHB-A.ST" data-ph="H"></span> [Handelsbanken](/aktien-hub/handelsbanken/) | 9,4 % | – | -1,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/SWED-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SWED-A.ST" data-ph="S"></span> [Swedbank](/aktien-hub/swedbank/) | 7,3 % | – | -1,6 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/UPM.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="UPM.HE" data-ph="U"></span> [UPM-Kymmene](/aktien-hub/upm-kymmene/) | 7,2 % | 76 % | -4,2 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/TEL.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL.OL" data-ph="T"></span> [Telenor](/aktien-hub/telenor/) | 7,0 % | 66 % | +3,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/ELISA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="ELISA.HE" data-ph="E"></span> [Elisa](/aktien-hub/elisa/) | 6,6 % | 93 % | +12,2 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-A.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2/) | 6,3 % | 51 % | +5,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-B.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2-tel2-b-st/) | 6,2 % | 58 % | +3,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/DANSKE.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DANSKE.CO" data-ph="D"></span> [Danske Bank](/aktien-hub/danske-bank/) | 6,1 % | 55 % | +1,7 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Wallenius Wilhelmsen
 
-Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Die Dividendenrendite beträgt 13,0 %, und der freie Cashflow deckt die Ausschüttung zu 66 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,1 % und die Dividende wuchs um 66,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,3 % und beim Gewinn ein Plus von 4,5 %.
+Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Die Dividendenrendite beträgt 12,9 %, und der freie Cashflow deckt die Ausschüttung zu 66 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,3 % und beim Gewinn ein Plus von 4,5 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/wallenius-wilhelmsen/" title="Kennzahlen und Charts zu Wallenius Wilhelmsen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/wallenius-wilhelmsen/" title="Dividendenhistorie von Wallenius Wilhelmsen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 2. Handelsbanken
+### 2. VÅR Energi
+
+Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Die Dividendenrendite beträgt 9,4 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 3,2 % pro Jahr.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/vr-energi/" title="Kennzahlen und Charts zu VÅR Energi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vr-energi/" title="Dividendenhistorie von VÅR Energi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 3. Handelsbanken
 
 Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,4 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 8,8 % und die Dividende wuchs um 15,5 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/handelsbanken/" title="Kennzahlen und Charts zu Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/handelsbanken/" title="Dividendenhistorie von Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 3. VÅR Energi
-
-Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Die Dividendenrendite beträgt 9,2 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 3,2 % pro Jahr.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/vr-energi/" title="Kennzahlen und Charts zu VÅR Energi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vr-energi/" title="Dividendenhistorie von VÅR Energi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
 ### 4. Swedbank
 
-Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Mit 7,4 % Rendite gehört Swedbank zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % und die Dividende wuchs um 15,5 % pro Jahr.
+Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Mit 7,3 % Rendite gehört Swedbank zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % und die Dividende wuchs um 15,5 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/swedbank/" title="Kennzahlen und Charts zu Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swedbank/" title="Dividendenhistorie von Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ Elisa ist ein finnischer Telekomkonzern mit Mobilfunk, Festnetz und digitalen Di
 
 ### 8. Tele2
 
-Tele2 ist ein schwedischer Mobilfunkanbieter in Nordeuropa und dem Baltikum. Anleger erhalten aktuell 6,4 % Dividendenrendite; der freie Cashflow reicht für 51 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,4 %, der Gewinn schrumpfte um 9,1 % und die Dividende wuchs um 3,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,0 % und beim Gewinn ein Plus von 18,5 %.
+Tele2 ist ein schwedischer Mobilfunkanbieter in Nordeuropa und dem Baltikum. Anleger erhalten aktuell 6,3 % Dividendenrendite; der freie Cashflow reicht für 51 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,4 %, der Gewinn schrumpfte um 9,1 % und die Dividende wuchs um 3,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,0 % und beim Gewinn ein Plus von 18,5 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/tele2/" title="Kennzahlen und Charts zu Tele2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tele2/" title="Dividendenhistorie von Tele2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

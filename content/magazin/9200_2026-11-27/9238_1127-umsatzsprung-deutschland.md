@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Deutschland: Dividendenaktien mit dem größten Plus im letzten Jahr"
-description: "Umsatzsprung Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-31 09:00
-updated: 2026-12-31
+description: "Umsatzsprung Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
+date: 2027-01-01 09:00
+updated: 2027-01-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/city-skyline-during-night-time-nN863yJ
 image_artist_url: https://unsplash.com/@rajasen?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 31.12.2026.
+Stand: 01.01.2027.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Deutschland mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 | Firma | Umsatz | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/OHB.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="OHB.DE" data-ph="O"></span> [OHB](/aktien-hub/ohb/) | 21,4 % | 0,3 % | +12,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/R3NK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="R3NK.DE" data-ph="R"></span> [Renk](/aktien-hub/renk-group/) | 19,8 % | 1,4 % | +16,5 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/MTX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MTX.DE" data-ph="M"></span> [MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | 18,2 % | 1,1 % | -8,1 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/G24.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="G24.DE" data-ph="S"></span> [Scout24](/aktien-hub/scout24/) | 14,7 % | 1,7 % | +6,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/enr.de.png" alt="" width="30" height="30" loading="lazy" data-sym="ENR.DE" data-ph="O"></span> [Omterra](/aktien-hub/omterra/) | 13,2 % | 1,6 % | +16,8 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/CBK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="CBK.DE" data-ph="C"></span> [Commerzbank](/aktien-hub/commerzbank/) | 10,1 % | 3,2 % | +7,2 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/EVD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="EVD.DE" data-ph="C"></span> [CTS Eventim AG & Co. KGaA](/aktien-hub/cts-eventim-und/) | 9,6 % | 1,9 % | +19,5 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> [SAP](/aktien-hub/sap/) | 7,7 % | 1,3 % | -0,3 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/SIX2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIX2.DE" data-ph="S"></span> [Sixt](/aktien-hub/sixt/) | 7,0 % | 4,1 % | +2,7 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/KRN.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="KRN.DE" data-ph="K"></span> [Krones](/aktien-hub/krones/) | 7,0 % | 2,6 % | +2,5 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/OHB.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="OHB.DE" data-ph="O"></span> [OHB](/aktien-hub/ohb/) | 21,4 % | 0,3 % | +8,3 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/R3NK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="R3NK.DE" data-ph="R"></span> [Renk](/aktien-hub/renk-group/) | 19,8 % | 1,4 % | +17,7 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/MTX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MTX.DE" data-ph="M"></span> [MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | 18,2 % | 1,1 % | -3,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/G24.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="G24.DE" data-ph="S"></span> [Scout24](/aktien-hub/scout24/) | 14,7 % | 1,7 % | +8,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/enr.de.png" alt="" width="30" height="30" loading="lazy" data-sym="ENR.DE" data-ph="O"></span> [Omterra](/aktien-hub/omterra/) | 13,2 % | 1,6 % | +14,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/CBK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="CBK.DE" data-ph="C"></span> [Commerzbank](/aktien-hub/commerzbank/) | 10,1 % | 3,2 % | +7,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/EVD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="EVD.DE" data-ph="C"></span> [CTS Eventim AG & Co. KGaA](/aktien-hub/cts-eventim-und/) | 9,6 % | 1,9 % | +19,2 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> [SAP](/aktien-hub/sap/) | 7,7 % | 1,3 % | +2,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/SIX2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIX2.DE" data-ph="S"></span> [Sixt](/aktien-hub/sixt/) | 7,0 % | 4,1 % | +5,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/KRN.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="KRN.DE" data-ph="K"></span> [Krones](/aktien-hub/krones/) | 7,0 % | 2,6 % | +4,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 29.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -62,7 +62,7 @@ MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militär
 
 ### 4. Scout24
 
-Scout24 betreibt ImmoScout24, Deutschlands größtes Immobilienportal. Der Umsatz legte im letzten Geschäftsjahr um 14,7 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,9 %, der Gewinn schrumpfte um 36,7 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 14,7 % und beim Gewinn ein Plus von 48,1 %. Im Aktien-Hub stehen KGV 28,1, Rendite 1,7 %, Börsenwert 6,7 Mrd. €.
+Scout24 betreibt ImmoScout24, Deutschlands größtes Immobilienportal. Der Umsatz legte im letzten Geschäftsjahr um 14,7 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,9 %, der Gewinn schrumpfte um 36,7 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 14,7 % und beim Gewinn ein Plus von 48,1 %. Im Aktien-Hub stehen KGV 28,1, Rendite 1,7 %, Börsenwert 6,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/scout24/" title="Kennzahlen und Charts zu Scout24"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/scout24/" title="Dividendenhistorie von Scout24"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -74,7 +74,7 @@ Omterra (vormals Siemens Energy) baut Gasturbinen, Netztechnik und Windkraftanla
 
 ### 6. Commerzbank
 
-Die Commerzbank ist Deutschlands Bank für den Mittelstand und für Privatkunden mit Sitz in Frankfurt. Ein Umsatzplus von 10,1 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 76,5 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 10,1 % über und der Gewinn 1,9 % unter dem Vorjahr.
+Die Commerzbank ist Deutschlands Bank für den Mittelstand und für Privatkunden mit Sitz in Frankfurt. Ein Umsatzplus von 10,1 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Im Geschäftsjahr 2025 lag der Umsatz 10,1 % über und der Gewinn 1,9 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/commerzbank/" title="Kennzahlen und Charts zu Commerzbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/commerzbank/" title="Dividendenhistorie von Commerzbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/commerzbank-vorstand-aufhebungsvereinbarungen-unicredit/" title="Commerzbank: Orlopp und drei Vorstände bieten ihren Abschied an, UniCredit zieht das Misstrauensvotum zurück"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
