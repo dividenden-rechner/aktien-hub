@@ -15,8 +15,10 @@ story_image: assets/magazin/geico-schaden-kosten-quote-2020-2025.png
 story_kopf: "Geico: Quote 84,3 → 91,4 %"
 story_text: "Als Buffett 1951 auf Geico setzte, blieben dem Autoversicherer 27,5 % der Prämien als Gewinn, der Branchenschnitt lag bei 6,7 %. Der Grund war ein Kostenvorteil: Geico verkaufte direkt, ohne Vertreter.\nDen Vorsprung gibt es noch, er schrumpft aber. Die Schaden-Kosten-Quote lag 2024 bei 81,5 %, im dritten Quartal 2026 bei 91,4 %. Unfälle werden teurer, und Geico gibt mehr für Werbung aus.\nBerkshire-Chef Greg Abel sagt, die Wiedergewinnung von Kunden werde Zeit brauchen. Wer so einen Versicherer prüft, schaut auf Marge, Preis und Kostenvorsprung."
 image: assets/magazin/buffett-geico-1951-aufmacher.jpg
-image_alt: "Warren Buffett überreicht bzw. erhält eine gerahmte Urkunde, daneben ein Mann im grauen Anzug vor einer amerikanischen und einer israelischen Flagge"
-image_credit: "Foto: bereitgestellt von Divi, Quelle und Lizenz noch zu prüfen"
+image_alt: "Barack Obama und Warren Buffett im Oval Office, Buffett mit Unterlagen in den Händen"
+image_credit: "Foto: Rawpixel (gemeinfrei)"
+image_source: https://www.rawpixel.com/
+image_lizenz: "Rawpixel, gemeinfrei, von Divi bereitgestellt"
 ---
 Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
 
