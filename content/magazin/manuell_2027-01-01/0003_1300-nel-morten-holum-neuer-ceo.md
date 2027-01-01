@@ -20,6 +20,7 @@ image_alt: "Foto zum Thema: Spherical storage tanks and industrial towers at a f
 image_credit: "Foto: Red Shuheart auf Unsplash"
 image_source: https://unsplash.com/photos/industrial-storage-tanks-near-forested-hillside-pPMXq52Tqgc?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@mirrors_are_more_fun?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/nel-ol.png
 ---
 Der norwegische Elektrolyseur-Hersteller Nel ASA hat seit dem 1. Januar einen neuen Vorstandschef. Morten Holum hat sein Amt an diesem Tag angetreten und damit früher als spätestens vorgesehen, denn angekündigt war ein Start bis zum 1. Mai 2027. Der bisherige Finanzvorstand Kjell Christian Bjørnsen, der die Firma seit November kommissarisch geleitet hatte, ist wieder für die Finanzen zuständig.
 
