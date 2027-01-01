@@ -15,6 +15,11 @@ foto_branche: "Energie"
 story_chart: assets/magazin/nel-kurs-monat-2027-01-01.png
 story_kopf: "Nel: Neuer Chef seit 1. Januar"
 story_text: "Morten Holum ist seit dem 1. Januar Chef von Nel. Er kommt von Hexagon Purus, wo er seit 2020 an der Spitze stand, und folgt auf Håkon Volldal, der im Juni gekündigt hatte.\nHolum erhält 1,7 Millionen Aktieneinheiten, die in zwei Teilen 2029 und 2030 fällig werden, und 2 Millionen Kronen in bar. Der Wert der Aktieneinheiten ist auf 25 Millionen Kronen gedeckelt, alles hängt am Verbleib im Amt.\nFür Nel ist der Wechsel ein Neuanfang in einer schwierigen Phase: Der Umsatz sank 2025 um gut ein Drittel, der Verlust lag bei 114 Mio. US-Dollar. Die Aktie hat ein Kurs-Buchwert-Verhältnis von 0,9."
+image: https://images.unsplash.com/photo-1786532852068-a3581fc5032d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8aW5kdXN0cmlhbCUyMGh5ZHJvZ2VuJTIwc3RvcmFnZSUyMHRhbmtzJTIwZmFjaWxpdHl8ZW58MXwwfHx8MTc5ODgwNDE3OHww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Spherical storage tanks and industrial towers at a facility near a forested hillside"
+image_credit: "Foto: Red Shuheart auf Unsplash"
+image_source: https://unsplash.com/photos/industrial-storage-tanks-near-forested-hillside-pPMXq52Tqgc?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@mirrors_are_more_fun?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Der norwegische Elektrolyseur-Hersteller Nel ASA hat seit dem 1. Januar einen neuen Vorstandschef. Morten Holum hat sein Amt an diesem Tag angetreten und damit früher als spätestens vorgesehen, denn angekündigt war ein Start bis zum 1. Mai 2027. Der bisherige Finanzvorstand Kjell Christian Bjørnsen, der die Firma seit November kommissarisch geleitet hatte, ist wieder für die Finanzen zuständig.
 
