@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (1006)
+### Online (1007)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 01.01.2027 22:45 | Mehr Tüten, weniger Gewinn: Wo es bei PepsiCo wirklich hakt | [manuell_2027-01-01/0005_2245-pepsico-snacks-getraenke-analyse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0005_2245-pepsico-snacks-getraenke-analyse.md) |
 | 01.01.2027 17:10 | Die Favoriten der Wall Street für 2027: Was die großen Banken jetzt kaufen würden | [manuell_2027-01-01/0004_1710-top-picks-2027-banken.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0004_1710-top-picks-2027-banken.md) |
 | 01.01.2027 13:00 | Nel bekommt zum Jahreswechsel einen neuen Chef: Morten Holum übernimmt | [manuell_2027-01-01/0003_1300-nel-morten-holum-neuer-ceo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0003_1300-nel-morten-holum-neuer-ceo.md) |
 | 01.01.2027 13:00 | Festnahme im Vorstand: BYD-Electronic-Kursziel liegt 52,05 % über Notierung | [79729898_2027-01-01/8699_1300-byd-electronic-vorstand-festnahme-analystenziel-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79729898_2027-01-01/8699_1300-byd-electronic-vorstand-festnahme-analystenziel-dividende.md) |
