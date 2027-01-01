@@ -144,53 +144,6 @@
    "stand": "2026-12-30"
   },
   {
-   "ticker": "TJX",
-   "name": "TJX Companies",
-   "datum": "2026-11-22",
-   "seite": "aktien-hub/?s=TJX",
-   "video": "https://www.youtube.com/watch?v=jyMCFiuf8_Y",
-   "summe": 17,
-   "kriterien": {
-    "umsatz": {
-     "wert": 13.4,
-     "punkte": 3,
-     "feld": "umsatz_wachstum_5j"
-    },
-    "gewinn": {
-     "wert": 127.6,
-     "punkte": 3,
-     "feld": "gewinn_wachstum_5j"
-    },
-    "rendite": {
-     "wert": 1.32,
-     "punkte": 1,
-     "feld": "rendite"
-    },
-    "divwachstum": {
-     "wert": 45.6,
-     "punkte": 3,
-     "feld": "div_wachstum_5j"
-    },
-    "deckung": {
-     "wert": 33.0,
-     "punkte": 3,
-     "feld": "fcf_ausschuettung"
-    },
-    "schulden": {
-     "wert": -0.39,
-     "punkte": 3,
-     "feld": "nettoschulden_ebitda"
-    },
-    "bewertung": {
-     "wert": 3.78,
-     "punkte": 1,
-     "feld": "fcf_rendite"
-    }
-   },
-   "kurs_eur": 133,
-   "stand": "2026-12-30"
-  },
-  {
    "ticker": "HD",
    "name": "Home Depot",
    "datum": "2026-12-10",
@@ -235,6 +188,53 @@
     }
    },
    "kurs_eur": 312.35,
+   "stand": "2026-12-30"
+  },
+  {
+   "ticker": "TJX",
+   "name": "TJX Companies",
+   "datum": "2026-11-22",
+   "seite": "aktien-hub/?s=TJX",
+   "video": "https://www.youtube.com/watch?v=jyMCFiuf8_Y",
+   "summe": 14,
+   "kriterien": {
+    "umsatz": {
+     "wert": 13.4,
+     "punkte": 3,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 127.6,
+     "punkte": 3,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 1.36,
+     "punkte": 1,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": null,
+     "punkte": null,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 33.0,
+     "punkte": 3,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": -0.39,
+     "punkte": 3,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 3.78,
+     "punkte": 1,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 133,
    "stand": "2026-12-30"
   },
   {
