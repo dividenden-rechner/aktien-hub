@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "Pershing Square (13F zum 3. Quartal 2026, Beitrag auf X vom 30. Dezember 2026), Mustafa Suleyman (Prognosen auf X vom 30. Dezember 2026), Presseberichte, Aktien-Hub (Kennzahlen, Stand 30. Dezember 2026)"
 logo_name: "Pershing Square"
 foto_fokus: "Cybersecurity Hacker Computer Nacht Server"
