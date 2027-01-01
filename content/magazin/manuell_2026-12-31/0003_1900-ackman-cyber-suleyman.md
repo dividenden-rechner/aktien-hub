@@ -18,6 +18,12 @@ image_credit: "Foto: Tyler auf Unsplash"
 image_source: https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@tylergm?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/pershing-square.png
+x_beitrag: https://x.com/BillAckman/status/2138130118627463262
+x_hinweis: "Bill Ackman auf X"
+x_vor: "Der Anlass"
+x_beitrag2: https://x.com/mustafasuleyman/status/2137942334503370810
+x_hinweis2: "Mustafa Suleyman auf X"
+x_vor2: "Was Ackman selbst tut"
 ---
 Bill Ackman benutzte am 30. Dezember auf X ein Wort, das man von einem Hedgefonds-Manager selten liest: „DEFCON 1“, die höchste Alarmstufe des US-Militärs. Der Gründer von Pershing Square forderte Sicherheitschefs von Unternehmen weltweit auf, neue Bedrohungen und wirksame Gegenmittel öffentlich zu teilen. Seine Sorge gilt autonomen KI-Agenten, die selbst Kriminellen mit wenig Mitteln „Hacking-Fähigkeiten auf dem Niveau von Staaten“ in die Hand geben könnten.
 
