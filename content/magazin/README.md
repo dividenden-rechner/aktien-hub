@@ -21,11 +21,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (1004)
+### Online (1005)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 01.01.2027 13:00 | Nel bekommt zum Jahreswechsel einen neuen Chef: Morten Holum übernimmt | [manuell_2027-01-01/0003_1300-nel-morten-holum-neuer-ceo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0003_1300-nel-morten-holum-neuer-ceo.md) |
+| 01.01.2027 13:00 | Festnahme im Vorstand: BYD-Electronic-Kursziel liegt 52,05 % über Notierung | [79729898_2027-01-01/8699_1300-byd-electronic-vorstand-festnahme-analystenziel-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79729898_2027-01-01/8699_1300-byd-electronic-vorstand-festnahme-analystenziel-dividende.md) |
 | 01.01.2027 12:45 | Der erste Jahrgang ohne Zigaretten: Was das britische Verbot für die Tabakkonzerne bedeutet | [manuell_2027-01-01/0002_1245-tabak-generationenverbot-grossbritannien-tabaksteuer-deutschland.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0002_1245-tabak-generationenverbot-grossbritannien-tabaksteuer-deutschland.md) |
 | 01.01.2027 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
 | 01.01.2027 09:00 | Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9236_1127-umsatzsprung-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9236_1127-umsatzsprung-usa.md) |
