@@ -44,7 +44,7 @@ Die Haltung dahinter ist bekannt: Ackman sagt, KI-bedingte Umbrüche seien das T
 
 ## Wer von der Angst vor Hackern profitieren könnte
 
-Falls die Warner recht behalten, steigen die Ausgaben für Cybersicherheit. Davon würden Anbieter profitieren, die Angriffe erkennen und abwehren. Palantir hat mit Security Forge gerade eine Plattform vorgestellt, die Bedrohungen erkennt, Schwachstellen findet und Gegenmaßnahmen einleitet. Der Aktien-Hub zeigt, wie unterschiedlich die bekannten Anbieter bewertet sind:
+Falls die Warner recht behalten, steigen die Ausgaben für Cybersicherheit. Davon würden Anbieter profitieren, die Angriffe erkennen und abwehren. Palantirs Plattform Security Forge verbindet Bedrohungserkennung, das Aufspüren von Schwachstellen und deren Behebung, wobei Menschen über kritische Entscheidungen wachen. Der Aktien-Hub zeigt, wie unterschiedlich die bekannten Anbieter bewertet sind:
 
 | Unternehmen | Börsenwert | Umsatzwachstum | Free-Cashflow-Marge |
 |---|---|---|---|
