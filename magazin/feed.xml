@@ -1,6 +1,787 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 01 Jan 2027 13:37:48 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 01 Jan 2027 15:46:20 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Die Favoriten der Wall Street für 2027: Was die großen Banken jetzt kaufen würden</title><link>https://dividenden-rechner.github.io/aktien-hub/news/top-picks-2027-banken/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/top-picks-2027-banken/</guid><pubDate>Fri, 01 Jan 2027 17:10:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Goldman Sachs, JPMorgan, Morgan Stanley, Bank of America, UBS, Citi und die Deutsche Bank haben ihre Aktienlisten für 2027 veröffentlicht. Hier steht jede Liste mit Einstufung, Kursziel und den aktuellen Kennzahlen aus dem Aktien-Hub, dazu die Frage, welche Aktien mehrere Häuser gleichzeitig nennen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/boerse-wall-street-schild-robb-miller.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Zum Jahreswechsel haben die großen Banken ihre Aktienlisten für 2027 veröffentlicht. Die Häuser unterscheiden sich in der Gewichtung, doch ein gemeinsamer Kern ist zu erkennen: Künstliche Intelligenz und Chips, die großen Internetkonzerne und überraschend viele Fluggesellschaften. Dieser Beitrag führt die Listen der sieben Häuser zusammen. Jede Liste steht mit Einstufung und Kursziel, soweit die Bank sie genannt hat, daneben die aktuellen Zahlen aus dem Aktien-Hub.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Die Listen:</strong> Goldman Sachs, JPMorgan, Morgan Stanley, Bank of America, UBS, Citi und die <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/deutsche-bank/">Deutsche Bank</a> nennen zusammen mehr als 60 Aktien-Nennungen.</p>
+<p><strong>Die Überschneidungen:</strong> Broadcom steht bei sechs Banken auf der Liste, Amazon bei fünf, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a> und United Airlines bei vier, Meta bei drei.</p>
+<p><strong>Der Blick auf die Zahlen:</strong> Bei Aktien mit Kursziel reicht das rechnerische Potenzial von gut 5 % bis zu fast 90 %. Bewertung und Dividende zeigen die Spalten <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> und <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a>.</p>
+</div>
+<h2 id="direkt-zur-liste-springen">Direkt zur Liste springen</h2>
+<ul>
+<li><a href="#goldman-sachs">Goldman Sachs</a>: Internetwerte, Chips und Fluggesellschaften</li>
+<li><a href="#jpmorgan">JPMorgan</a>: Tech-Liste und die drei Internetfavoriten</li>
+<li><a href="#morgan-stanley">Morgan Stanley</a>: <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a> an der Spitze, Fresh-Money-Liste</li>
+<li><a href="#bank-of-america">Bank of America</a>: Fünf Chipwerte und Disney</li>
+<li><a href="#ubs">UBS</a>: Thema „KI-Monetarisierung“ und Industriewerte</li>
+<li><a href="#citi">Citi</a>: Meta, Alphabet, Amazon und United Airlines</li>
+<li><a href="#deutsche-bank">Deutsche Bank</a>: Fluggesellschaften und OHB</li>
+<li><a href="#ueberschneidungen">Wer nennt was?</a>: Die Aktien, die mehrere Häuser gemeinsam haben</li>
+</ul>
+<h2 id="der-rahmen-wohin-der-sp-500-laufen-soll">Der Rahmen: Wohin der S&amp;P 500 laufen soll</h2>
+<p>Die Aktienlisten stehen vor einem Hintergrund, in dem die Banken sehr unterschiedliche Erwartungen für den S&amp;P 500 haben. Das höchste Jahresendziel für 2027 nennt die Deutsche Bank mit 9.000 Punkten. Goldman Sachs, Morgan Stanley und Barclays liegen bei 8.700, HSBC bei 8.500, Citi bei 8.300 und Jefferies bei 8.200. Am unteren Ende stehen Bank of America mit 7.800 und JPMorgan mit 7.700 Punkten. Der Durchschnitt einer CNBC-Umfrage liegt bei 8.423 Punkten. Wer die Listen liest, sollte also im Kopf behalten, dass sich hinter ähnlichen Aktienlisten ziemlich verschiedene Marktbilder verbergen.</p>
+<h2 id="goldman-sachs">Goldman Sachs</h2>
+<p>Goldman Sachs stellt in der Rangliste für Internetwerte Uber an die erste Stelle, vor SpaceX, Amazon und Alphabet. Dahinter folgen Netflix, Meta und Spotify. Auf zwei Favoritenlisten zugleich stehen Uber, Broadcom, Amazon, Applied Materials, Celsius und Talen Energy. Die Fluggesellschaften Delta und United empfehlen Goldman Sachs und die Deutsche Bank gleichermaßen zum Kauf.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/uber.png" alt="" width="24" height="24" loading="lazy">Uber Technologies</td>
+<td>Top Pick (Buy)</td>
+<td>110&nbsp;$</td>
+<td>+86 %</td>
+<td>34,6</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>22,2</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a></td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>14,9</td>
+<td>0,31 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/nflx.png" alt="" width="24" height="24" loading="lazy">Netflix</td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>18,2</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/meta.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/meta-platforms/">Meta Platforms</a></td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>24,6</td>
+<td>0,29 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>43,3</td>
+<td>0,71 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amat.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/applied-materials/">Applied Materials</a></td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>23,8</td>
+<td>0,70 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/dal.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/delta-air-lines/">Delta Air Lines</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>16,8</td>
+<td>1,02 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ual.png" alt="" width="24" height="24" loading="lazy">United Airlines</td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>10,0</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Nicht im Aktien-Hub: SpaceX, Talen Energy (Kursziel 502 $), Celsius, Spotify. Anthropic ist nicht börsennotiert. Für Amazon liegen widersprüchliche Kursziele vor, deshalb steht keines in der Tabelle.</em></p>
+<h2 id="jpmorgan">JPMorgan</h2>
+<p>JPMorgan stuft alle genannten Aktien mit „Overweight“ ein, die Kursziele beziehen sich auf Ende 2027. Die Zehnerliste für Technologie enthält KLA, Broadcom, Autodesk, Microsoft, Palantir, Synopsys, Arista, Aramark, Moody's und Mastercard. Bei den Internetwerten führen Amazon, Alphabet und Meta. Das Kursziel für Meta hat die Bank von 940 auf 775 Dollar gesenkt, es bleibt trotzdem die Favoritenposition. Bei den Wertaktien taucht United Airlines auf, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> steht auf keiner der Wachstumslisten.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>Overweight</td>
+<td>600&nbsp;$</td>
+<td>+49 %</td>
+<td>43,3</td>
+<td>0,71 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/msft.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a></td>
+<td>Overweight</td>
+<td>625&nbsp;$</td>
+<td>+35 %</td>
+<td>24,1</td>
+<td>0,85 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pltr.png" alt="" width="24" height="24" loading="lazy">Palantir</td>
+<td>Overweight</td>
+<td>262&nbsp;$</td>
+<td>+25 %</td>
+<td>146,6</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/klac.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/kla/">KLA</a></td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>35,3</td>
+<td>0,65 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/adsk.png" alt="" width="24" height="24" loading="lazy">Autodesk</td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>25,1</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/snps.png" alt="" width="24" height="24" loading="lazy">Synopsys</td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>102,5</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/anet.png" alt="" width="24" height="24" loading="lazy">Arista Networks</td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>63,1</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mco.png" alt="" width="24" height="24" loading="lazy" style="background:#0424a7;object-fit:cover"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/moodys/">Moody's</a></td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>29,5</td>
+<td>0,85 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ma.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/mastercard/">Mastercard</a></td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>35,7</td>
+<td>0,51 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>Overweight</td>
+<td>365&nbsp;$</td>
+<td>+33 %</td>
+<td>22,2</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a></td>
+<td>Overweight</td>
+<td>375&nbsp;$</td>
+<td>+31 %</td>
+<td>14,9</td>
+<td>0,31 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/meta.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/meta-platforms/">Meta Platforms</a></td>
+<td>Overweight</td>
+<td>775&nbsp;$</td>
+<td>+7 %</td>
+<td>24,6</td>
+<td>0,29 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ual.png" alt="" width="24" height="24" loading="lazy">United Airlines</td>
+<td>Overweight</td>
+<td>–</td>
+<td>–</td>
+<td>10,0</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Nicht im Aktien-Hub: Aramark.</em></p>
+<h2 id="morgan-stanley">Morgan Stanley</h2>
+<p>Bei Morgan Stanley ist Microsoft die bevorzugte Aktie unter den großen Softwarewerten, das Kursziel von 650 Dollar stammt noch aus dem Vorjahr, als die Aktie bei rund 480 Dollar stand. Heute liegt der Kurs darunter, das Potenzial ist entsprechend gewachsen. Die „Fresh Money“-Liste für Anleger mit frischem Geld nennt Broadcom, TSMC, ASML, Seagate, Lam Research, Alphabet, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/lowes/">Lowe's</a>, Bloom Energy, Hut 8 und GE Vernova. Daneben führt das Haus eine Liste mit 15 Qualitätswerten. Für Palantir gilt dagegen nur „Neutral“.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/msft.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a></td>
+<td>Overweight</td>
+<td>650&nbsp;$</td>
+<td>+41 %</td>
+<td>24,1</td>
+<td>0,85 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>43,3</td>
+<td>0,71 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/asml.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/asml-holding/">ASML</a></td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>52,9</td>
+<td>0,50 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/lrcx.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/lam-research/">Lam Research</a></td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>27,2</td>
+<td>0,72 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a></td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>14,9</td>
+<td>0,31 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/low.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/lowes/">Lowe's</a></td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>18,4</td>
+<td>2,28 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/be.png" alt="" width="24" height="24" loading="lazy">Bloom Energy</td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>128,5</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gev.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/ge-vernova/">GE Vernova</a></td>
+<td>Fresh Money</td>
+<td>–</td>
+<td>–</td>
+<td>21,4</td>
+<td>0,25 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>Qualitätsliste</td>
+<td>–</td>
+<td>–</td>
+<td>22,2</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/aapl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/apple/">Apple</a></td>
+<td>Qualitätsliste</td>
+<td>–</td>
+<td>–</td>
+<td>38,2</td>
+<td>0,32 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ko.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/coca-cola/">Coca-Cola</a></td>
+<td>Qualitätsliste</td>
+<td>–</td>
+<td>–</td>
+<td>27,7</td>
+<td>2,25 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/lly.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/eli-lilly-and/">Eli Lilly</a></td>
+<td>Qualitätsliste</td>
+<td>–</td>
+<td>–</td>
+<td>33,9</td>
+<td>0,46 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/v.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/visa/">Visa</a></td>
+<td>Qualitätsliste</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>0,60 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ucg-mi.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/unicredit/">UniCredit</a></td>
+<td>Top Pick Europa</td>
+<td>–</td>
+<td>–</td>
+<td>14,4</td>
+<td>3,54 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Nicht im Aktien-Hub: TSMC, Seagate, Hut 8. Die Qualitätsliste enthält außerdem Dynatrace, Equinix, Honeywell Aerospace, Keysight, Liberty Formula One, LPL Financial, McKesson, TransUnion und Williams. Bei den europäischen Werten nennt Morgan Stanley neben <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/unicredit/">UniCredit</a> auch <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/socit-gnrale/">Société Générale</a> (Kursziel 95 €) und Leonardo (75 €).</em></p>
+<h2 id="bank-of-america">Bank of America</h2>
+<p>Bank of America hat Mitte Dezember fünf Chipwerte benannt: Broadcom als Top Pick mit 425 Dollar Kursziel, dazu Marvell (200 Dollar, hochgestuft), Coherent (325 Dollar, hochgestuft), Micron und Synopsys. AMD bleibt auf „Buy“, das Kursziel sank aber von 700 auf 550 Dollar. Disney kam neu auf die Liste, das Kursziel stieg von 135 auf 195 Dollar, Spotify fiel heraus. Die Analysten rechnen damit, dass Chipwerte vor einem Boden im ersten Quartal 2027 noch einmal um 10 bis 15 % nachgeben können.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>Buy (Top Pick)</td>
+<td>425&nbsp;$</td>
+<td>+5 %</td>
+<td>43,3</td>
+<td>0,71 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mrvl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/marvell-technology/">Marvell Technology</a></td>
+<td>Buy</td>
+<td>200&nbsp;$</td>
+<td>+24 %</td>
+<td>102,7</td>
+<td>0,15 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/cohr.png" alt="" width="24" height="24" loading="lazy">Coherent</td>
+<td>Buy</td>
+<td>325&nbsp;$</td>
+<td>+30 %</td>
+<td>52,0</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mu.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/micron-technology/">Micron Technology</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>6,5</td>
+<td>0,08 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/snps.png" alt="" width="24" height="24" loading="lazy">Synopsys</td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>102,5</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amd.png" alt="" width="24" height="24" loading="lazy">AMD</td>
+<td>Buy</td>
+<td>550&nbsp;$</td>
+<td>+14 %</td>
+<td>104,8</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/dis.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/walt-disney/">Walt Disney</a></td>
+<td>Buy</td>
+<td>195&nbsp;$</td>
+<td>+44 %</td>
+<td>24,0</td>
+<td>1,48 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/air-pa.png" alt="" width="24" height="24" loading="lazy" style="background:#071a3d;object-fit:cover"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/airbus/">Airbus</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>31,5</td>
+<td>1,54 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/asml.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/asml-holding/">ASML</a></td>
+<td>Buy</td>
+<td>2.039&nbsp;€</td>
+<td>+56 %</td>
+<td>52,9</td>
+<td>0,50 %</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ubs">UBS</h2>
+<p>UBS stellt seine Liste unter das Thema „KI-Monetarisierung“: Gesucht sind Unternehmen, die mit künstlicher Intelligenz schon Geld verdienen. Dazu zählen Palantir (Kursziel 250 Dollar), Broadcom und Arista (291 Dollar). Amazon gilt als bevorzugter großer Internetwert. Daneben stehen klassische Industrie- und Finanzwerte wie United Rentals, Union Pacific, 3M, Danaher, Goldman Sachs und Apollo sowie der Biotechwert Biogen. Für UniCredit nennt die Bank 100 Euro.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pltr.png" alt="" width="24" height="24" loading="lazy">Palantir</td>
+<td>Buy</td>
+<td>250&nbsp;$</td>
+<td>+19 %</td>
+<td>146,6</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>43,3</td>
+<td>0,71 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/anet.png" alt="" width="24" height="24" loading="lazy">Arista Networks</td>
+<td>Buy</td>
+<td>291&nbsp;$</td>
+<td>+24 %</td>
+<td>63,1</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>Buy</td>
+<td>318&nbsp;$</td>
+<td>+16 %</td>
+<td>22,2</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/uri.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/united-rentals/">United Rentals</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>29,4</td>
+<td>0,69 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/unp.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/union-pacific/">Union Pacific</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>22,8</td>
+<td>1,94 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mmm.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/3m/">3M</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>28,4</td>
+<td>1,64 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/dhr.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/danaher/">Danaher</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>39,5</td>
+<td>0,51 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/biib.png" alt="" width="24" height="24" loading="lazy">Biogen</td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>131,6</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gs.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/goldman-sachs-group/">Goldman Sachs</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>11,7</td>
+<td>2,45 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/apo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/apollo-global-management/">Apollo Global Management</a></td>
+<td>Buy</td>
+<td>–</td>
+<td>–</td>
+<td>21,0</td>
+<td>1,93 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ucg-mi.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/unicredit/">UniCredit</a></td>
+<td>Buy</td>
+<td>100&nbsp;€</td>
+<td>+20 %</td>
+<td>14,4</td>
+<td>3,54 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Nicht im Aktien-Hub: SpaceX (Kursziel 230 $).</em></p>
+<h2 id="citi">Citi</h2>
+<p>Citi nennt bei den Internetwerten Meta als Favoriten, dahinter Alphabet und Amazon. United Airlines ist die Top-Pick-Aktie aus der Branche der Fluggesellschaften mit einem Kursziel von 171 Dollar. Broadcom taucht in der Liste der Chipwerte für Rechenzentren auf.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/meta.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/meta-platforms/">Meta Platforms</a></td>
+<td>Top Pick</td>
+<td>–</td>
+<td>–</td>
+<td>24,6</td>
+<td>0,29 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a></td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>14,9</td>
+<td>0,31 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>22,2</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ual.png" alt="" width="24" height="24" loading="lazy">United Airlines</td>
+<td>Top Pick (Buy)</td>
+<td>171&nbsp;$</td>
+<td>+57 %</td>
+<td>10,0</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>Favorit</td>
+<td>–</td>
+<td>–</td>
+<td>43,3</td>
+<td>0,71 %</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="deutsche-bank">Deutsche Bank</h2>
+<p>Die Deutsche Bank setzt auf Fluggesellschaften: Delta (Kursziel 105 Dollar) und United (160 Dollar), dazu Allegiant. Aus Deutschland kommt OHB mit einem Kursziel von 300 Euro. Ihre Liste mit zehn deutschen Favoriten für 2027 war bei Redaktionsschluss noch nicht veröffentlicht. Die Vorjahresliste hatte 2026 einen Verlust von 16,9 % gebracht, der Dax stieg im gleichen Zeitraum um 10,1 %.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Einstufung</th>
+<th>Kursziel</th>
+<th>Potenzial</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/dal.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/delta-air-lines/">Delta Air Lines</a></td>
+<td>Buy</td>
+<td>105&nbsp;$</td>
+<td>+25 %</td>
+<td>16,8</td>
+<td>1,02 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ual.png" alt="" width="24" height="24" loading="lazy">United Airlines</td>
+<td>Buy</td>
+<td>160&nbsp;$</td>
+<td>+47 %</td>
+<td>10,0</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ohb-de.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/ohb/">OHB</a></td>
+<td>Buy</td>
+<td>300&nbsp;€</td>
+<td>+35 %</td>
+<td>84,9</td>
+<td>0,27 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Nicht im Aktien-Hub: Allegiant Travel.</em></p>
+<h2 id="ueberschneidungen">Wer nennt was?</h2>
+<p>Wenn mehrere Häuser dieselbe Aktie nennen, ist das ein Hinweis auf eine Überzeugung, die über ein einzelnes Modell hinausgeht. Es ist allerdings kein Beweis, denn die Banken lesen dieselben <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/quartalszahlen-lesen/" title="Quartalszahlen lesen: Umsatz, Gewinn, Ausblick richtig einordnen">Quartalszahlen</a> und dieselben Branchenberichte.</p>
+<p><img alt="Anzahl der Banken mit der Aktie auf der Favoritenliste" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/top-picks-2027-banken-nennungen.png" /></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Goldman</th>
+<th>JPMorgan</th>
+<th>Morgan Stanley</th>
+<th>BofA</th>
+<th>UBS</th>
+<th>Citi</th>
+<th>Deutsche Bank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/broadcom/">Broadcom</a></td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a></td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ual.png" alt="" width="24" height="24" loading="lazy">United Airlines</td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/meta.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/meta-platforms/">Meta Platforms</a></td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td></td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/msft.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a></td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pltr.png" alt="" width="24" height="24" loading="lazy">Palantir</td>
+<td></td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td>✓</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/anet.png" alt="" width="24" height="24" loading="lazy">Arista Networks</td>
+<td></td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td>✓</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/dal.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/delta-air-lines/">Delta Air Lines</a></td>
+<td>✓</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="unsere-einordnung">Unsere Einordnung</h2>
+<p>Die Listen sind ein Stimmungsbild, keine Kaufanleitung. Drei Punkte gehören zur Einordnung.</p>
+<p>Erstens hängt das Bild stark an einem einzigen Thema. Broadcom, Marvell, Arista, Micron, Lam Research und ASML leben vom Ausbau der KI-Rechenzentren. Wenn dessen Tempo nachlässt, trifft es viele Favoriten zugleich. Bank of America rechnet selbst mit einem weiteren Rückgang der Chipwerte, bevor ein Boden entsteht. Die hohen Bewertungen in der Tabelle, etwa ein KGV von mehr als 100 bei Palantir, Synopsys und Marvell, zeigen, wie viel Wachstum bereits im Kurs steckt.</p>
+<p>Zweitens sind Kursziele Prognosen und können sich ändern. Meta, AMD und Disney zeigen innerhalb weniger Wochen Änderungen in beide Richtungen. Microsoft steht bei Morgan Stanley zum zweiten Mal an der Spitze, obwohl die Aktie im Jahr 2026 nachgegeben hat. Auch die Deutsche-Bank-Liste für Deutschland hat 2026 hinter dem Dax gelegen.</p>
+<p>Drittens eignen sich die Tabellen vor allem als Ausgangspunkt. Wer eine Aktie näher ansehen will, findet auf den verlinkten Firmenseiten Dividendenhistorie, <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/ausschuettungsquote/" title="Ausschüttungsquote (Payout Ratio): Wie sicher ist die Dividende?">Ausschüttungsquote</a> und Bilanzzahlen. Bei den Werten ohne eigene Seite stehen im Aktien-Hub die Kennzahlen, die hier in den Tabellen auftauchen. Dividendenaktien im klassischen Sinn sind unter den Favoriten selten, am ehesten gehören dazu Union Pacific, Goldman Sachs, UniCredit, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/coca-cola/">Coca-Cola</a> und Lowe's.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Jahresausblicke und Aktienlisten von Goldman Sachs, JPMorgan, Morgan Stanley, Bank of America, UBS, Citi und Deutsche Bank, Dezember 2026 (in Presseberichten und Finanzportalen wiedergegeben)</li>
+<li>CNBC-Umfrage zu den S&amp;P-500-Jahresendzielen für 2027</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert), Stand 30. Dezember 2026. Das Potenzial ist der Abstand zwischen Kursziel und diesem Kurs. KGV und Dividendenrendite beziehen sich auf die jeweils letzten verfügbaren Geschäftszahlen.</li>
+</ul></details>
+<h2 id="mehr-zur-borse">Mehr zur Börse</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/">Dogs of the Dow 2027</a></li>
+</ul>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung. Einstufungen und Kursziele stammen von den genannten Banken und können sich jederzeit ändern.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Nel bekommt zum Jahreswechsel einen neuen Chef: Morten Holum übernimmt</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nel-morten-holum-neuer-ceo/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nel-morten-holum-neuer-ceo/</guid><pubDate>Fri, 01 Jan 2027 13:00:00 +0100</pubDate><category>Nachrichten</category><dc:creator>Kilian Treß</dc:creator><description>Der Elektrolyseur-Hersteller Nel ASA hat seit dem 1. Januar einen neuen Vorstandschef. Morten Holum kommt von Hexagon Purus und erhält Aktieneinheiten und eine Barzahlung. Was der Wechsel für die Wasserstoffaktie bedeutet.</description><enclosure url="https://images.unsplash.com/photo-1786532852068-a3581fc5032d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8aW5kdXN0cmlhbCUyMGh5ZHJvZ2VuJTIwc3RvcmFnZSUyMHRhbmtzJTIwZmFjaWxpdHl8ZW58MXwwfHx8MTc5ODgwNDE3OHww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Der norwegische Elektrolyseur-Hersteller <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nel/">Nel ASA</a> hat seit dem 1. Januar einen neuen Vorstandschef. Morten Holum hat sein Amt an diesem Tag angetreten und damit früher als spätestens vorgesehen, denn angekündigt war ein Start bis zum 1. Mai 2027. Der bisherige Finanzvorstand Kjell Christian Bjørnsen, der die Firma seit November kommissarisch geleitet hatte, ist wieder für die Finanzen zuständig.</p>
 <div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
@@ -1799,30 +2580,4 @@
 <li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
 </ul></details>
 <p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Prognose steigt auf 1,55 bis 1,75 Mt Konzentrat: Tianqi Lithium weitet Abbau nach 1,41 Mt im Vorjahr aus</title><link>https://dividenden-rechner.github.io/aktien-hub/news/tianqi-lithium-greenbushes-foerderung-ausbau-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/tianqi-lithium-greenbushes-foerderung-ausbau-2026/</guid><pubDate>Tue, 29 Dec 2026 12:51:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Tianqi Lithium baut seine Marktstellung im Förderbereich aus. Während der Partner Albemarle Belastungen verbucht, steigt die Fördermenge in der Greenbushes-Mine planmäßig an.</description><enclosure url="https://images.unsplash.com/photo-1795226781562-3e5176f9f5fc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8TGl0aGl1bSUyMGJyaW5lJTIwZXZhcG9yYXRpb24lMjBwb25kc3xlbnwxfDB8fHwxNzk4NTQ1ODMzfDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<ol>
-<li>Die Fördermenge der Mine Greenbushes soll von 1,41 Mt Konzentrat im Jahr bis Juni 2026 auf 1,55 Mt bis 1,75 Mt bis Juni 2027 steigen. Tianqi hält zusammen mit IGO 51 % der Anteile am Betreiber.</li>
-<li>Der globale Lithiummarkt soll von 40,9 Mrd. USD im Jahr 2026 auf 57,8 Mrd. USD bis 2031 anwachsen. Die Nachfrage nach EV-Batteriezellen steigt im selben Zeitraum von 1.192 GWh auf 2.800 GWh.</li>
-<li>Tianqi Lithium weist ein Forward-KGV von 8,14 und ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Buchwert-Verhältnis</a> von 0,60 auf. Die Gewinnmarge des Konzerns liegt bei 27,72 %.</li>
-</ol>
-</div>
-<h2 id="ausbau-der-abbaukapazitaten-in-australien">Ausbau der Abbaukapazitäten in Australien</h2>
-<p>Der chinesische Bergbaukonzern Tianqi Lithium verstärkt seine geschäftlichen Aktivitäten in Australien und nutzt seine Marktstellung im Bereich der Batterierohstoffe. Gemeinsam mit der australischen IGO hält Tianqi einen Anteil von 51 % am Gemeinschaftsunternehmen der Greenbushes-Mine, während der US-Konzern <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/albemarle/">Albemarle</a> 49 % besitzt. Die Greenbushes-Mine verzeichnete im Geschäftsjahr bis Juni 2026 eine Fördermenge von 1,41 Mt Spodumenkonzentrat. Für das Geschäftsjahr bis Juni 2027 liegt die offizielle Prognose bei einer Steigerung auf 1,55 Mt bis 1,75 Mt Konzentrat. Ende 2025 beliefen sich die Reserven im Tagebau auf etwa 176 Mt mit einem Lithiumoxid-Gehalt von 1,9 %.</p>
-<p>Parallel dazu verändert sich das Marktumfeld für den Partner Albemarle. Wegen der Stilllegung der Kemerton-Verarbeitungsanlage verbucht Albemarle Sonderbelastungen von 2,3 Mrd. USD bis 2,6 Mrd. USD. Die Abbauaktivitäten in Greenbushes sowie die geplanten Fördermengen bleiben von diesen Umstrukturierungen jedoch unberührt.</p>
-<h2 id="wachsender-markt-fur-elektrische-energiespeicher">Wachsender Markt für elektrische Energiespeicher</h2>
-<p>Der weltweite Lithiummarkt verzeichnet laut Branchenprognosen ein Wachstum von 40,9 Mrd. USD im Jahr 2026 auf 57,8 Mrd. USD bis zum Jahr 2031. Ein Treiber für diesen Anstieg ist die globale Nachfrage nach Elektrofahrzeug-Zellen, die von 1.192 GWh im Jahr 2025 auf 2.800 GWh im Jahr 2031 zulegen soll. Zudem klettert der Bedarf an netzdienlichen Batteriespeichern (BESS) von 318 GWh auf 860 GWh im selben Zeitraum. Neben Tianqi Lithium gehören Unternehmen wie Ganfeng Lithium, Albemarle und SQM zu den prägenden Marktakteuren.</p>
-<h2 id="einordnung-der-finanzlage-und-marktposition">Einordnung der Finanzlage und Marktposition</h2>
-<p>Nach Analysen von Morningstar ist Tianqi Lithium der größte Produzent von gefördertem Hartgestein-Lithium weltweit gemessen am Ausstoß. Bei der Produktion von Lithiumverbindungen belegt die Gesellschaft den vierten Platz weltweit und den zweiten Platz in Asien.</p>
-<p>Aus finanzieller Sicht weist die Aktie von Tianqi Lithium (9696.HK) ein Forward-Kurs-Gewinn-Verhältnis (<a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a>) von 8,14 auf. Das Kurs-Buchwert-Verhältnis liegt bei 0,60 bei einem Buchwert je Aktie von 33,73. Die Gewinnmarge erreicht 27,72 %. Institutionelle Anleger halten 30,24 % der Aktien, während Insider 6,08 % besitzen. Das Beta der Aktie beträgt 0,85. Risiken für Anleger bleiben bestehen, da Schwankungen der Rohstoffpreise und Kapazitätsvorgaben in China die Ertragslage beeinflussen können.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Tianqi Lithium Corporation (9696.HK) Stock Price, News, Quote &amp; History - Yahoo Finance</li>
-<li>Greenbushes Mine, Australia: Operator, Location &amp; Map</li>
-<li>Lithium Market Forecast to Grow from $40.87 Billion (2026) to $57.77 Billion by 2031, Profiling Albemarle, SQM, Ganfeng Lithium &amp; 19 Other Key Players</li>
-<li>09696 - Tianqi Lithium Corp Class H Analysis | Morningstar</li>
-<li>Albemarle Kemerton Exit: Up to US$2.6B in Charges</li>
-<li>Tianqi Lithium Share Price Today | HK: 9696 - Investing.com IN</li>
-<li>Albemarle Idles Kemerton Lithium Plant, Books $2.3B-$2.6B Restructuring Charges - News and Statistics - IndexBox</li>
-</ul></details>
-<p><em>Dieser Beitrag fasst Informationen aus den genannten Quellen in eigenen Worten zusammen. Keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
