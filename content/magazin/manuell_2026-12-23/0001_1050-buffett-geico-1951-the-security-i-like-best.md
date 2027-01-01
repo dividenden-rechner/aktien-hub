@@ -50,7 +50,7 @@ Der Artikel erschien am 6. Dezember 1951 in der Fachzeitung The Commercial and F
 
 ## Was das für Aktionäre heute bedeutet
 
-Ein Autoversicherer verdient nur dann, wenn die Prämien höher sind als die Schäden und die Kosten zusammen. Man kauft deshalb nicht die Geschichte, sondern die Zahlen dahinter. Die Frage ist, ob der Kostenvorteil bleibt, wenn die Konkurrenz aufholt.
+Ein Autoversicherer verdient nur dann, wenn die Prämien höher sind als die Schäden und die Kosten zusammen. Entscheidend sind deshalb die Zahlen hinter der Geschichte. Die Frage ist, ob der Kostenvorteil bleibt, wenn die Konkurrenz aufholt.
 
 ![Berkshire Hathaway: Kursverlauf der Berkshire-Aktie vom 1. bis zum 30. Dezember 2026](/assets/magazin/buffett-berkshire-kurs-dezember-2026.png)
 
