@@ -26,9 +26,9 @@ def zahl(s):
 
 
 def boersentag(jetzt):
-    """Handelstag, zu dem ein abgerufener Kurs gehört: vor 9 Uhr der Vortag, am Wochenende der Freitag."""
+    """Handelstag, zu dem ein abgerufener Kurs gehört: vor 9 Uhr der Vortag, am Wochenende der Freitag, an Neujahr und Weihnachten der Tag davor."""
     t = jetzt.date() - timedelta(days=1 if jetzt.hour < 9 else 0)
-    while t.weekday() > 4:
+    while t.weekday() > 4 or (t.month, t.day) in ((1, 1), (12, 25)):
         t -= timedelta(days=1)
     return t
 

@@ -25,4 +25,5 @@ def test_boersentag():
     d = datetime.datetime
     assert kursarchiv.boersentag(d(2026, 12, 31, 22)).isoformat() == "2026-12-31"
     assert kursarchiv.boersentag(d(2027, 1, 1, 0, 10)).isoformat() == "2026-12-31"   # verspäteter Lauf nach Mitternacht
-    assert kursarchiv.boersentag(d(2027, 1, 3, 15)).isoformat() == "2027-01-01"
+    assert kursarchiv.boersentag(d(2027, 1, 3, 15)).isoformat() == "2026-12-31"   # Sonntag, Freitag war Neujahr
+    assert kursarchiv.boersentag(d(2027, 1, 10, 15)).isoformat() == "2027-01-08"
