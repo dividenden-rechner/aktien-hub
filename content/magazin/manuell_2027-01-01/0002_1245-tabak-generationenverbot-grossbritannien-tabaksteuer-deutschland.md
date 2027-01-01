@@ -74,11 +74,11 @@ Für Anleger sind Steuer und Verbot vor allem Teil eines langen Trends: Die Ziga
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow |
 |---|---|---|---|
-| {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 15,3 | 4,93 % | 45 % |
-| {{logo:bti}}[British American Tobacco](/aktien-hub/british-american-tobacco-p-l-c/) | 13,0 | 5,39 % | 90 % |
-| {{logo:mo}}[Altria Group, Inc.](/aktien-hub/altria/) | 15,9 | 5,76 % | 78 % |
-| {{logo:pm}}[Philip Morris International](/aktien-hub/philip-morris-international/) | 27,1 | 3,45 % | 73 % |
-| {{logo:2914}}[Japan Tobacco](/aktien-hub/japan-tobacco/) | 21,4 | 3,81 % | 96 % |
+| {{logo:imb-l}}[Imperial Brands](/dividende/imperial-brands/) | 15,3 | 4,93 % | 45 % |
+| {{logo:bti}}[British American Tobacco](/dividende/british-american-tobacco-p-l-c/) | 13,0 | 5,39 % | 90 % |
+| {{logo:mo}}[Altria Group, Inc.](/dividende/altria/) | 15,9 | 5,76 % | 78 % |
+| {{logo:pm}}[Philip Morris International](/dividende/philip-morris-international/) | 27,1 | 3,45 % | 73 % |
+| {{logo:2914}}[Japan Tobacco](/dividende/japan-tobacco/) | 21,4 | 3,81 % | 96 % |
 
 *Kennzahlen auf Basis des Geschäftsjahres 2025 (Imperial, BAT, Japan Tobacco) bzw. der letzten vier Quartale (Altria, Philip Morris), Ausschüttung vom Free Cashflow. Kursdaten (aggregiert), Stand 30. Dezember 2026.*
 
@@ -105,7 +105,7 @@ In Deutschland wird die Steuer die Preise stärker bewegen als jedes Gesetz übe
 
 - [Imperial Brands stellt sich hinter das Angebot von Altria und Japan Tobacco](/news/altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung/)
 - [BAT trifft die Ziele nur am unteren Rand und erhöht den Aktienrückkauf](/news/bat-trading-update-2026-untere-ziele-aktienrueckkauf-velo-vuse/)
-- [Imperial Brands im Aktien-Hub](/aktien-hub/imperial-brands/)
-- [British American Tobacco im Aktien-Hub](/aktien-hub/british-american-tobacco-p-l-c/)
+- [Imperial Brands im Aktien-Hub](/dividende/imperial-brands/)
+- [British American Tobacco im Aktien-Hub](/dividende/british-american-tobacco-p-l-c/)
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*
