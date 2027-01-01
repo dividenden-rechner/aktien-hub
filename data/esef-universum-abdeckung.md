@@ -6,15 +6,15 @@ Quelle: filings.xbrl.org (eingereichte ESEF-Jahresfinanzberichte). Maschinell au
 - davon geprüft: **2857**, offen: **0**
 - mit ESEF-Berichten: **1595**
 - im Hub (Börsenwert ab 1 Mrd. EUR): **457**; darunter: **1023**, ohne Aktienzahl: **113** (nicht angezeigt, Nachprüfung alle 90 Tage)
-- in diesem Lauf: 166 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
+- in diesem Lauf: 1 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
 
 ESEF gibt es erst ab Geschäftsjahr 2020 (teils 2021); ältere Jahre stehen nur in PDF-Berichten.
 
 | Zeitraum | Firmen |
 |---|---|
-| 2020–2025 | 160 |
+| 2020–2025 | 159 |
 | 2021–2026 | 61 |
-| 2019–2025 | 48 |
+| 2019–2025 | 50 |
 | 2021–2025 | 33 |
 | 2020–2024 | 21 |
 | 2019–2022 | 19 |
