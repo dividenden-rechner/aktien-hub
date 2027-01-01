@@ -1,7 +1,290 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 01 Jan 2027 07:12:21 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Mehr Hund im Depot? Das sind die Dogs of the Dow für 2027</title><link>https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/</guid><pubDate>Fri, 01 Jan 2027 07:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Nike verlor 2026 fast die Hälfte und führt trotzdem die Liste der zehn Dow-Werte mit der höchsten Dividendenrendite an. Was die Strategie taugt und wo sie sich täuscht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/dogs-of-the-dow-2027-gymnastallie345.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenstrategien/" title="Dividendenstrategien im Überblick: Aristokraten, Dogs of the Dow und mehr">Dogs of the Dow</a> sind eine einfache Regel. Am letzten Handelstag des Jahres werden die 30 Werte des Dow nach ihrer <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> sortiert, und die zehn höchsten kommen für ein Jahr in den Korb, zu gleichen Teilen. Die Idee dahinter: Wer Firmen mit hoher Rendite kauft, kauft oft Unternehmen, deren Kurs gefallen ist, und die Dividende ist dann bezogen auf den Kurs groß.</p>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 01 Jan 2027 07:32:52 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Richter friert Steuervorteil für Oracles Rechenzentrum in Michigan ein</title><link>https://dividenden-rechner.github.io/aktien-hub/news/oracle-michigan-steuervorteil-gericht/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/oracle-michigan-steuervorteil-gericht/</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0100</pubDate><category>Nachrichten</category><dc:creator>Kilian Treß</dc:creator><description>Zwei Tage vor Inkrafttreten stoppt ein Gericht in Michigan die Steuerbefreiung für Oracles milliardenschweres Stargate-Rechenzentrum in Saline Township. Der Bau läuft weiter. Was das für Oracle und OpenAI bedeutet.</description><enclosure url="https://images.unsplash.com/photo-1785682117394-4c8d27afc12a?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8c2VydmVyJTIwcmFjayUyMGluc3RhbGxhdGlvbiUyMHRlY2huaWNpYW4lMjB3b3JraW5nfGVufDF8MHx8fDE3OTg3ODc3MzR8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Ein Gericht in Michigan hat die zwölfjährige Steuerbefreiung für Oracles Rechenzentrum in Saline Township vorläufig gestoppt. Richterin Rosemarie Aquilina vom Ingham County Circuit Court ordnete das Einfrieren am 29. Dezember an, nur zwei Tage bevor die Regelung gegolten hätte. Die Steuerbefreiung wird damit nicht aufgehoben, muss aber warten, bis über die Beschwerde der Anwohnerin Kathryn Haushalter entschieden ist. Der Bau des Campus läuft unverändert weiter.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Die Entscheidung:</strong> Ein Gericht friert die 12-jährige Steuerbefreiung für Oracles Campus in Saline Township ein, bis die Beschwerde einer Anwohnerin geprüft ist.</p>
+<p><strong>Der Vorwurf:</strong> Die Gemeinde habe vor der Schaffung des Industriegebiets keine ordnungsgemäße öffentliche Anhörung abgehalten und auf einer Sondersitzung ohne Befugnis abgestimmt.</p>
+<p><strong>Der Termin:</strong> Die Anhörung zur Klage ist für den 5. Januar 2027 angesetzt.</p>
+</div>
+<h2 id="worum-es-im-streit-geht">Worum es im Streit geht</h2>
+<p>Die Steuerbefreiung beruht auf einem Industriegebiet, das der Gemeinderat im Herbst 2025 eingerichtet hat. Haushalter argumentiert, die dafür vorgeschriebene öffentliche Anhörung habe nie stattgefunden. Ein früherer Anwalt der Gemeinde erklärte eidesstattlich, sie sei am 10. September 2025 gewesen und am 15. Oktober fortgesetzt worden, an dem Tag, an dem die Räte mit 4 zu 0 abstimmten. Haushalter hält dagegen, der Oktobertermin sei eine Sondersitzung gewesen, auf der der Beschluss nicht auf der Tagesordnung stand und ein Rat fehlte. Nach Michigans Recht dürfen Sondersitzungen nur Themen behandeln, die in der Einladung stehen, es sei denn, alle Mitglieder sind anwesend. Haushalter hat am selben Tag eine zweite Klage wegen möglicher Verstöße gegen das Gesetz über offene Sitzungen eingereicht.</p>
+<p>Der Streit ist nicht neu. Die staatliche Steuerkommission hatte die Erleichterung erst am 15. Dezember genehmigt. Die Gemeinde stimmte im Juli zu, nachdem sie zunächst nur eine kleinere Lösung beschlossen hatte. Bridge Michigan bezifferte den Vorteil auf rund 147 Millionen Dollar im Jahr für Oracle und OpenAI.</p>
+<h2 id="wofur-das-rechenzentrum-gebaut-wird">Wofür das Rechenzentrum gebaut wird</h2>
+<p>Der Campus mit dem Namen „The Barn“ ist Teil von OpenAIs Stargate-Projekt. Entwickler ist Related Digital mit dem Finanzinvestor Blackstone, Oracle soll den Betrieb übernehmen und die Rechenleistung an OpenAI liefern. Im April sicherten sich die Entwickler 16 Milliarden Dollar Finanzierung, wovon ein Großteil Anleihen mit 7,5 Prozent Zins und Fälligkeit 2045 sind, überwiegend bei PIMCO. Die Projektgesellschaften tragen also einen Teil der Lasten, Oracle ist als Mieter gebunden.</p>
+<h2 id="was-das-fur-die-aktie-heit">Was das für die Aktie heißt</h2>
+<p>Die Steuerbefreiung betrifft nur einen Teil der laufenden Kosten, und der Bau geht weiter. Für Oracle ist das Urteil zunächst ein Risiko am Rand. Es zeigt aber, wie der Widerstand vor Ort wächst: Lokale Proteste haben allein im zweiten Quartal 2026 Projekte über 68 Milliarden Dollar gestoppt, und in Michigan gibt es in mindestens 19 Gemeinden Sperren für neue Rechenzentren.</p>
+<p>Oracle kostet im Aktien-Hub 116,14 Dollar bei einem Börsenwert von 338 Milliarden Dollar und einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 19,8. Der Umsatz stieg im Geschäftsjahr um 17,3 Prozent auf 67,4 Milliarden Dollar, der freie Cashflow liegt wegen der Investitionen bei minus 43,2 Milliarden Dollar, und die Nettoschulden betragen das 3,8-Fache des <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/ebitda-ebit/" title="EBIT und EBITDA einfach erklärt">EBITDA</a>. Die Dividende liegt bei 2,00 Dollar, das sind 1,72 Prozent. Genau diese Investitionen machen Oracle anfällig für Verzögerungen und höhere Kosten, auch wenn ein Steuerstreit allein sie nicht kippt. Mehr dazu in unserem Bericht zu den <a href="https://dividenden-rechner.github.io/aktien-hub/news/oracle-q2-fy27-quartalszahlen-cashflow-dividende/">Zahlen des zweiten Quartals</a>.</p>
+<p><img alt="Grafik: Kurs von Oracle in den letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/oracle-kurs-monat-2027-01-01.png" /></p>
+<p>Entscheidend wird der 5. Januar. Offen ist, ob die Steuerbefreiung danach gilt, neu beschlossen werden muss oder ganz entfällt. Unklar ist auch, wie sich der Stopp auf Steuerzahlungen in der Zwischenzeit und auf die Finanzierung auswirkt.</p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/oracle/">Oracle im Aktien-Hub</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/oracle/">Dividende von Oracle</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Presseberichte zur Entscheidung vom 29. Dezember 2026 (Tom's Hardware, The Sun Times, MLive)</li>
+<li>Bridge Michigan, Michigan Public und WXYZ zur Steuerbefreiung</li>
+<li>Oracle, Pressemitteilung zum Stargate-Campus vom 1. Juni 2026</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Buffetts erster Treffer. Was wir aus Geico lernen können.</title><link>https://dividenden-rechner.github.io/aktien-hub/news/buffett-geico-1951-the-security-i-like-best/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/buffett-geico-1951-the-security-i-like-best/</guid><pubDate>Fri, 01 Jan 2027 08:20:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Wenige Wochen nach Warren Buffetts Tod lohnt der Blick auf seinen ersten großen Treffer. 1951 begründete er in einer Zeitung, warum er Geico kaufte. Was damals stimmte, wie es weiterging und auf welche Bewertungen Anleger bei Versicherern achten sollten.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/buffett-geico-1951-aufmacher.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Warren Buffett konnte schwierige Dinge schnell und einfach erklären, und er sah sie oft anders als die meisten anderen. Dass er sich früh erklärte, zeigt ein Aufsatz, den er mit 21 Jahren schrieb. Er erschien im Dezember 1951 in der Fachzeitung The Commercial and Financial Chronicle unter dem Titel „The Security I Like Best“ und begründete, warum ihn der Autoversicherer Geico besonders reizte.</p>
+<p>Das Reden vor Publikum fiel ihm lange schwer. Er hatte nach eigener Aussage Angst davor und besuchte später einen Rhetorikkurs von Dale Carnegie. Dass er trotzdem zu einem der gefragtesten Erklärer der Börse wurde, lag an seiner Art, Bilder und Vergleiche zu benutzen, die jeder sofort versteht.</p>
+<p>Im Juli 2010 traf er sich mit Barack Obama im Oval Office. Berichten zufolge ging es um die Wirtschaft und die Reform der Energiepolitik. Buffett soll dabei gewarnt haben, die Wirtschaft sei erst zu etwa 40 bis 50 Prozent wieder auf den Beinen.</p>
+<p>Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Die Idee:</strong> Geico verkaufte Autoversicherungen direkt und ohne Vertreter. Der Kostenvorteil ließ 1949 einen Gewinn von 27,5 Prozent der Prämien übrig, der Branchenschnitt lag bei 6,7 Prozent.</p>
+<p><strong>Der Preis:</strong> Die Aktie kostete damals rund das Achtfache des Gewinns von 1950.</p>
+<p><strong>Der Verlauf:</strong> Buffett verkaufte 1952 zu früh, Geico geriet 1976 an den Rand der Pleite und kam danach Schritt für Schritt zu Berkshire.</p>
+<p><strong>Heute:</strong> Geico verdient im dritten Quartal 2026 spürbar weniger. Die Schaden-Kosten-Quote stieg von 84,3 auf 91,4 Prozent.</p>
+</div>
+<h2 id="was-buffett-1951-schrieb">Was Buffett 1951 schrieb</h2>
+<p>Der Artikel beginnt mit einer These gegen die Stimmung der Zeit. Die meisten Branchen hätten fünf Jahre Hochkonjunktur und Rekorddividenden erlebt, der Autoversicherer dagegen nicht. Nach den hohen Verlusten der unmittelbaren Nachkriegszeit hatte sich die Lage 1949 gebessert, 1950 rutschten die Schadenversicherer aber wieder ins zweitschlechteste Jahr seit 15 Jahren. Auf Basis der normalen Ertragskraft und des Vermögens erschienen Buffett viele dieser Aktien unterbewertet. Hinzu kam, dass die Autoversicherung für die meisten Käufer als Notwendigkeit galt und die Verträge jedes Jahr zu neuen Tarifen erneuert wurden.</p>
+<p><img alt="Der Artikel „The Security I Like Best“ von Warren Buffett in der Commercial and Financial Chronicle vom 6. Dezember 1951" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/buffett-geico-1951-chronicle.jpg" />
+<em>Faksimile: Warren E. Buffett, „The Security I Like Best“, The Commercial and Financial Chronicle, 6. Dezember 1951.</em></p>
+<p>Geico, damals noch mit dem vollen Namen Government Employees Insurance Company, bediente eine ausgewählte Kundschaft: Beamte und Angestellte des Bundes, der Bundesstaaten und der Kommunen, Offiziere, Veteranen, Hochschullehrer und Aktionäre. Das Unternehmen hatte weder Vertreter noch Filialen. Die Versicherten bekamen ihre Policen mit Rabatten von bis zu 30 Prozent auf die üblichen Tarife, Schäden bearbeiteten rund 500 Mitarbeiter im ganzen Land. Das war der Kern von Buffetts Überlegung: Wer keine Provisionen zahlt, kann billiger anbieten und verdient dennoch mehr.</p>
+<p>Die Zahlen, die er dafür anführte, sind deutlich:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Jahr</th>
+<th>Prämieneinnahmen</th>
+<th>Versicherte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1936</td>
+<td>103.697 Dollar</td>
+<td>3.754</td>
+</tr>
+<tr>
+<td>1940</td>
+<td>768.058 Dollar</td>
+<td>25.514</td>
+</tr>
+<tr>
+<td>1945</td>
+<td>1,6 Millionen Dollar</td>
+<td>51.697</td>
+</tr>
+<tr>
+<td>1950</td>
+<td>8,0 Millionen Dollar</td>
+<td>143.944</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Wachstum von Geico bis 1950, wie in Buffetts Artikel angegeben.</em></p>
+<p>Entscheidender war die Marge. 1949 blieben Geico nach Abzug von Schäden und Kosten 27,5 Prozent der verdienten Prämien als Gewinn aus dem Versicherungsgeschäft, im Schnitt von 135 Schadenversicherern waren es 6,7 Prozent. 1950 fiel Geico auf 18,0 Prozent, die Branche auf 3,0 Prozent. Im ersten Halbjahr 1951 schrieben fast alle Versicherer in Haftpflicht und Sachschäden rote Zahlen, Geico verdiente knapp über 9 Prozent. Dazu kamen ein Verwaltungsratschef, den Buffett als seinen Lehrer verehrte, und ein Verwaltungsrat, der zusammen etwa ein Drittel der Aktien hielt.</p>
+<p>Auch den Preis nannte er offen. Der <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> lag 1950 bei 3,92 Dollar, ein Jahr zuvor bei 4,71 Dollar, und für 1951 erwartete Buffett einen weiteren Rückgang. Zum aktuellen Kurs, dem Achtfachen des Gewinns von 1950, werde „offenbar nichts für das enorme Wachstumspotenzial“ bezahlt. Das ist die ganze Wette: ein schwaches Jahr der Branche, ein Unternehmen mit besserer Kostenstruktur und ein Preis, der das Wachstum nicht enthielt.</p>
+<h2 id="der-samstag-in-washington-und-der-zu-fruhe-verkauf">Der Samstag in Washington und der zu frühe Verkauf</h2>
+<p>Der Artikel war das Ergebnis harter Recherche. Buffett hatte im Januar 1951 an einem Samstag den Zug nach Washington genommen, nachdem er erfahren hatte, dass sein Professor Benjamin Graham bei Geico im Verwaltungsrat saß. Das Büro war geschlossen, er klopfte, bis ein Hausmeister öffnete. Im Haus arbeitete nur Lorimer Davidson, später Vorstandschef von Geico, und nahm sich vier Stunden Zeit für den jungen Studenten.</p>
+<p>Buffett kaufte 1951 zusammen 350 Aktien für 10.282 Dollar, zum Jahresende war das Paket 13.125 Dollar wert und machte mehr als 65 Prozent seines Vermögens aus. Er nannte Geico später seine „erste Geschäftsliebe“. Bereits 1952 verkaufte er die Aktien für 15.259 Dollar, ein Gewinn von rund 48 Prozent, und steckte das Geld in einen anderen Versicherer. Hätte er gehalten, wären die Anteile 20 Jahre später etwa 1,3 Millionen Dollar wert gewesen, wie er selbst rechnete.</p>
+<h2 id="von-der-beinahe-pleite-zum-kernstuck-von-berkshire">Von der Beinahe-Pleite zum Kernstück von Berkshire</h2>
+<p>Die Geschichte von Geico verlief danach nicht geradlinig. Mitte der 1970er Jahre geriet das Unternehmen an den Rand der Pleite, die Aktie verlor mehr als 95 Prozent. Buffett holte mit Jack Byrne einen neuen Chef und kaufte nach und nach Anteile: Zwischen 1976 und 1980 erwarb Berkshire gut ein Drittel für 47 Millionen Dollar. Weil Geico eigene Aktien zurückkaufte, stieg der Anteil mit den Jahren auf rund die Hälfte, ohne dass Berkshire nachkaufen musste. Am 2. Januar 1996 übernahm Berkshire den Rest für 2,3 Milliarden Dollar, 70 Dollar je Aktie. Der Marktanteil von Geico stieg danach von 2,5 auf 8,1 Prozent.</p>
+<p>Der Fall von 1976 gehört zur Lehre dazu. Auch ein Unternehmen mit überlegenem Geschäftsmodell kann in Schieflage geraten. Der Kostenvorteil allein schützt nicht vor Rückschlägen, deshalb prüfte Buffett Geico später noch einmal von Grund auf.</p>
+<h2 id="geico-in-zahlen-vom-verlustjahr-zum-rekord-und-zuruck">Geico in Zahlen: vom Verlustjahr zum Rekord und zurück</h2>
+<p>Wie schwer der Kostenvorteil wiegt, zeigt die Entwicklung seit 2020. Geico erzielte 2020 mit rund 35 Milliarden Dollar Prämien einen Gewinn von 3,4 Milliarden Dollar vor Steuern. Dann folgte der Absturz: 2021 blieben 1,3 Milliarden, 2022 stand ein Verlust von 1,9 Milliarden Dollar. Die Schadenquote stieg 2022 um 10,9 Punkte auf 93,1 Prozent, die Schaden-Kosten-Quote auf 104,8 Prozent, Geico gab also mehr aus, als es an Prämien einnahm.</p>
+<p><img alt="Geico: Prämien und Gewinn aus dem Versicherungsgeschäft von 2020 bis 2025" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/geico-praemien-gewinn-2020-2025.png" />
+<em>Prämien 2020, 2024 und 2025 aus den veröffentlichten Wachstumsraten berechnet und gerundet.</em></p>
+<p>Die Wende kam mit höheren Preisen je Vertrag, selteneren Schäden und geringeren Werbeausgaben. 2023 verdiente Geico wieder 3,6 Milliarden Dollar, 2024 mit 7,8 Milliarden Dollar so viel wie nie zuvor. Die Schaden-Kosten-Quote fiel auf 81,5 Prozent, ein Wert, der deutlich näher an den rechnerischen 72,5 Prozent von 1949 liegt. Die Kostenquote sank auf 9,7 Prozent. Dazu trug ein harter Sparkurs bei: Die Belegschaft schrumpfte 2023 um 20 und 2024 um 8 Prozent, von mehr als 42.000 Beschäftigten im Jahr 2020 auf rund 28.000. Buffett lobte im Aktionärsbrief zum Jahr 2024, Geico sei „ein lange gehaltenes Juwel“ gewesen, das „aufpoliert“ werden musste, und dankte dem damaligen Geico-Chef Todd Combs.</p>
+<p><img alt="Geico: Schaden-Kosten-Quote von 2020 bis 2025" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/geico-schaden-kosten-quote-2020-2025.png" />
+<em>Schaden-Kosten-Quote in Prozent der verdienten Prämien, Berkshire Hathaway.</em></p>
+<p>2025 ging der Gewinn auf 6,8 Milliarden Dollar zurück, die Quote stieg auf 84,7 Prozent. Die Kostenquote sprang um 2,7 Punkte auf 12,4 Prozent, weil Geico mehr für Werbung und neue Kunden ausgab und die Belegschaft erstmals seit 2020 wieder um knapp 5 Prozent auf 29.541 wuchs. Die Prämien stiegen um 5,3 Prozent, getragen von mehr Verträgen. Ein Schwachpunkt bleibt die Schadenseite: Während State Farm, Progressive und Allstate ihre Schadenquoten 2025 um 2 bis fast 10 Punkte verbesserten, verschlechterte sich die von Geico leicht. Beim Wachstum liegt Geico zurück: Progressive hat Geico 2022 bei den gezeichneten Prämien überholt und kam 2024 auf 60 Milliarden Dollar, Geico auf knapp 42 Milliarden Dollar.</p>
+<h3 id="was-der-heutige-berkshire-chef-sagt">Was der heutige Berkshire-Chef sagt</h3>
+<p>Greg Abel, seit Jahresbeginn 2026 Konzernchef, hat sich zu Geico klar geäußert. In seinem ersten Aktionärsbrief Ende Februar schrieb er: „Die breiten Preiserhöhungen bei Geico in den vergangenen Jahren haben die Margen wiederhergestellt, aber auf Kosten einer geringeren Kundenbindung.“ Die Preissenkungen der Wettbewerber könnten diesen Druck bis ins Jahr 2026 verlängern. Und weiter: „Die Rückgewinnung der Kundenbindung bei gleichzeitiger Disziplin im Versicherungsgeschäft wird Zeit brauchen.“ Zugleich verwies er darauf, dass Geico bei den Kosten 7 bis 9 Punkte unter den Wettbewerbern liegt und weiter in Technik investiert.</p>
+<p>Auf der Hauptversammlung im Mai wurde er konkreter. Die ersten drei Monate 2026 nannte er mit einer Schaden-Kosten-Quote von 87,3 Prozent „außergewöhnlich“, der Gewinn vor Steuern lag aber mit mehr als 1,4 Milliarden Dollar um 35 Prozent unter dem Vorjahr. Die Zahl der Verträge wuchs um 2 Prozent, bei Progressive waren es nach Abels Angaben 11 Prozent. Es werde „nicht einfach sein, den Wachstumsmotor einfach wieder anzuwerfen“, sagte er, und: „Wir wollen jeden Geico-Kunden halten.“ Geico muss demnach drei Ziele ausbalancieren: risikogerechte Preise, Kundenbindung und Wachstum. Die neue Geico-Chefin Nancy Pierce, seit Dezember 2025 im Amt, nennt Kundentreue und Kundenbindung ihren Schwerpunkt. Ihr Vorgänger Todd Combs hat zu JPMorgan Chase gewechselt.</p>
+<p>Beide Aussagen stammen aus dem ersten Halbjahr 2026. Seitdem hat sich die Marge weiter verengt: Im dritten Quartal lag die Quote bei 91,4 Prozent nach 84,3 Prozent im Vorjahr.</p>
+<h2 id="geico-heute-der-kostenvorteil-wird-teurer">Geico heute: der Kostenvorteil wird teurer</h2>
+<p>Im dritten Quartal 2026 zeigt sich, dass Buffetts Argument von 1951 Pflege braucht. Geico verdiente vor Steuern mit seinem Versicherungsgeschäft 982 Millionen Dollar, 45 Prozent weniger als ein Jahr zuvor. Die Schaden-Kosten-Quote stieg auf 91,4 Prozent nach 84,3 Prozent. Die Schadenquote legte um 5,1 Punkte auf 76,6 Prozent zu, weil Unfälle häufiger und teurer werden und die Prämie je Police sank. Über neun Monate nahm die Häufigkeit von Personenschäden um 4 bis 6 Prozent zu, die Höhe der Schäden um 9 bis 11 Prozent. Die Kostenquote kletterte von 12,8 auf 14,8 Prozent, vor allem wegen höherer Provisionen und Werbung. Die Prämien sanken leicht um 0,3 Prozent auf 11,7 Milliarden Dollar.</p>
+<p>Berkshire insgesamt verdiente im Quartal operativ 12,7 Milliarden Dollar, 5,8 Prozent weniger als ein Jahr zuvor, und kaufte für 9,6 Milliarden Dollar eigene Aktien zurück. Greg Abel führt den Konzern inzwischen seit drei Quartalen. Ein Berkshire-Investor wertet die schwächere Marge zum Teil als Folge von mehr Werbung für neue Kunden und hatte damit gerechnet. An der Börse hielt der Tod des Gründers den Kurs nicht auf: Die B-Aktie lag am Dienstag, 1. Dezember, bei 530,40 Euro und am 21. Dezember bei 540,60 Euro, ein Plus von 1,9 Prozent.</p>
+<p><img alt="Berkshire Hathaway: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/berkshire-kurs-vier-wochen.png" />
+<em>Kursdaten (aggregiert), Schlusskurse der B-Aktie in Euro</em></p>
+<h2 id="worauf-anleger-bei-versicherern-schauen-sollten">Worauf Anleger bei Versicherern schauen sollten</h2>
+<p>Buffetts Artikel ist eine Anleitung, die sich auf heutige Versicherer übertragen lässt. Fünf Kennzahlen tragen sie.</p>
+<p><strong>Die Schaden-Kosten-Quote.</strong> Sie setzt Schäden und Kosten in Beziehung zu den Prämien. Unter 100 Prozent verdient der Versicherer mit dem Geschäft selbst Geld. Buffetts 27,5 Prozent Gewinnmarge von 1949 entsprechen rechnerisch einer Quote von etwa 72,5 Prozent. Geico liegt heute bei 91,4 Prozent, ist also weiter profitabel, aber weit entfernt von damals. Wer Versicherer vergleicht, sollte die Quote über mehrere Jahre betrachten.</p>
+<p><strong>Das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">Kurs-Gewinn-Verhältnis</a> über den Zyklus.</strong> Buffett kaufte zum Achtfachen des Gewinns eines schwachen Jahres. Versicherergewinne schwanken mit Naturkatastrophen und Schadenhäufigkeit, ein einzelnes gutes Jahr täuscht. Im Aktien-Hub liegen Allstate beim 6,0-Fachen, Travelers beim 10,2-Fachen, Progressive beim 11,7-Fachen und <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/chubb/">Chubb</a> beim 12,8-Fachen. Je niedriger der Wert, desto mehr Skepsis steckt im Kurs.</p>
+<p><strong>Das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Buchwert-Verhältnis</a>.</strong> Grahams Investmentgesellschaft kaufte 1948 die Hälfte von Geico mit zehn Prozent Abschlag auf den Buchwert. Bei Versicherern ist das Eigenkapital der Maßstab. Ein hohes KBV wie bei Progressive mit 4,49 ist nur gerechtfertigt, wenn das Unternehmen dauerhaft hohe <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eigenkapitalrendite/" title="Eigenkapitalrendite (ROE) und ROIC: Wie profitabel arbeitet ein Unternehmen?">Eigenkapitalrenditen</a> erzielt.</p>
+<p><strong>Die Kostenquote.</strong> Sie war 1951 der Kern der Idee und ist es bis heute. Steigt sie, wie bei Geico von 12,8 auf 14,8 Prozent, muss das Wachstum dies rechtfertigen.</p>
+<p><strong>Wachstum bei sauberer Kalkulation.</strong> Zahl der Versicherten und Prämien zeigen, ob ein Anbieter Marktanteile gewinnt. Entscheidend ist, dass er dafür nicht die Preise unter die Schadenkosten drückt.</p>
+<h2 id="autoversicherer-im-vergleich">Autoversicherer im Vergleich</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>KBV</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttung vom Free Cashflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pgr.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/progressive/">Progressive</a></td>
+<td>11,7</td>
+<td>4,49</td>
+<td>6,00 %</td>
+<td>54 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/all.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/allstate/">Allstate</a></td>
+<td>6,0</td>
+<td>2,31</td>
+<td>1,60 %</td>
+<td>8 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/trv.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/travelers-companies/">Travelers</a></td>
+<td>10,2</td>
+<td>2,68</td>
+<td>1,11 %</td>
+<td>9 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/cb.png" alt="" width="24" height="24" loading="lazy" style="background:#544a9f;object-fit:cover"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/chubb/">Chubb</a></td>
+<td>12,8</td>
+<td>1,99</td>
+<td>1,09 %</td>
+<td>– %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Kennzahlen aus dem Aktien-Hub auf Basis des letzten Geschäftsjahres, Ausschüttung vom Free Cashflow (operativer Cashflow abzüglich Investitionen). Bei Progressive enthält die Rendite die Sonderdividende vom Januar. Berkshire Hathaway zahlt keine Dividende und taucht deshalb nicht in der Tabelle auf. Kursdaten (aggregiert), Stand 28. Dezember 2026.</em></p>
+<h2 id="buffetts-rezept-worauf-er-1951-achtete">Buffetts Rezept: Worauf er 1951 achtete</h2>
+<p>Aus dem Artikel lässt sich eine Checkliste ablesen, die sechs Punkte umfasst:</p>
+<ol>
+<li><strong>Das Geschäft verstehen und selbst nachprüfen.</strong> Buffett fuhr nach Washington und sprach vier Stunden mit dem späteren Geico-Chef Lorimer Davidson, bevor er schrieb.</li>
+<li><strong>Ein dauerhafter Kostenvorteil.</strong> Direktvertrieb ohne Provisionen machte Geico billiger und profitabler als alle anderen. Die Marge von 27,5 gegenüber 6,7 Prozent in der Branche war der Beleg.</li>
+<li><strong>Ein Produkt, das man braucht.</strong> Autoversicherung war Pflicht, die Verträge liefen jedes Jahr neu, die Preise ließen sich anpassen.</li>
+<li><strong>Belegtes Wachstum.</strong> Prämien und Versicherte hatten sich von 1936 bis 1950 vervielfacht.</li>
+<li><strong>Ein Preis, der das Wachstum nicht enthält.</strong> Er zahlte das Achtfache des Gewinns eines schwachen Jahres. Die Branche steckte in einer Flaute, die Stimmung war schlecht.</li>
+<li><strong>Gutes Management mit eigenem Geld im Spiel.</strong> Der Verwaltungsrat hielt etwa ein Drittel der Aktien.</li>
+</ol>
+<p>Dazu kommt eine Beobachtung aus der Geschichte: Selbst ein starkes Geschäftsmodell kann ins Wanken geraten, wie 1976 und im Verlustjahr 2022.</p>
+<h2 id="wie-sich-das-heute-uberprufen-lasst">Wie sich das heute überprüfen lässt</h2>
+<p>Auf Versicherer übertragen, ergibt jeder Punkt eine Kennzahl, die sich filtern lässt:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Buffetts Punkt</th>
+<th>Kennzahl</th>
+<th>Richtwert (unser Vorschlag)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kostenvorteil und Disziplin</td>
+<td>Schaden-Kosten-Quote, Kostenquote</td>
+<td>Quote über mehrere Jahre unter 95 Prozent, Kostenquote unter dem Branchenschnitt</td>
+</tr>
+<tr>
+<td>Gutes Geschäft</td>
+<td>Eigenkapitalrendite</td>
+<td>dauerhaft über 15 Prozent</td>
+</tr>
+<tr>
+<td>Wachstum</td>
+<td>Umsatzwachstum, Zahl der Verträge</td>
+<td>positiv und nicht über niedrigere Preise erkauft</td>
+</tr>
+<tr>
+<td>Preis</td>
+<td>KGV über den Zyklus, Kurs-Buchwert-Verhältnis</td>
+<td>KGV bis etwa 12, KBV passend zur Eigenkapitalrendite</td>
+</tr>
+<tr>
+<td>Solide Bilanz</td>
+<td>Verschuldung zum Eigenkapital</td>
+<td>unter 0,5</td>
+</tr>
+<tr>
+<td>Management</td>
+<td>Anteil der Insider, Aktienrückkäufe</td>
+<td>Insider besitzen spürbar Aktien</td>
+</tr>
+</tbody>
+</table></div>
+<p>Der Aktien-Hub liefert KGV, KBV, Eigenkapitalrendite, Umsatzwachstum und <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/verschuldung/" title="Verschuldung bewerten: Net Debt/EBITDA, Zinsdeckung und Eigenkapitalquote">Verschuldung</a>. Die Schaden-Kosten-Quote und die Insider-Anteile stehen nur in den Berichten und müssen dort nachgeschlagen werden. Das Ergebnis eines solchen Filters für US-Sachversicherer im Hub:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>Eigenkapitalrendite</th>
+<th>Umsatzwachstum</th>
+<th>Schulden zu Eigenkapital</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/all.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/allstate/">Allstate</a></td>
+<td>6,0</td>
+<td>33,6 %</td>
+<td>5,6 %</td>
+<td>0,24</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hig.png" alt="" width="24" height="24" loading="lazy">The Hartford</td>
+<td>7,7</td>
+<td>20,2 %</td>
+<td>6,9 %</td>
+<td>0,23</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ori.png" alt="" width="24" height="24" loading="lazy" style="background:#003186;object-fit:cover">Old Republic</td>
+<td>8,9</td>
+<td>15,8 %</td>
+<td>11,0 %</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/trv.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/travelers-companies/">Travelers</a></td>
+<td>10,2</td>
+<td>19,1 %</td>
+<td>5,2 %</td>
+<td>0,28</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/cinf.png" alt="" width="24" height="24" loading="lazy"><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/cincinnati-financial/">Cincinnati Financial</a></td>
+<td>10,6</td>
+<td>15,0 %</td>
+<td>11,4 %</td>
+<td>0,05</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pgr.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/progressive/">Progressive</a></td>
+<td>11,7</td>
+<td>37,3 %</td>
+<td>16,3 %</td>
+<td>0,23</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Aktien-Hub, Stand 28. Dezember 2026, Jahreszahlen. Filter: KGV bis 12, Eigenkapitalrendite mindestens 15 Prozent, Umsatzwachstum positiv, Schulden zu Eigenkapital unter 0,5 (Old Republic ohne Angabe). Beispiel, keine Empfehlung.</em></p>
+<p>Ein niedriges KGV allein ist bei Versicherern kein Kaufgrund. Allstates Gewinn je Aktie ist zuletzt um 159 Prozent gestiegen, und ein sehr gutes Jahr drückt das KGV. Buffett kaufte zum Achtfachen des Gewinns eines schwachen Jahres. Wer ihm folgen will, rechnet daher mit dem durchschnittlichen Gewinn mehrerer Jahre und prüft, ob die Schaden-Kosten-Quote auch in schwierigeren Jahren unter 100 Prozent bleibt. Geico zeigt, dass dies keine Selbstverständlichkeit ist.</p>
+<h2 id="unsere-einordnung">Unsere Einordnung</h2>
+<p>Buffetts Zettel von 1951 zeigt eine Methode, die heute so gilt wie damals: ein Geschäft verstehen, den Kostenvorteil messen, einen Preis zahlen, der das Wachstum nicht enthält, und die Zahlen immer wieder gegen die These prüfen. Geico erfüllt diese Methode in diesem Jahr nicht mehr so glänzend wie früher, ist aber weiter profitabel. Für Dividendenanleger gilt eine Einschränkung: Berkshire zahlt nichts aus, wer Einnahmen sucht, findet sie bei Versicherern wie Allstate, Travelers oder Progressive. Die Lehre aus der Geschichte bleibt dieselbe, die Buffett selbst durchlebt hat. Wer zu früh verkauft, verzichtet auf den größten Teil des Gewinns, und wer zu bequem hält, übersieht, wenn der Vorsprung schwindet.</p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/berkshire-hathaway-q3-2026-gewinn-ruecklauf-abel/">Berkshire Hathaway: Der Gewinn bricht ein, doch die Betriebe verdienen mehr</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/dividendenaktien-bis-6-prozent-rendite-cashflow/">Dividendenaktien bis 6 Prozent Rendite: Was der Cashflow sagt</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/progressive/">Progressive im Aktien-Hub</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/allstate/">Allstate im Aktien-Hub</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/progressive/">Dividende von Progressive</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Warren E. Buffett: The Security I Like Best, The Commercial and Financial Chronicle, 6. Dezember 1951</li>
+<li>Berkshire Hathaway: Aktionärsbriefe, Jahresberichte 2021 bis 2025 und Quartalsbericht für das dritte Quartal 2026</li>
+<li>Greg Abel: Brief an die Aktionäre vom 28. Februar 2026 und Hauptversammlung im Mai 2026</li>
+<li>S&amp;P Global Market Intelligence, Dezember 2025: Geico im Vergleich mit Progressive</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Dogs of the Dow 2027: Was die Investmentstrategie taugt</title><link>https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/</guid><pubDate>Fri, 01 Jan 2027 07:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Nike verlor 2026 fast die Hälfte und führt trotzdem die Liste der zehn Dow-Werte mit der höchsten Dividendenrendite an. Was die Strategie taugt und wo sie sich täuscht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/dogs-of-the-dow-2027-gymnastallie345.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenstrategien/" title="Dividendenstrategien im Überblick: Aristokraten, Dogs of the Dow und mehr">Dogs of the Dow</a> sind eine einfache Regel. Am letzten Handelstag des Jahres werden die 30 Werte des Dow nach ihrer <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> sortiert, und die zehn höchsten kommen für ein Jahr in den Korb, zu gleichen Teilen. Die Idee dahinter: Wer Firmen mit hoher Rendite kauft, kauft oft Unternehmen, deren Kurs gefallen ist, und die Dividende ist dann bezogen auf den Kurs groß.</p>
 <h2 id="die-liste-fur-2027">Die Liste für 2027</h2>
 <p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nike/">Nike</a> führt die Liste mit einer Rendite von gut fünf Prozent an, gefolgt von <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/chevron/">Chevron</a> und Home Depot. Ab Platz drei bewegen sich die Renditen eng zwischen 2,3 und 2,9 Prozent.</p>
 <div class="tablewrap"><table>
@@ -1549,64 +1832,4 @@
 <li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
 </ul></details>
 <p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>McCormick ernennt Chris Wirth zum künftigen Chief Integration Officer</title><link>https://dividenden-rechner.github.io/aktien-hub/news/mccormick-chris-wirth-chief-integration-officer/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/mccormick-chris-wirth-chief-integration-officer/</guid><pubDate>Mon, 28 Dec 2026 23:04:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>McCormick &amp; Company stellt Führungsweichen für den geplanten Zusammenschluss mit der Lebensmittelsparte von Unilever. Chris Wirth wird neuer Integrationschef.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/mccormick-chris-wirth-chief-integration-officer.png" type="image/png" length="0"/><content:encoded><![CDATA[<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/mccormick/">McCormick</a> &amp; Company hat bekannt gegeben, dass Chris Wirth nach dem voraussichtlichen Abschluss des geplanten Zusammenschlusses mit dem Lebensmittelgeschäft von Unilever zum Chief Integration Officer ernannt wird. Wirth ist derzeit als Vice President Corporate Development und Leiter des Integrationsmanagementbüros des Unternehmens tätig.</p>
-<p>Die Personalie ist Teil der laufenden Schritte zur organisatorischen Aufstellung des kombinierten Konzerns. Andrew Foust, der am 15. April 2026 zum Chief Integration Officer berufen worden war, soll nach Vollzug der Transaktion die Rolle des Executive Vice President Americas Consumer übernehmen.</p>
-<h2 id="fuhrungsumbau-fur-die-unilever-transaktion">Führungsumbau für die Unilever-Transaktion</h2>
-<p>Die geplante Transaktion mit dem Lebensmittelgeschäft von Unilever stellt den US-amerikanischen Gewürz- und Saucenkonzern McCormick vor immense organisatorische Aufgaben. Um die Zusammenführung der unterschiedlichen Geschäftsfelder erfolgreich zu gestalten, baut das Management die interne Führungsstruktur schrittweise um. Der designierte Chief Integration Officer Chris Wirth bringt durch seine bisherige Tätigkeit als Leiter des Integrationsmanagementbüros wertvolle Erfahrung für diese komplexe Aufgabe mit. Der bisher für diesen Posten vorgesehene Andrew Foust soll nach dem Vollzug der Vereinbarung die Leitung des wichtigen Bereichs für das Verbrauchergeschäft in Nord- und Südamerika übernehmen. Beide Personalien unterstreichen, wie intensiv sich das Unternehmen auf die operative Integration vorbereitet, während die formalen behördlichen Prüfungen bei der US-Börsenaufsicht SEC laufen. Für das traditionsreiche Unternehmen aus den USA markiert diese Übernahme einen historischen Wendepunkt, der die Marktposition im globalen Lebensmittelmarkt nachhaltig verändern kann.</p>
-<h2 id="mccormick-company-in-zahlen">McCormick &amp; Company in Zahlen</h2>
-<p>Bei einem Börsenwert von 13,1 Milliarden Dollar und einem Umsatz von 6,8 Milliarden Dollar stemmt McCormick diese strategische Großinvestition aus einer soliden Position heraus. Die Ausschüttung beansprucht 65 Prozent des freien Cashflows, womit die solide <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> von 3,8 Prozent durch den operativen Mittelzufluss gedeckt bleibt.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Kennzahl</th>
-<th>Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Börsenwert</td>
-<td>13,1 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Umsatz</td>
-<td>6,8 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Nettomarge</td>
-<td>11,5 %</td>
-</tr>
-<tr>
-<td>KGV</td>
-<td>8,8</td>
-</tr>
-<tr>
-<td>Dividendenrendite</td>
-<td>3,8 %</td>
-</tr>
-<tr>
-<td>Ausschüttung / freier Cashflow</td>
-<td>65,0 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Daten: Aktien-Hub, letztes Geschäftsjahr bzw. letzte vier Quartale. <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/mccormick/">McCormick &amp; Company im Aktien-Hub</a></em></p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="McCormick &amp; Company: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/mccormick-chris-wirth-chief-integration-officer-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Die Kursdaten (aggregiert) zeigen im letzten Monat eine positive Entwicklung mit einem Anstieg um 1,9 Prozent. Nach einem Monatshoch von 46,29 Euro Ende November bewegte sich der Kurs im Dezember schwankungsanfällig bis zu einem Tiefstand von 42,77 Euro, ehe der Monat bei 44,54 Euro schloss.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Die Neubesetzung der Schlüsselpositionen zeigt, dass die Vorbereitungen für den Zusammenschluss mit den Unilever-Sparten planmäßig voranschreiten. Für Anleger verdeutlicht der Schritt, dass das Management den enormen operativen Aufwand der Integration ernst nimmt. Risiken bleiben vor allem bei der späteren Umsetzung und den regulatorischen Hürden bestehen. Die entscheidenden Bewährungsproben für den Konzern stehen jedoch erst nach dem offiziellen Vollzug der Transaktion an.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Block, Inc.: Vergleich in Aktionärsklage mit 150 Millionen US-Dollar beizulegen</title><link>https://dividenden-rechner.github.io/aktien-hub/news/block-vergleich-aktionaersklage-150-mio-usd/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/block-vergleich-aktionaersklage-150-mio-usd/</guid><pubDate>Mon, 28 Dec 2026 22:13:00 +0100</pubDate><category>Recht &amp; Regulierung</category><dc:creator>Kilian Treß</dc:creator><description>Block hat sich auf einen Vergleich in Höhe von 150 Millionen US-Dollar zur Beilegung einer Aktionärsklage geeinigt.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/block-vergleich-aktionaersklage-150-mio-usd.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Block, Inc. hat eine Vergleichsvereinbarung zur Beilegung des konsolidierten aktionärsbezogenen Derivatverfahrens am United States District Court for the Northern District of California geschlossen. Im Rahmen dieses Vergleichs wird eine Barzahlung in Höhe von 150,0 Millionen US-Dollar durch Versicherer der Beklagten an das Unternehmen geleistet.Zusätzlich zur Barzahlung wird der Verwaltungsrat von Block bestimmte Reformen im Bereich der Corporate Governance, der Überwachung und der internen Kontrollen einführen und für einen Zeitraum von mindestens drei Jahren aufrechterhalten. Die Parteien haben sich darauf geeinigt, sämtliche in dem Verfahren geltend gemachten Ansprüche im Gegenzug für die genannte Barzahlung und die Umsetzung der Reformen vollständig beizulegen und freizugeben.Die Beklagten haben sämtliche Vorwürfe von Gesetzes- oder Pflichtverletzungen im Zusammenhang mit der Klage weiterhin bestritten und betonen, dass sie stets im guten Glauben und im besten Interesse des Unternehmens sowie seiner Aktionäre gehandelt haben. Der Vergleich dient der Vermeidung der Belastungen, Kosten und Unwägbarkeiten eines weiteren Rechtsstreits und bedarf noch der Zustimmung durch das Gericht.</p>
-<h2 id="vergleich-beendet-jahrelangen-rechtsstreit-bei-block">Vergleich beendet jahrelangen Rechtsstreit bei Block</h2>
-<p>Das aus den USA stammende Finanztechnologieunternehmen Block, welches vor allem für seine Payment-Dienste und das Ökosystem um Cash App bekannt ist, stand in den vergangenen Monaten im Fokus mehrerer konsolidierter Aktionärsklagen. Diese Derivatverfahren vor dem zuständigen Gericht in Kalifornien zielten auf das Handeln des Managements und des Verwaltungsrats ab, wobei die Kläger unterschiedliche Vorwürfe im Zusammenhang mit Pflichtverletzungen erhoben. Für das Unternehmen ist eine solche juristische Auseinandersetzung von erheblicher Bedeutung, da sie nicht nur Managementkapazitäten bindet, sondern auch das Vertrauen von Investoren in die interne Governance und die Kontrollmechanismen belasten kann. Durch die nun gefundene Einigung, die unter anderem die Zahlung einer bedeutenden Summe durch Versicherer sowie strikte Reformen der internen Überwachung vorsieht, wird ein wesentlicher Unsicherheitsfaktor aus der Welt geschafft. Parallel zu diesen juristischen Entwicklungen arbeitet das Unternehmen operativ daran, seine Marktposition im wettcifernden Segment der digitalen Bezahldienste und Finanzdienstleistungen für Verbraucher sowie Händler zu verteidigen. Die Umsetzung der vereinbarten Corporate-Governance-Reformen soll künftig dazu beitragen, ähnliche Konflikte zu verhindern und die Transparenz innerhalb des von Jack Dorsey geführten Konzerns zu erhöhen. Solche Strukturveränderungen greifen tief in die organisatorische Aufstellung ein und sollen das Risiko künftiger Streitigkeiten minimieren, während das operative Geschäft gleichzeitig vor den Altlasten geschützt werden soll.</p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="Block: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/block-vergleich-aktionaersklage-150-mio-usd-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Im abgelaufenen Monat zeigte sich bei den Kursdaten (aggregiert) eine positive Tendenz mit einem Zuwachs von 2,5 Prozent, wobei der Schlusskurs zum Monatsende bei 69,05 Euro lag. Der Kurs bewegte sich im Monatsverlauf zwischen einem Tiefpunkt von 66,40 Euro Ende November und einem Höchststand von 75,20 Euro Anfang Dezember.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Die Beilegung des umfassenden Rechtsstreits nimmt einen spürbaren Druck von dem Unternehmen und sorgt für mehr rechtliche Klarheit. Positiv zu bewerten ist, dass die finanzielle Last des Vergleichs durch Versicherer getragen wird und dem operativen Geschäft somit keine direkten Liquiditätsabflüsse entstehen. Die angekündigten Reformen der internen Kontrollen unterstreichen den Willen zur organisatorischen Nachbesserung, allerdings bleibt abzuwarten, wie effektiv diese neuen Vorgaben im Alltag umgesetzt werden. Für langfristig orientierte Anleger bedeutet dies vor allem den Wegfall eines Risikofaktors, wenngleich das operative Marktumfeld weiterhin anspruchsvoll bleibt.</p>
-<h2 id="mehr-zu-block">Mehr zu Block</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/block-vereinbarung-justizministerium/">Block schließt Vereinbarung mit US-Justizministerium ab</a> (17.12.2026)</li>
-</ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
