@@ -1,10 +1,10 @@
 {
- "stand": "13.12.2026 23:19 (Berlin)",
+ "stand": "01.01.2027",
  "quelle": "Eigene Asien-Liste (Google Sheets, Japan, Korea, Taiwan, China, Hongkong)",
  "anzahl": 203,
- "jpy_je_usd": 161.21,
+ "jpy_je_usd": 162.28,
  "fx_je_eur": {
-  "TWD": 35.772
+  "TWD": 34.93394
  },
  "firmen": {
   "7203.T": {
@@ -20,10 +20,10 @@
    "name": "Toyota",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 209.44,
-   "kurs_heimat": 3376.37,
-   "marktkap_mrd": 308.82,
-   "kgv": 9.82
+   "kurs": 222.23,
+   "kurs_heimat": 3606.36,
+   "marktkap_mrd": 324.95,
+   "kgv": 10.49
   },
   "6758.T": {
    "bilanz": {
@@ -38,9 +38,9 @@
    "name": "Sony Group",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 25.39,
-   "kurs_heimat": 4093.11,
-   "marktkap_mrd": 151.01,
+   "kurs": 26.29,
+   "kurs_heimat": 4266.35,
+   "marktkap_mrd": 157.01,
    "kgv": null
   },
   "8306.T": {
@@ -55,10 +55,10 @@
    "name": "Mitsubishi UFJ Financial",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 19.02,
-   "kurs_heimat": 3066.2,
-   "marktkap_mrd": 230.42,
-   "kgv": 12.58
+   "kurs": 18.78,
+   "kurs_heimat": 3047.63,
+   "marktkap_mrd": 224.84,
+   "kgv": 12.5
   },
   "6861.T": {
    "bilanz": {
@@ -73,9 +73,9 @@
    "name": "Keyence",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 91.16,
-   "kurs_heimat": 14695.86,
-   "marktkap_mrd": 17875.76,
+   "kurs": 94.99,
+   "kurs_heimat": 15415.02,
+   "marktkap_mrd": 18939.79,
    "kgv": null
   },
   "9984.T": {
@@ -91,9 +91,9 @@
    "name": "SoftBank Group",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 10.75,
-   "kurs_heimat": 3466.0,
-   "marktkap_mrd": 117.27,
+   "kurs": 12.7,
+   "kurs_heimat": 4121.92,
+   "marktkap_mrd": 153.96,
    "kgv": null
   },
   "9432.T": {
@@ -109,10 +109,10 @@
    "name": "NTT",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 27.18,
-   "kurs_heimat": 175.27,
-   "marktkap_mrd": 98.44,
-   "kgv": 15.2
+   "kurs": 28.69,
+   "kurs_heimat": 186.23,
+   "marktkap_mrd": 104.31,
+   "kgv": 16.15
   },
   "6501.T": {
    "bilanz": {
@@ -127,10 +127,10 @@
    "name": "Hitachi",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 33.29,
-   "kurs_heimat": 2683.33,
-   "marktkap_mrd": 148.91,
-   "kgv": 32.35
+   "kurs": 36.47,
+   "kurs_heimat": 2959.18,
+   "marktkap_mrd": 167.42,
+   "kgv": 35.67
   },
   "8001.T": {
    "bilanz": {
@@ -145,9 +145,9 @@
    "name": "Itochu",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 13.93,
-   "kurs_heimat": 1122.82,
-   "marktkap_mrd": 17786.42,
+   "kurs": 14.55,
+   "kurs_heimat": 1180.59,
+   "marktkap_mrd": 18963.2,
    "kgv": null
   },
   "8058.T": {
@@ -163,9 +163,9 @@
    "name": "Mitsubishi Corp",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 32.03,
-   "kurs_heimat": 5163.54,
-   "marktkap_mrd": 19105.51,
+   "kurs": 32.52,
+   "kurs_heimat": 5277.36,
+   "marktkap_mrd": 19602.72,
    "kgv": null
   },
   "8031.T": {
@@ -181,10 +181,10 @@
    "name": "Mitsui & Co",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 568.0,
-   "kurs_heimat": 4578.35,
-   "marktkap_mrd": 80.62,
-   "kgv": 13.23
+   "kurs": 606.7,
+   "kurs_heimat": 4922.78,
+   "marktkap_mrd": 87.4,
+   "kgv": 14.23
   },
   "8316.T": {
    "bilanz": {
@@ -198,10 +198,10 @@
    "name": "Sumitomo Mitsui Financial",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 21.78,
-   "kurs_heimat": 17555.71,
-   "marktkap_mrd": 141.25,
-   "kgv": 9.72
+   "kurs": 21.8,
+   "kurs_heimat": 17688.57,
+   "marktkap_mrd": 139.31,
+   "kgv": 9.79
   },
   "8411.T": {
    "bilanz": {
@@ -215,10 +215,10 @@
    "name": "Mizuho Financial",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 9.12,
-   "kurs_heimat": 7351.15,
-   "marktkap_mrd": 113.31,
-   "kgv": 12.37
+   "kurs": 9.21,
+   "kurs_heimat": 7473.02,
+   "marktkap_mrd": 112.16,
+   "kgv": 12.57
   },
   "9983.T": {
    "bilanz": {
@@ -233,9 +233,9 @@
    "name": "Fast Retailing",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 47.24,
-   "kurs_heimat": 76155.37,
-   "marktkap_mrd": 23952.49,
+   "kurs": 46.61,
+   "kurs_heimat": 75638.94,
+   "marktkap_mrd": 24343.9,
    "kgv": null
   },
   "4063.T": {
@@ -251,9 +251,9 @@
    "name": "Shin-Etsu Chemical",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 17.2,
-   "kurs_heimat": 11091.21,
-   "marktkap_mrd": 10849.99,
+   "kurs": 16.86,
+   "kurs_heimat": 10944.2,
+   "marktkap_mrd": 11096.13,
    "kgv": null
   },
   "7974.T": {
@@ -269,9 +269,9 @@
    "name": "Nintendo",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 13.48,
-   "kurs_heimat": 8692.42,
-   "marktkap_mrd": 11280.26,
+   "kurs": 14.73,
+   "kurs_heimat": 9561.57,
+   "marktkap_mrd": 12495.43,
    "kgv": null
   },
   "6098.T": {
@@ -287,9 +287,9 @@
    "name": "Recruit Holdings",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 19.78,
-   "kurs_heimat": 15943.62,
-   "marktkap_mrd": 23677.86,
+   "kurs": 20.16,
+   "kurs_heimat": 16357.87,
+   "marktkap_mrd": 24517.19,
    "kgv": null
   },
   "9433.T": {
@@ -305,9 +305,9 @@
    "name": "KDDI",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 17.68,
-   "kurs_heimat": 5700.37,
-   "marktkap_mrd": 11467.32,
+   "kurs": 18.01,
+   "kurs_heimat": 5845.34,
+   "marktkap_mrd": 11781.9,
    "kgv": null
   },
   "9434.T": {
@@ -323,9 +323,9 @@
    "name": "SoftBank Corp",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 15.19,
-   "kurs_heimat": 244.88,
-   "marktkap_mrd": 12063.43,
+   "kurs": 15.82,
+   "kurs_heimat": 256.73,
+   "marktkap_mrd": 12717.34,
    "kgv": null
   },
   "6367.T": {
@@ -341,9 +341,9 @@
    "name": "Daikin",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 14.48,
-   "kurs_heimat": 23343.14,
-   "marktkap_mrd": 6828.09,
+   "kurs": 14.2,
+   "kurs_heimat": 23043.83,
+   "marktkap_mrd": 6891.11,
    "kgv": null
   },
   "7267.T": {
@@ -359,9 +359,9 @@
    "name": "Honda",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 33.64,
-   "kurs_heimat": 1807.7,
-   "marktkap_mrd": 51.6,
+   "kurs": 35.5,
+   "kurs_heimat": 1920.32,
+   "marktkap_mrd": 53.65,
    "kgv": null
   },
   "6902.T": {
@@ -377,9 +377,9 @@
    "name": "Denso",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 12.28,
-   "kurs_heimat": 3959.31,
-   "marktkap_mrd": 4949.14,
+   "kurs": 12.84,
+   "kurs_heimat": 4167.36,
+   "marktkap_mrd": 5311.98,
    "kgv": null
   },
   "4502.T": {
@@ -395,10 +395,10 @@
    "name": "Takeda",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 21.93,
-   "kurs_heimat": 7070.65,
-   "marktkap_mrd": 70.94,
-   "kgv": 338.01
+   "kurs": 21.56,
+   "kurs_heimat": 6997.54,
+   "marktkap_mrd": 69.62,
+   "kgv": 334.52
   },
   "4519.T": {
    "bilanz": {
@@ -413,9 +413,9 @@
    "name": "Chugai Pharma",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 22.4,
-   "kurs_heimat": 7222.19,
-   "marktkap_mrd": 12112.72,
+   "kurs": 21.48,
+   "kurs_heimat": 6971.57,
+   "marktkap_mrd": 11922.99,
    "kgv": null
   },
   "6594.T": {
@@ -431,9 +431,9 @@
    "name": "Nidec",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 2.44,
-   "kurs_heimat": 1573.4,
-   "marktkap_mrd": 13.17,
+   "kurs": 2.9,
+   "kurs_heimat": 1882.45,
+   "marktkap_mrd": 15.18,
    "kgv": null
   },
   "6981.T": {
@@ -449,9 +449,9 @@
    "name": "Murata",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 16.29,
-   "kurs_heimat": 2626.1,
-   "marktkap_mrd": 10017.2,
+   "kurs": 15.72,
+   "kurs_heimat": 2551.05,
+   "marktkap_mrd": 10386.24,
    "kgv": null
   },
   "7741.T": {
@@ -467,10 +467,10 @@
    "name": "HOYA",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 154.85,
-   "kurs_heimat": 24963.29,
+   "kurs": 149.98,
+   "kurs_heimat": 24338.83,
    "marktkap_mrd": 51.02,
-   "kgv": 29.76
+   "kgv": 29.01
   },
   "4661.T": {
    "bilanz": {
@@ -485,9 +485,9 @@
    "name": "Oriental Land",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 22.69,
-   "kurs_heimat": 3657.84,
-   "marktkap_mrd": 6577.04,
+   "kurs": 21.47,
+   "kurs_heimat": 3484.16,
+   "marktkap_mrd": 6243.03,
    "kgv": null
   },
   "8766.T": {
@@ -502,10 +502,10 @@
    "name": "Tokio Marine",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 3.58,
-   "kurs_heimat": 5771.3,
-   "marktkap_mrd": 106.7,
-   "kgv": 28.96
+   "kurs": 3.62,
+   "kurs_heimat": 5874.55,
+   "marktkap_mrd": 106.44,
+   "kgv": 29.48
   },
   "8002.T": {
    "bilanz": {
@@ -520,9 +520,9 @@
    "name": "Marubeni",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 28.64,
-   "kurs_heimat": 4617.04,
-   "marktkap_mrd": 7624.54,
+   "kurs": 29.19,
+   "kurs_heimat": 4736.97,
+   "marktkap_mrd": 7945.07,
    "kgv": null
   },
   "8053.T": {
@@ -538,10 +538,10 @@
    "name": "Sumitomo Corp",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 9.9,
-   "kurs_heimat": 6383.9,
-   "marktkap_mrd": 46.59,
-   "kgv": 11.75
+   "kurs": 10.56,
+   "kurs_heimat": 6854.73,
+   "marktkap_mrd": 50.62,
+   "kgv": 12.62
   },
   "2914.T": {
    "bilanz": {
@@ -556,10 +556,10 @@
    "name": "Japan Tobacco",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 18.73,
-   "kurs_heimat": 6038.91,
-   "marktkap_mrd": 75.3,
-   "kgv": 17.39
+   "kurs": 18.97,
+   "kurs_heimat": 6156.92,
+   "marktkap_mrd": 75.8,
+   "kgv": 17.73
   },
   "5020.T": {
    "bilanz": {
@@ -574,9 +574,9 @@
    "name": "ENEOS",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 15.19,
-   "kurs_heimat": 1224.39,
-   "marktkap_mrd": 3101.88,
+   "kurs": 15.65,
+   "kurs_heimat": 1269.84,
+   "marktkap_mrd": 3371.25,
    "kgv": null
   },
   "8591.T": {
@@ -591,10 +591,10 @@
    "name": "Orix",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 32.15,
-   "kurs_heimat": 1036.58,
-   "marktkap_mrd": 36.81,
-   "kgv": 5.52
+   "kurs": 33.38,
+   "kurs_heimat": 1083.38,
+   "marktkap_mrd": 37.86,
+   "kgv": 5.77
   },
   "9101.T": {
    "bilanz": {
@@ -609,10 +609,10 @@
    "name": "NYK Line",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 8.27,
-   "kurs_heimat": 5332.81,
-   "marktkap_mrd": 16.63,
-   "kgv": 8.66
+   "kurs": 9.35,
+   "kurs_heimat": 6069.29,
+   "marktkap_mrd": 18.87,
+   "kgv": 9.86
   },
   "9104.T": {
    "bilanz": {
@@ -627,9 +627,9 @@
    "name": "Mitsui OSK Lines",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 20.53,
-   "kurs_heimat": 6619.26,
-   "marktkap_mrd": 2406.31,
+   "kurs": 24.39,
+   "kurs_heimat": 7916.04,
+   "marktkap_mrd": 2818.19,
    "kgv": null
   },
   "9107.T": {
@@ -645,9 +645,9 @@
    "name": "Kawasaki Kisen",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 19.54,
-   "kurs_heimat": 3150.03,
-   "marktkap_mrd": 1827.65,
+   "kurs": 20.46,
+   "kurs_heimat": 3320.26,
+   "marktkap_mrd": 2106.58,
    "kgv": null
   },
   "8801.T": {
@@ -663,9 +663,9 @@
    "name": "Mitsui Fudosan",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 28.98,
-   "kurs_heimat": 1557.28,
-   "marktkap_mrd": 4174.43,
+   "kurs": 30.38,
+   "kurs_heimat": 1643.36,
+   "marktkap_mrd": 4469.34,
    "kgv": null
   },
   "4568.T": {
@@ -681,10 +681,10 @@
    "name": "Daiichi Sankyo",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 18.17,
-   "kurs_heimat": 5858.35,
-   "marktkap_mrd": 33.66,
-   "kgv": 19.16
+   "kurs": 18.73,
+   "kurs_heimat": 6079.03,
+   "marktkap_mrd": 35.1,
+   "kgv": 19.88
   },
   "7751.T": {
    "bilanz": {
@@ -700,9 +700,9 @@
    "land": "Japan",
    "waehrung": "USD",
    "kurs": 30.61,
-   "kurs_heimat": 4934.62,
-   "marktkap_mrd": 41.26,
-   "kgv": 11.9
+   "kurs_heimat": 4967.41,
+   "marktkap_mrd": 40.61,
+   "kgv": 11.98
   },
   "6301.T": {
    "bilanz": {
@@ -717,10 +717,10 @@
    "name": "Komatsu",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 36.66,
-   "kurs_heimat": 5909.94,
-   "marktkap_mrd": 33.11,
-   "kgv": 13.52
+   "kurs": 37.87,
+   "kurs_heimat": 6145.56,
+   "marktkap_mrd": 35.25,
+   "kgv": 14.06
   },
   "8725.T": {
    "bilanz": {
@@ -734,9 +734,9 @@
    "name": "MS&AD Insurance",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 32.36,
-   "kurs_heimat": 5216.74,
-   "marktkap_mrd": 48.21,
+   "kurs": 32.84,
+   "kurs_heimat": 5329.29,
+   "marktkap_mrd": 49.35,
    "kgv": null
   },
   "8630.T": {
@@ -751,9 +751,9 @@
    "name": "Sompo Holdings",
    "land": "Japan",
    "waehrung": "USD",
-   "kurs": 21.99,
-   "kurs_heimat": 7089.99,
-   "marktkap_mrd": 6305.16,
+   "kurs": 22.76,
+   "kurs_heimat": 7387.01,
+   "marktkap_mrd": 6605.02,
    "kgv": null
   },
   "005930.KS": {
@@ -769,9 +769,9 @@
    "name": "Samsung Electronics",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 175900.0,
-   "kurs_heimat": 175900.0,
-   "marktkap_mrd": 1148202.38,
+   "kurs": 176100.0,
+   "kurs_heimat": 176100.0,
+   "marktkap_mrd": 1147030.34,
    "kgv": 5.51
   },
   "000660.KS": {
@@ -787,10 +787,10 @@
    "name": "SK Hynix",
    "land": "Südkorea",
    "waehrung": "EUR",
-   "kurs": 842.0,
-   "kurs_heimat": 1165000.0,
-   "marktkap_mrd": 619.74,
-   "kgv": 4.41
+   "kurs": 794.0,
+   "kurs_heimat": 1124000.0,
+   "marktkap_mrd": 594.93,
+   "kgv": 4.26
   },
   "373220.KS": {
    "bilanz": {
@@ -805,9 +805,9 @@
    "name": "LG Energy Solution",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 330000.0,
-   "kurs_heimat": 330000.0,
-   "marktkap_mrd": 77220.0,
+   "kurs": 367000.0,
+   "kurs_heimat": 367000.0,
+   "marktkap_mrd": 85878.0,
    "kgv": null
   },
   "207940.KS": {
@@ -823,10 +823,10 @@
    "name": "Samsung Biologics",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 1447000.0,
-   "kurs_heimat": 1447000.0,
-   "marktkap_mrd": 70267.69,
-   "kgv": 34.47
+   "kurs": 1591000.0,
+   "kurs_heimat": 1591000.0,
+   "marktkap_mrd": 77260.46,
+   "kgv": 37.9
   },
   "005380.KS": {
    "bilanz": {
@@ -841,10 +841,10 @@
    "name": "Hyundai Motor",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 271500.0,
-   "kurs_heimat": 271500.0,
-   "marktkap_mrd": 63845.97,
-   "kgv": 9.37
+   "kurs": 317500.0,
+   "kurs_heimat": 317500.0,
+   "marktkap_mrd": 74107.39,
+   "kgv": 10.96
   },
   "000270.KS": {
    "bilanz": {
@@ -859,10 +859,10 @@
    "name": "Kia",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 97400.0,
-   "kurs_heimat": 97400.0,
-   "marktkap_mrd": 38026.23,
-   "kgv": 5.47
+   "kurs": 108700.0,
+   "kurs_heimat": 108700.0,
+   "marktkap_mrd": 42437.89,
+   "kgv": 6.1
   },
   "005490.KS": {
    "bilanz": {
@@ -877,10 +877,10 @@
    "name": "POSCO Holdings",
    "land": "Südkorea",
    "waehrung": "USD",
-   "kurs": 51.73,
-   "kurs_heimat": 277000.0,
-   "marktkap_mrd": 17.01,
-   "kgv": 17.75
+   "kurs": 53.72,
+   "kurs_heimat": 292500.0,
+   "marktkap_mrd": 17.52,
+   "kgv": 18.58
   },
   "035420.KS": {
    "bilanz": {
@@ -895,10 +895,10 @@
    "name": "Naver",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 159000.0,
-   "kurs_heimat": 159000.0,
-   "marktkap_mrd": 25231.31,
-   "kgv": 14.29
+   "kurs": 155100.0,
+   "kurs_heimat": 155100.0,
+   "marktkap_mrd": 24612.45,
+   "kgv": 13.94
   },
   "105560.KS": {
    "bilanz": {
@@ -912,10 +912,10 @@
    "name": "KB Financial",
    "land": "Südkorea",
    "waehrung": "USD",
-   "kurs": 107.92,
-   "kurs_heimat": 143400.0,
-   "marktkap_mrd": 39.24,
-   "kgv": 8.25
+   "kurs": 106.38,
+   "kurs_heimat": 142400.0,
+   "marktkap_mrd": 37.87,
+   "kgv": 8.19
   },
   "055550.KS": {
    "bilanz": {
@@ -929,320 +929,320 @@
    "name": "Shinhan Financial",
    "land": "Südkorea",
    "waehrung": "USD",
-   "kurs": 63.64,
-   "kurs_heimat": 85300.0,
-   "marktkap_mrd": 30.6,
-   "kgv": 7.45
+   "kurs": 63.83,
+   "kurs_heimat": 86500.0,
+   "marktkap_mrd": 30.08,
+   "kgv": 7.53
   },
   "1303.TW": {
    "bilanz": {},
    "name": "Nan Ya Plastics",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 222.5,
-   "kurs_heimat": 222.5,
-   "marktkap_mrd": 1764.61,
-   "kgv": 20.82
+   "kurs": 181.5,
+   "kurs_heimat": 181.5,
+   "marktkap_mrd": 1439.44,
+   "kgv": 16.98
   },
   "2059.TW": {
    "bilanz": {},
    "name": "King Slide Works",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 5875.0,
-   "kurs_heimat": 5875.0,
-   "marktkap_mrd": 559.87,
-   "kgv": 22.14
+   "kurs": 6200.0,
+   "kurs_heimat": 6200.0,
+   "marktkap_mrd": 590.84,
+   "kgv": 23.36
   },
   "2303.TW": {
    "bilanz": {},
    "name": "United Microelectronics",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 83.4,
-   "kurs_heimat": 83.4,
-   "marktkap_mrd": 33.72,
-   "kgv": 12.35
+   "kurs": 83.0,
+   "kurs_heimat": 83.0,
+   "marktkap_mrd": 31.9,
+   "kgv": 12.29
   },
   "2308.TW": {
    "bilanz": {},
    "name": "Delta Electronics",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 955.0,
-   "kurs_heimat": 955.0,
-   "marktkap_mrd": 2480.65,
-   "kgv": 28.72
+   "kurs": 1115.0,
+   "kurs_heimat": 1115.0,
+   "marktkap_mrd": 2896.26,
+   "kgv": 33.54
   },
   "2317.TW": {
    "bilanz": {},
    "name": "Hon Hai Precision Industry",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 206.0,
-   "kurs_heimat": 206.0,
-   "marktkap_mrd": 2899.6,
-   "kgv": 12.55
+   "kurs": 224.5,
+   "kurs_heimat": 224.5,
+   "marktkap_mrd": 3160.0,
+   "kgv": 13.67
   },
   "2327.TW": {
    "bilanz": {},
    "name": "Yageo",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 331.0,
-   "kurs_heimat": 331.0,
-   "marktkap_mrd": 682.9,
-   "kgv": 18.83
+   "kurs": 334.0,
+   "kurs_heimat": 334.0,
+   "marktkap_mrd": 689.08,
+   "kgv": 19.0
   },
   "2330.TW": {
    "bilanz": {},
    "name": "Taiwan Semiconductor Manufacturing",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 2010.0,
-   "kurs_heimat": 2010.0,
-   "marktkap_mrd": 1690.21,
-   "kgv": 20.46
+   "kurs": 2150.0,
+   "kurs_heimat": 2150.0,
+   "marktkap_mrd": 1698.85,
+   "kgv": 21.88
   },
   "2345.TW": {
    "bilanz": {},
    "name": "Accton Technology",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 1535.0,
-   "kurs_heimat": 1535.0,
-   "marktkap_mrd": 876.67,
-   "kgv": 21.24
+   "kurs": 1875.0,
+   "kurs_heimat": 1875.0,
+   "marktkap_mrd": 1070.85,
+   "kgv": 25.94
   },
   "2357.TW": {
    "bilanz": {},
    "name": "ASUSTeK Computer",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 750.0,
-   "kurs_heimat": 750.0,
-   "marktkap_mrd": 557.07,
-   "kgv": 9.09
+   "kurs": 801.0,
+   "kurs_heimat": 801.0,
+   "marktkap_mrd": 594.95,
+   "kgv": 9.7
   },
   "2382.TW": {
    "bilanz": {},
    "name": "Quanta Computer",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 261.5,
-   "kurs_heimat": 261.5,
-   "marktkap_mrd": 1074.14,
-   "kgv": 10.58
+   "kurs": 283.5,
+   "kurs_heimat": 283.5,
+   "marktkap_mrd": 1164.51,
+   "kgv": 11.47
   },
   "2383.TW": {
    "bilanz": {},
    "name": "Elite Material",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 3590.0,
-   "kurs_heimat": 3590.0,
-   "marktkap_mrd": 1286.37,
-   "kgv": 38.48
+   "kurs": 3370.0,
+   "kurs_heimat": 3370.0,
+   "marktkap_mrd": 1207.54,
+   "kgv": 36.12
   },
   "2395.TW": {
    "bilanz": {},
    "name": "Advantech",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 649.0,
-   "kurs_heimat": 649.0,
-   "marktkap_mrd": 564.01,
-   "kgv": 33.05
+   "kurs": 801.0,
+   "kurs_heimat": 801.0,
+   "marktkap_mrd": 698.54,
+   "kgv": 40.79
   },
   "2408.TW": {
    "bilanz": {},
    "name": "Nanya Technology",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 303.0,
-   "kurs_heimat": 303.0,
-   "marktkap_mrd": 1045.41,
-   "kgv": 6.07
+   "kurs": 272.5,
+   "kurs_heimat": 272.5,
+   "marktkap_mrd": 940.18,
+   "kgv": 5.46
   },
   "2412.TW": {
    "bilanz": {},
    "name": "Chunghwa Telecom",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 168.5,
-   "kurs_heimat": 168.5,
-   "marktkap_mrd": 39.7,
-   "kgv": 30.98
+   "kurs": 174.5,
+   "kurs_heimat": 174.5,
+   "marktkap_mrd": 41.05,
+   "kgv": 32.08
   },
   "2454.TW": {
    "bilanz": {},
    "name": "MediaTek",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 3485.0,
-   "kurs_heimat": 3485.0,
-   "marktkap_mrd": 5593.16,
-   "kgv": 56.02
+   "kurs": 3740.0,
+   "kurs_heimat": 3740.0,
+   "marktkap_mrd": 6002.41,
+   "kgv": 60.12
   },
   "2880.TW": {
    "bilanz": {},
    "name": "Hua Nan Financial Holdings",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 40.55,
-   "kurs_heimat": 40.55,
-   "marktkap_mrd": 569.98,
-   "kgv": 17.39
+   "kurs": 35.45,
+   "kurs_heimat": 35.45,
+   "marktkap_mrd": 498.29,
+   "kgv": 15.2
   },
   "2881.TW": {
    "bilanz": {},
    "name": "Fubon Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 118.5,
-   "kurs_heimat": 118.5,
-   "marktkap_mrd": 1750.27,
-   "kgv": 9.75
+   "kurs": 127.0,
+   "kurs_heimat": 127.0,
+   "marktkap_mrd": 1871.97,
+   "kgv": 10.44
   },
   "2882.TW": {
    "bilanz": {},
    "name": "Cathay Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 93.1,
-   "kurs_heimat": 93.1,
-   "marktkap_mrd": 1454.03,
-   "kgv": 10.17
+   "kurs": 94.4,
+   "kurs_heimat": 94.4,
+   "marktkap_mrd": 1475.39,
+   "kgv": 10.31
   },
   "2884.TW": {
    "bilanz": {},
    "name": "E.SUN Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 39.1,
-   "kurs_heimat": 39.1,
-   "marktkap_mrd": 692.99,
-   "kgv": 15.7
+   "kurs": 36.9,
+   "kurs_heimat": 36.9,
+   "marktkap_mrd": 654.0,
+   "kgv": 14.82
   },
   "2885.TW": {
    "bilanz": {},
    "name": "Yuanta Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 59.4,
-   "kurs_heimat": 59.4,
-   "marktkap_mrd": 823.54,
-   "kgv": 12.88
+   "kurs": 58.2,
+   "kurs_heimat": 58.2,
+   "marktkap_mrd": 821.25,
+   "kgv": 12.62
   },
   "2886.TW": {
    "bilanz": {},
    "name": "Mega Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 46.75,
-   "kurs_heimat": 46.75,
-   "marktkap_mrd": 693.46,
-   "kgv": 17.51
+   "kurs": 43.15,
+   "kurs_heimat": 43.15,
+   "marktkap_mrd": 640.06,
+   "kgv": 16.16
   },
   "2887.TW": {
    "bilanz": {},
    "name": "TS Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 30.85,
-   "kurs_heimat": 30.85,
-   "marktkap_mrd": 856.47,
-   "kgv": 10.2
+   "kurs": 30.65,
+   "kurs_heimat": 30.65,
+   "marktkap_mrd": 851.91,
+   "kgv": 10.13
   },
   "2891.TW": {
    "bilanz": {},
    "name": "CTBC Financial Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 57.0,
-   "kurs_heimat": 57.0,
-   "marktkap_mrd": 1150.56,
-   "kgv": 13.46
+   "kurs": 57.9,
+   "kurs_heimat": 57.9,
+   "marktkap_mrd": 1169.67,
+   "kgv": 13.67
   },
   "3017.TW": {
    "bilanz": {},
    "name": "Asia Vital Components",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 2285.0,
-   "kurs_heimat": 2285.0,
-   "marktkap_mrd": 901.38,
-   "kgv": 25.52
+   "kurs": 2385.0,
+   "kurs_heimat": 2385.0,
+   "marktkap_mrd": 940.83,
+   "kgv": 26.64
   },
   "3037.TW": {
    "bilanz": {},
    "name": "Unimicron Technology",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 604.0,
-   "kurs_heimat": 604.0,
-   "marktkap_mrd": 992.9,
-   "kgv": 29.86
+   "kurs": 627.0,
+   "kurs_heimat": 627.0,
+   "marktkap_mrd": 1030.71,
+   "kgv": 31.0
   },
   "3443.TW": {
    "bilanz": {},
    "name": "Global Unichip",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 5915.0,
-   "kurs_heimat": 5915.0,
-   "marktkap_mrd": 792.68,
-   "kgv": 119.7
+   "kurs": 6810.0,
+   "kurs_heimat": 6810.0,
+   "marktkap_mrd": 912.62,
+   "kgv": 137.81
   },
   "3653.TW": {
    "bilanz": {},
    "name": "Jentech Precision Industrial",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 4720.0,
-   "kurs_heimat": 4720.0,
-   "marktkap_mrd": 694.8,
-   "kgv": 86.26
+   "kurs": 5460.0,
+   "kurs_heimat": 5460.0,
+   "marktkap_mrd": 803.73,
+   "kgv": 99.79
   },
   "3711.TW": {
    "bilanz": {},
    "name": "ASE Technology Holding",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 490.0,
-   "kurs_heimat": 490.0,
-   "marktkap_mrd": 72.76,
-   "kgv": 29.38
+   "kurs": 511.0,
+   "kurs_heimat": 511.0,
+   "marktkap_mrd": 69.72,
+   "kgv": 30.64
   },
   "6505.TW": {
    "bilanz": {},
    "name": "Formosa Petrochemical",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 77.5,
-   "kurs_heimat": 77.5,
-   "marktkap_mrd": 738.26,
-   "kgv": 10.17
+   "kurs": 79.3,
+   "kurs_heimat": 79.3,
+   "marktkap_mrd": 755.41,
+   "kgv": 10.41
   },
   "6669.TW": {
    "bilanz": {},
    "name": "Wiwynn",
    "land": "Taiwan",
    "waehrung": "TWD",
-   "kurs": 1400.0,
-   "kurs_heimat": 1400.0,
-   "marktkap_mrd": 817.64,
-   "kgv": 12.5
+   "kurs": 1580.0,
+   "kurs_heimat": 1580.0,
+   "marktkap_mrd": 922.76,
+   "kgv": 14.11
   },
   "000100.KS": {
    "bilanz": {},
    "name": "YUHAN",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 76300.0,
-   "kurs_heimat": 76300.0,
-   "marktkap_mrd": 5691.12,
-   "kgv": 24.49
+   "kurs": 78000.0,
+   "kurs_heimat": 78000.0,
+   "marktkap_mrd": 5819.68,
+   "kgv": 25.04
   },
   "000120.KS": {
    "bilanz": {},
@@ -1259,119 +1259,119 @@
    "name": "HYUNDAI ENGINEERING & CONSTRUCTION",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 77600.0,
-   "kurs_heimat": 77600.0,
-   "marktkap_mrd": 8685.28,
-   "kgv": 19.69
+   "kurs": 90800.0,
+   "kurs_heimat": 90800.0,
+   "marktkap_mrd": 10155.49,
+   "kgv": 23.04
   },
   "000810.KS": {
    "bilanz": {},
    "name": "SAMSUNG FIRE & MARINE INSURANCE",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 548000.0,
-   "kurs_heimat": 548000.0,
-   "marktkap_mrd": 25561.99,
-   "kgv": 11.09
+   "kurs": 604000.0,
+   "kurs_heimat": 604000.0,
+   "marktkap_mrd": 28139.18,
+   "kgv": 12.23
   },
   "001450.KS": {
    "bilanz": {},
    "name": "HYUNDAI MARINE & FIRE INSURANCE",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 36750.0,
-   "kurs_heimat": 36750.0,
-   "marktkap_mrd": 3132.87,
-   "kgv": 3.87
+   "kurs": 44250.0,
+   "kurs_heimat": 44250.0,
+   "marktkap_mrd": 3772.24,
+   "kgv": 4.66
   },
   "004020.KS": {
    "bilanz": {},
    "name": "HYUNDAI STEEL",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 29450.0,
-   "kurs_heimat": 29450.0,
-   "marktkap_mrd": 3929.98,
-   "kgv": 77.05
+   "kurs": 32550.0,
+   "kurs_heimat": 32550.0,
+   "marktkap_mrd": 4343.66,
+   "kgv": 85.16
   },
   "004800.KS": {
    "bilanz": {},
    "name": "HYOSUNG",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 143700.0,
-   "kurs_heimat": 143700.0,
-   "marktkap_mrd": 2405.6,
-   "kgv": 4.8
+   "kurs": 152000.0,
+   "kurs_heimat": 152000.0,
+   "marktkap_mrd": 2544.54,
+   "kgv": 5.07
   },
   "005940.KS": {
    "bilanz": {},
    "name": "NH INVESTMENT & SECURITIES",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 24150.0,
-   "kurs_heimat": 24150.0,
-   "marktkap_mrd": 9299.91,
-   "kgv": 5.64
+   "kurs": 25450.0,
+   "kurs_heimat": 25450.0,
+   "marktkap_mrd": 9795.73,
+   "kgv": 5.95
   },
   "006360.KS": {
    "bilanz": {},
    "name": "GS Engineering & Construction",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 30300.0,
-   "kurs_heimat": 30300.0,
-   "marktkap_mrd": 2593.12,
-   "kgv": 20.37
+   "kurs": 31800.0,
+   "kurs_heimat": 31800.0,
+   "marktkap_mrd": 2721.49,
+   "kgv": 21.38
   },
   "006400.KS": {
    "bilanz": {},
    "name": "SAMSUNG SDI",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 453500.0,
-   "kurs_heimat": 453500.0,
-   "marktkap_mrd": 36853.75,
-   "kgv": 60.45
+   "kurs": 473500.0,
+   "kurs_heimat": 473500.0,
+   "marktkap_mrd": 36860.3,
+   "kgv": 63.11
   },
   "006800.KS": {
    "bilanz": {},
    "name": "MIRAE ASSET SECURITIES",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 24450.0,
-   "kurs_heimat": 24450.0,
-   "marktkap_mrd": 14459.52,
-   "kgv": 4.65
+   "kurs": 27350.0,
+   "kurs_heimat": 27350.0,
+   "marktkap_mrd": 16140.29,
+   "kgv": 5.2
   },
   "008770.KS": {
    "bilanz": {},
    "name": "HOTEL SHILLA",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 35550.0,
-   "kurs_heimat": 35550.0,
-   "marktkap_mrd": 1414.86,
-   "kgv": 26.76
+   "kurs": 36450.0,
+   "kurs_heimat": 36450.0,
+   "marktkap_mrd": 1450.97,
+   "kgv": 27.44
   },
   "009150.KS": {
    "bilanz": {},
    "name": "SAMSUNG ELECTRO-MECHANICS",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 895000.0,
-   "kurs_heimat": 895000.0,
-   "marktkap_mrd": 67779.48,
-   "kgv": 53.82
+   "kurs": 888000.0,
+   "kurs_heimat": 888000.0,
+   "marktkap_mrd": 67258.54,
+   "kgv": 53.4
   },
   "009830.KS": {
    "bilanz": {},
    "name": "HANWHA SOLUTIONS",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 21950.0,
-   "kurs_heimat": 21950.0,
-   "marktkap_mrd": 4969.95,
+   "kurs": 27300.0,
+   "kurs_heimat": 27300.0,
+   "marktkap_mrd": 6179.48,
    "kgv": null
   },
   "010140.KS": {
@@ -1379,39 +1379,39 @@
    "name": "SAMSUNG HEAVY INDUSTRIES",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 15530.0,
-   "kurs_heimat": 15530.0,
-   "marktkap_mrd": 13666.4,
-   "kgv": 14.83
+   "kurs": 15910.0,
+   "kurs_heimat": 15910.0,
+   "marktkap_mrd": 13587.71,
+   "kgv": 15.2
   },
   "010950.KS": {
    "bilanz": {},
    "name": "S-Oil",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 99100.0,
-   "kurs_heimat": 99100.0,
-   "marktkap_mrd": 11393.48,
-   "kgv": 3.98
+   "kurs": 99500.0,
+   "kurs_heimat": 99500.0,
+   "marktkap_mrd": 11457.38,
+   "kgv": 4.0
   },
   "011070.KS": {
    "bilanz": {},
    "name": "LG INNOTEK",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 317000.0,
-   "kurs_heimat": 317000.0,
-   "marktkap_mrd": 7501.65,
-   "kgv": 11.91
+   "kurs": 355500.0,
+   "kurs_heimat": 355500.0,
+   "marktkap_mrd": 8412.73,
+   "kgv": 13.35
   },
   "011170.KS": {
    "bilanz": {},
    "name": "LOTTE CHEMICAL",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 48550.0,
-   "kurs_heimat": 48550.0,
-   "marktkap_mrd": 2076.75,
+   "kurs": 62000.0,
+   "kurs_heimat": 62000.0,
+   "marktkap_mrd": 2652.08,
    "kgv": null
   },
   "012330.KS": {
@@ -1419,169 +1419,169 @@
    "name": "HYUNDAI MOBIS",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 374000.0,
-   "kurs_heimat": 374000.0,
-   "marktkap_mrd": 33592.89,
-   "kgv": 10.07
+   "kurs": 462500.0,
+   "kurs_heimat": 462500.0,
+   "marktkap_mrd": 41542.02,
+   "kgv": 12.45
   },
   "012450.KS": {
    "bilanz": {},
    "name": "HANWHA AEROSPACE",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 700000.0,
-   "kurs_heimat": 700000.0,
-   "marktkap_mrd": 36094.38,
-   "kgv": 26.23
+   "kurs": 752000.0,
+   "kurs_heimat": 752000.0,
+   "marktkap_mrd": 38775.67,
+   "kgv": 28.18
   },
   "012750.KS": {
    "bilanz": {},
    "name": "S-1 CORPORATION",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 103600.0,
-   "kurs_heimat": 103600.0,
-   "marktkap_mrd": 3936.72,
-   "kgv": 22.75
+   "kurs": 100600.0,
+   "kurs_heimat": 100600.0,
+   "marktkap_mrd": 3401.31,
+   "kgv": 22.09
   },
   "015760.KS": {
    "bilanz": {},
    "name": "KOREA ELECTRIC POWER",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 26500.0,
-   "kurs_heimat": 26500.0,
-   "marktkap_mrd": 13.18,
-   "kgv": 3.46
+   "kurs": 27200.0,
+   "kurs_heimat": 27200.0,
+   "marktkap_mrd": 13.06,
+   "kgv": 3.55
   },
   "016360.KS": {
    "bilanz": {},
    "name": "SAMSUNG SECURITIES",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 78600.0,
-   "kurs_heimat": 78600.0,
-   "marktkap_mrd": 7018.98,
-   "kgv": 4.66
+   "kurs": 79200.0,
+   "kurs_heimat": 79200.0,
+   "marktkap_mrd": 7072.56,
+   "kgv": 4.69
   },
   "017670.KS": {
    "bilanz": {},
    "name": "SK TELECOM",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 71800.0,
-   "kurs_heimat": 71800.0,
-   "marktkap_mrd": 11.96,
-   "kgv": 11.78
+   "kurs": 74500.0,
+   "kurs_heimat": 74500.0,
+   "marktkap_mrd": 12.0,
+   "kgv": 12.23
   },
   "018260.KS": {
    "bilanz": {},
    "name": "SAMSUNG SDS",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 277000.0,
-   "kurs_heimat": 277000.0,
-   "marktkap_mrd": 21433.65,
-   "kgv": 34.63
+   "kurs": 298000.0,
+   "kurs_heimat": 298000.0,
+   "marktkap_mrd": 23050.35,
+   "kgv": 37.25
   },
   "021240.KS": {
    "bilanz": {},
    "name": "COWAY",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 106800.0,
-   "kurs_heimat": 106800.0,
-   "marktkap_mrd": 7489.77,
-   "kgv": 12.15
+   "kurs": 94000.0,
+   "kurs_heimat": 94000.0,
+   "marktkap_mrd": 6592.12,
+   "kgv": 10.7
   },
   "023530.KS": {
    "bilanz": {},
    "name": "LOTTE SHOPPING",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 79300.0,
-   "kurs_heimat": 79300.0,
+   "kurs": 75900.0,
+   "kurs_heimat": 75900.0,
    "marktkap_mrd": null,
-   "kgv": 6.07
+   "kgv": 5.81
   },
   "024110.KS": {
    "bilanz": {},
    "name": "INDUSTRIAL BANK OF KOREA",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 18370.0,
-   "kurs_heimat": 18370.0,
-   "marktkap_mrd": 14648.71,
-   "kgv": 5.94
+   "kurs": 18580.0,
+   "kurs_heimat": 18580.0,
+   "marktkap_mrd": 14816.17,
+   "kgv": 6.0
   },
   "028260.KS": {
    "bilanz": {},
    "name": "SAMSUNG C&T",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 296500.0,
-   "kurs_heimat": 296500.0,
-   "marktkap_mrd": 48355.35,
-   "kgv": 17.42
+   "kurs": 299000.0,
+   "kurs_heimat": 299000.0,
+   "marktkap_mrd": 48765.52,
+   "kgv": 17.57
   },
   "030200.KS": {
    "bilanz": {},
    "name": "KT CORPORATION",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 45300.0,
-   "kurs_heimat": 45300.0,
-   "marktkap_mrd": 8.86,
-   "kgv": 8.88
+   "kurs": 47000.0,
+   "kurs_heimat": 47000.0,
+   "marktkap_mrd": 8.9,
+   "kgv": 9.21
   },
   "032640.KS": {
    "bilanz": {},
    "name": "LG Uplus",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 15340.0,
-   "kurs_heimat": 15340.0,
-   "marktkap_mrd": 6510.72,
-   "kgv": 9.71
+   "kurs": 14960.0,
+   "kurs_heimat": 14960.0,
+   "marktkap_mrd": 6349.44,
+   "kgv": 9.47
   },
   "032830.KS": {
    "bilanz": {},
    "name": "Samsung Life Insurance",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 261000.0,
-   "kurs_heimat": 261000.0,
-   "marktkap_mrd": 52200.0,
-   "kgv": 16.32
+   "kurs": 270000.0,
+   "kurs_heimat": 270000.0,
+   "marktkap_mrd": 54000.0,
+   "kgv": 16.88
   },
   "033780.KS": {
    "bilanz": {},
    "name": "KT&G",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 166200.0,
-   "kurs_heimat": 166200.0,
-   "marktkap_mrd": 17253.29,
-   "kgv": 15.37
+   "kurs": 160500.0,
+   "kurs_heimat": 160500.0,
+   "marktkap_mrd": 16661.57,
+   "kgv": 14.84
   },
   "034020.KS": {
    "bilanz": {},
    "name": "DOOSAN ENERBILITY",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 47750.0,
-   "kurs_heimat": 47750.0,
-   "marktkap_mrd": 30586.79,
-   "kgv": 140.46
+   "kurs": 55800.0,
+   "kurs_heimat": 55800.0,
+   "marktkap_mrd": 35743.31,
+   "kgv": 164.13
   },
   "034220.KS": {
    "bilanz": {},
    "name": "LG Display",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 6900.0,
-   "kurs_heimat": 6900.0,
-   "marktkap_mrd": 2.69,
+   "kurs": 7030.0,
+   "kurs_heimat": 7030.0,
+   "marktkap_mrd": 2.64,
    "kgv": null
   },
   "034730.KS": {
@@ -1589,39 +1589,39 @@
    "name": "SK Inc.",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 572000.0,
-   "kurs_heimat": 572000.0,
-   "marktkap_mrd": 41688.86,
-   "kgv": 2.49
+   "kurs": 520000.0,
+   "kurs_heimat": 520000.0,
+   "marktkap_mrd": 37914.08,
+   "kgv": 2.26
   },
   "036460.KS": {
    "bilanz": {},
    "name": "Korea Gas Corporation",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 36700.0,
-   "kurs_heimat": 36700.0,
-   "marktkap_mrd": 3387.89,
-   "kgv": 4.61
+   "kurs": 36000.0,
+   "kurs_heimat": 36000.0,
+   "marktkap_mrd": 3323.27,
+   "kgv": 4.52
   },
   "036570.KS": {
    "bilanz": {},
    "name": "NC Corporation",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 184500.0,
-   "kurs_heimat": 184500.0,
-   "marktkap_mrd": 3974.87,
-   "kgv": 12.49
+   "kurs": 190400.0,
+   "kurs_heimat": 190400.0,
+   "marktkap_mrd": 4101.98,
+   "kgv": 12.89
   },
   "047040.KS": {
    "bilanz": {},
    "name": "DAEWOO ENGINEERING & CONSTRUCTION",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 11370.0,
-   "kurs_heimat": 11370.0,
-   "marktkap_mrd": 4671.77,
+   "kurs": 11720.0,
+   "kurs_heimat": 11720.0,
+   "marktkap_mrd": 4815.58,
    "kgv": null
   },
   "047810.KS": {
@@ -1629,19 +1629,19 @@
    "name": "KOREA AEROSPACE INDUSTRIES",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 101500.0,
-   "kurs_heimat": 101500.0,
-   "marktkap_mrd": 9893.72,
-   "kgv": 62.28
+   "kurs": 111300.0,
+   "kurs_heimat": 111300.0,
+   "marktkap_mrd": 10848.98,
+   "kgv": 68.29
   },
   "051900.KS": {
    "bilanz": {},
    "name": "LG H&H",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 251500.0,
-   "kurs_heimat": 251500.0,
-   "marktkap_mrd": 3969.67,
+   "kurs": 238500.0,
+   "kurs_heimat": 238500.0,
+   "marktkap_mrd": 3770.6,
    "kgv": null
   },
   "051910.KS": {
@@ -1649,9 +1649,9 @@
    "name": "LG CHEM",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 246000.0,
-   "kurs_heimat": 246000.0,
-   "marktkap_mrd": 18206.02,
+   "kurs": 288000.0,
+   "kurs_heimat": 288000.0,
+   "marktkap_mrd": 21299.56,
    "kgv": null
   },
   "066570.KS": {
@@ -1659,89 +1659,89 @@
    "name": "LG ELECTRONICS",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 145700.0,
-   "kurs_heimat": 145700.0,
-   "marktkap_mrd": 24641.56,
-   "kgv": 19.81
+   "kurs": 168200.0,
+   "kurs_heimat": 168200.0,
+   "marktkap_mrd": 28327.07,
+   "kgv": 22.87
   },
   "068270.KS": {
    "bilanz": {},
    "name": "Celltrion",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 217500.0,
-   "kurs_heimat": 217500.0,
-   "marktkap_mrd": 50488.1,
-   "kgv": 37.93
+   "kurs": 232500.0,
+   "kurs_heimat": 232500.0,
+   "marktkap_mrd": 53970.02,
+   "kgv": 40.55
   },
   "071050.KS": {
    "bilanz": {},
    "name": "Korea Investment Holdings",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 144400.0,
-   "kurs_heimat": 144400.0,
-   "marktkap_mrd": 8682.1,
-   "kgv": 3.0
+   "kurs": 154100.0,
+   "kurs_heimat": 154100.0,
+   "marktkap_mrd": 9302.97,
+   "kgv": 3.2
   },
   "078930.KS": {
    "bilanz": {},
    "name": "GS Holdings",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 84500.0,
-   "kurs_heimat": 84500.0,
-   "marktkap_mrd": 7938.83,
-   "kgv": 3.05
+   "kurs": 70900.0,
+   "kurs_heimat": 70900.0,
+   "marktkap_mrd": 6676.89,
+   "kgv": 2.56
   },
   "086280.KS": {
    "bilanz": {},
    "name": "HYUNDAI GLOVIS",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 213000.0,
-   "kurs_heimat": 213000.0,
-   "marktkap_mrd": 15975.0,
-   "kgv": 9.27
+   "kurs": 228500.0,
+   "kurs_heimat": 228500.0,
+   "marktkap_mrd": 17137.5,
+   "kgv": 9.94
   },
   "086790.KS": {
    "bilanz": {},
    "name": "Hana Financial Group",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 114000.0,
-   "kurs_heimat": 114000.0,
-   "marktkap_mrd": 30675.6,
-   "kgv": 7.61
+   "kurs": 113800.0,
+   "kurs_heimat": 113800.0,
+   "marktkap_mrd": 30621.77,
+   "kgv": 7.59
   },
   "090430.KS": {
    "bilanz": {},
    "name": "AMOREPACIFIC",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 142400.0,
-   "kurs_heimat": 142400.0,
-   "marktkap_mrd": 8756.03,
-   "kgv": 35.56
+   "kurs": 134800.0,
+   "kurs_heimat": 134800.0,
+   "marktkap_mrd": 8289.46,
+   "kgv": 33.66
   },
   "096770.KS": {
    "bilanz": {},
    "name": "SK Innovation",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 94500.0,
-   "kurs_heimat": 94500.0,
-   "marktkap_mrd": 16040.8,
-   "kgv": 11.57
+   "kurs": 99700.0,
+   "kurs_heimat": 99700.0,
+   "marktkap_mrd": 16923.21,
+   "kgv": 12.2
   },
   "097950.KS": {
    "bilanz": {},
    "name": "CJ CHEILJEDANG",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 188400.0,
-   "kurs_heimat": 188400.0,
-   "marktkap_mrd": 2974.42,
+   "kurs": 190300.0,
+   "kurs_heimat": 190300.0,
+   "marktkap_mrd": 3007.79,
    "kgv": null
   },
   "128940.KS": {
@@ -1749,39 +1749,39 @@
    "name": "Hanmi Pharm",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 453500.0,
-   "kurs_heimat": 453500.0,
-   "marktkap_mrd": 5771.09,
-   "kgv": 30.44
+   "kurs": 451500.0,
+   "kurs_heimat": 451500.0,
+   "marktkap_mrd": 5745.64,
+   "kgv": 30.3
   },
   "138930.KS": {
    "bilanz": {},
    "name": "BNK Financial Group",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 13010.0,
-   "kurs_heimat": 13010.0,
-   "marktkap_mrd": 3991.98,
-   "kgv": 6.23
+   "kurs": 13520.0,
+   "kurs_heimat": 13520.0,
+   "marktkap_mrd": 4148.47,
+   "kgv": 6.47
   },
   "139130.KS": {
    "bilanz": {},
    "name": "iM Financial Group",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 15500.0,
-   "kurs_heimat": 15500.0,
-   "marktkap_mrd": 2428.36,
-   "kgv": 6.31
+   "kurs": 16150.0,
+   "kurs_heimat": 16150.0,
+   "marktkap_mrd": 2530.2,
+   "kgv": 6.58
   },
   "139480.KS": {
    "bilanz": {},
    "name": "E-MART",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 73300.0,
-   "kurs_heimat": 73300.0,
-   "marktkap_mrd": 1980.47,
+   "kurs": 77200.0,
+   "kurs_heimat": 77200.0,
+   "marktkap_mrd": 2085.84,
    "kgv": null
   },
   "161390.KS": {
@@ -1789,59 +1789,59 @@
    "name": "HANKOOK TIRE & TECHNOLOGY",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 59900.0,
-   "kurs_heimat": 59900.0,
-   "marktkap_mrd": 7420.11,
-   "kgv": 6.98
+   "kurs": 64500.0,
+   "kurs_heimat": 64500.0,
+   "marktkap_mrd": 7989.94,
+   "kgv": 7.52
   },
   "251270.KS": {
    "bilanz": {},
    "name": "Netmarble",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 31550.0,
-   "kurs_heimat": 31550.0,
-   "marktkap_mrd": 2566.31,
-   "kgv": 6.77
+   "kurs": 32800.0,
+   "kurs_heimat": 32800.0,
+   "marktkap_mrd": 2667.99,
+   "kgv": 7.04
   },
   "267250.KS": {
    "bilanz": {},
    "name": "HD HYUNDAI",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 154400.0,
-   "kurs_heimat": 154400.0,
-   "marktkap_mrd": 12196.53,
-   "kgv": 3.5
+   "kurs": 156700.0,
+   "kurs_heimat": 156700.0,
+   "marktkap_mrd": 12378.21,
+   "kgv": 3.55
   },
   "271560.KS": {
    "bilanz": {},
    "name": "ORION",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 118400.0,
-   "kurs_heimat": 118400.0,
-   "marktkap_mrd": 4680.21,
-   "kgv": 12.6
+   "kurs": 118900.0,
+   "kurs_heimat": 118900.0,
+   "marktkap_mrd": 4699.97,
+   "kgv": 12.65
   },
   "282330.KS": {
    "bilanz": {},
    "name": "BGF retail",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 137200.0,
-   "kurs_heimat": 137200.0,
-   "marktkap_mrd": 2371.35,
-   "kgv": 11.28
+   "kurs": 143900.0,
+   "kurs_heimat": 143900.0,
+   "marktkap_mrd": 2485.87,
+   "kgv": 11.83
   },
   "302440.KS": {
    "bilanz": {},
    "name": "SK Bioscience",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 37250.0,
-   "kurs_heimat": 37250.0,
-   "marktkap_mrd": 2922.51,
+   "kurs": 39600.0,
+   "kurs_heimat": 39600.0,
+   "marktkap_mrd": 3106.88,
    "kgv": null
   },
   "329180.KS": {
@@ -1849,39 +1849,39 @@
    "name": "HD HYUNDAI HEAVY INDUSTRIES",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 259500.0,
-   "kurs_heimat": 259500.0,
-   "marktkap_mrd": 27237.43,
-   "kgv": 11.16
+   "kurs": 281000.0,
+   "kurs_heimat": 281000.0,
+   "marktkap_mrd": 29494.1,
+   "kgv": 12.09
   },
   "402340.KS": {
    "bilanz": {},
    "name": "SK Square",
    "land": "Südkorea",
    "waehrung": "KRW",
-   "kurs": 680000.0,
-   "kurs_heimat": 680000.0,
-   "marktkap_mrd": 89708.32,
-   "kgv": 2.1
+   "kurs": 684000.0,
+   "kurs_heimat": 684000.0,
+   "marktkap_mrd": 90235.95,
+   "kgv": 2.11
   },
   "000001.SZ": {
    "bilanz": {},
    "name": "Ping An Bank",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 12.1,
-   "kurs_heimat": 12.1,
-   "marktkap_mrd": 234.81,
-   "kgv": 5.65
+   "kurs": 12.14,
+   "kurs_heimat": 12.14,
+   "marktkap_mrd": 235.59,
+   "kgv": 5.67
   },
   "000002.SZ": {
    "bilanz": {},
    "name": "China Vanke",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 3.03,
-   "kurs_heimat": 3.03,
-   "marktkap_mrd": 39.43,
+   "kurs": 2.31,
+   "kurs_heimat": 2.31,
+   "marktkap_mrd": 29.88,
    "kgv": null
   },
   "000333.SZ": {
@@ -1889,79 +1889,79 @@
    "name": "Midea Group",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 93.31,
-   "kurs_heimat": 93.31,
-   "marktkap_mrd": 830.49,
-   "kgv": 14.84
+   "kurs": 94.12,
+   "kurs_heimat": 94.12,
+   "marktkap_mrd": 833.17,
+   "kgv": 14.97
   },
   "000568.SZ": {
    "bilanz": {},
    "name": "Luzhou Laojiao",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 90.65,
-   "kurs_heimat": 90.65,
-   "marktkap_mrd": 133.43,
-   "kgv": 23.24
+   "kurs": 93.6,
+   "kurs_heimat": 93.6,
+   "marktkap_mrd": 137.77,
+   "kgv": 24.0
   },
   "000651.SZ": {
    "bilanz": {},
    "name": "Gree Electric Appliances",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 39.75,
-   "kurs_heimat": 39.75,
-   "marktkap_mrd": 222.66,
-   "kgv": 8.98
+   "kurs": 39.33,
+   "kurs_heimat": 39.33,
+   "marktkap_mrd": 220.3,
+   "kgv": 8.88
   },
   "002352.SZ": {
    "bilanz": {},
    "name": "S.F. Holding",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 33.29,
-   "kurs_heimat": 33.29,
-   "marktkap_mrd": 181.31,
-   "kgv": 15.33
+   "kurs": 35.03,
+   "kurs_heimat": 35.03,
+   "marktkap_mrd": 165.29,
+   "kgv": 16.13
   },
   "002371.SZ": {
    "bilanz": {},
    "name": "NAURA Technology",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 521.99,
-   "kurs_heimat": 521.99,
-   "marktkap_mrd": 378.8,
-   "kgv": 65.47
+   "kurs": 518.6,
+   "kurs_heimat": 518.6,
+   "marktkap_mrd": 376.34,
+   "kgv": 65.05
   },
   "002415.SZ": {
    "bilanz": {},
    "name": "Hikvision",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 34.78,
-   "kurs_heimat": 34.78,
-   "marktkap_mrd": 318.75,
-   "kgv": 17.92
+   "kurs": 37.77,
+   "kurs_heimat": 37.77,
+   "marktkap_mrd": 346.16,
+   "kgv": 19.46
   },
   "002475.SZ": {
    "bilanz": {},
    "name": "Luxshare Precision",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 44.75,
-   "kurs_heimat": 44.75,
-   "marktkap_mrd": 412.37,
-   "kgv": 18.46
+   "kurs": 48.94,
+   "kurs_heimat": 48.94,
+   "marktkap_mrd": 420.51,
+   "kgv": 20.19
   },
   "002714.SZ": {
    "bilanz": {},
    "name": "Muyuan Foods",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 44.36,
-   "kurs_heimat": 44.36,
-   "marktkap_mrd": 242.33,
+   "kurs": 41.85,
+   "kurs_heimat": 41.85,
+   "marktkap_mrd": 228.62,
    "kgv": null
   },
   "0241.HK": {
@@ -1969,139 +1969,139 @@
    "name": "Ali Health",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 2.73,
-   "kurs_heimat": 2.73,
-   "marktkap_mrd": 44.16,
-   "kgv": 21.18
+   "kurs": 2.7,
+   "kurs_heimat": 2.7,
+   "marktkap_mrd": 43.67,
+   "kgv": 20.92
   },
   "0728.HK": {
    "bilanz": {},
    "name": "China Telecom",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 4.33,
-   "kurs_heimat": 4.33,
-   "marktkap_mrd": 687.63,
-   "kgv": 10.66
+   "kurs": 4.72,
+   "kurs_heimat": 4.72,
+   "marktkap_mrd": 721.84,
+   "kgv": 12.86
   },
   "0762.HK": {
    "bilanz": {},
    "name": "China Unicom HK",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 4.97,
-   "kurs_heimat": 4.97,
-   "marktkap_mrd": 152.23,
-   "kgv": 9.21
+   "kurs": 5.38,
+   "kurs_heimat": 5.38,
+   "marktkap_mrd": 164.47,
+   "kgv": 9.94
   },
   "0819.HK": {
    "bilanz": {},
    "name": "Tianneng Power",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 2.93,
-   "kurs_heimat": 2.93,
-   "marktkap_mrd": 3.29,
-   "kgv": 3.12
+   "kurs": 2.94,
+   "kurs_heimat": 2.94,
+   "marktkap_mrd": 3.31,
+   "kgv": 3.13
   },
   "1405.HK": {
    "bilanz": {},
    "name": "DPC Dash",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 35.74,
-   "kurs_heimat": 35.74,
-   "marktkap_mrd": 4.7,
-   "kgv": 25.97
+   "kurs": 35.02,
+   "kurs_heimat": 35.02,
+   "marktkap_mrd": 4.61,
+   "kgv": 25.41
   },
   "2190.HK": {
    "bilanz": {},
    "name": "Zylox-Tonbridge",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 19.91,
-   "kurs_heimat": 19.91,
-   "marktkap_mrd": 6.57,
-   "kgv": 17.77
+   "kurs": 20.3,
+   "kurs_heimat": 20.3,
+   "marktkap_mrd": 6.7,
+   "kgv": 18.1
   },
   "2373.HK": {
    "bilanz": {},
    "name": "Beautyfarm Medical",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 19.19,
-   "kurs_heimat": 19.19,
-   "marktkap_mrd": 4.74,
-   "kgv": 10.1
+   "kurs": 18.87,
+   "kurs_heimat": 18.87,
+   "marktkap_mrd": 4.66,
+   "kgv": 9.94
   },
   "2409.HK": {
    "bilanz": {},
    "name": "Seacon",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 5.38,
-   "kurs_heimat": 5.38,
-   "marktkap_mrd": 2.69,
-   "kgv": 7.67
+   "kurs": 5.36,
+   "kurs_heimat": 5.36,
+   "marktkap_mrd": 2.68,
+   "kgv": 7.64
   },
   "2585.HK": {
    "bilanz": {},
    "name": "Mokingran",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 30.98,
-   "kurs_heimat": 30.98,
-   "marktkap_mrd": 8.46,
-   "kgv": 37.85
+   "kurs": 28.48,
+   "kurs_heimat": 28.48,
+   "marktkap_mrd": 7.78,
+   "kgv": 34.79
   },
   "300308.SZ": {
    "bilanz": {},
    "name": "Zhongji Innolight",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 416.75,
-   "kurs_heimat": 416.75,
-   "marktkap_mrd": 568.2,
-   "kgv": 18.19
+   "kurs": 364.79,
+   "kurs_heimat": 364.79,
+   "marktkap_mrd": 502.49,
+   "kgv": 15.92
   },
   "300750.SZ": {
    "bilanz": {},
    "name": "CATL",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 206.34,
-   "kurs_heimat": 206.34,
-   "marktkap_mrd": 1128.65,
-   "kgv": 10.73
+   "kurs": 214.77,
+   "kurs_heimat": 214.77,
+   "marktkap_mrd": 1186.15,
+   "kgv": 11.17
   },
   "300999.SZ": {
    "bilanz": {},
    "name": "Yihai Kerry Arawana",
    "land": "China",
    "waehrung": "CNY",
-   "kurs": 25.53,
-   "kurs_heimat": 25.53,
-   "marktkap_mrd": 138.41,
-   "kgv": 43.0
+   "kurs": 24.61,
+   "kurs_heimat": 24.61,
+   "marktkap_mrd": 133.43,
+   "kgv": 41.45
   },
   "3319.HK": {
    "bilanz": {},
    "name": "A-Living",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 1.82,
-   "kurs_heimat": 1.82,
-   "marktkap_mrd": 2.58,
-   "kgv": 30.77
+   "kurs": 2.42,
+   "kurs_heimat": 2.42,
+   "marktkap_mrd": 3.43,
+   "kgv": 40.86
   },
   "3383.HK": {
    "bilanz": {},
    "name": "Agile Group",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 0.12,
-   "kurs_heimat": 0.12,
-   "marktkap_mrd": 0.58,
+   "kurs": 0.08,
+   "kurs_heimat": 0.08,
+   "marktkap_mrd": 0.4,
    "kgv": null
   },
   "3650.HK": {
@@ -2109,9 +2109,9 @@
    "name": "Keep",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 0.93,
-   "kurs_heimat": 0.93,
-   "marktkap_mrd": 0.45,
+   "kurs": 0.89,
+   "kurs_heimat": 0.89,
+   "marktkap_mrd": 0.43,
    "kgv": null
   },
   "600016.SS": {
@@ -2119,259 +2119,259 @@
    "name": "China Minsheng Banking",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 2.92,
-   "kurs_heimat": 2.92,
-   "marktkap_mrd": 166.61,
-   "kgv": 4.37
+   "kurs": 3.19,
+   "kurs_heimat": 3.19,
+   "marktkap_mrd": 174.39,
+   "kgv": 4.77
   },
   "600028.SS": {
    "bilanz": {},
    "name": "Sinopec",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 4.39,
-   "kurs_heimat": 4.39,
-   "marktkap_mrd": 734.74,
-   "kgv": 11.12
+   "kurs": 4.76,
+   "kurs_heimat": 4.76,
+   "marktkap_mrd": 795.76,
+   "kgv": 12.04
   },
   "600030.SS": {
    "bilanz": {},
    "name": "CITIC Securities",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 20.38,
-   "kurs_heimat": 20.38,
-   "marktkap_mrd": 435.7,
-   "kgv": 6.68
+   "kurs": 20.42,
+   "kurs_heimat": 20.42,
+   "marktkap_mrd": 440.12,
+   "kgv": 6.69
   },
   "600036.SS": {
    "bilanz": {},
    "name": "China Merchants Bank",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 51.85,
-   "kurs_heimat": 51.85,
-   "marktkap_mrd": 1261.72,
-   "kgv": 7.56
+   "kurs": 55.55,
+   "kurs_heimat": 55.55,
+   "marktkap_mrd": 1362.61,
+   "kgv": 8.09
   },
   "600276.SS": {
    "bilanz": {},
    "name": "Jiangsu Hengrui Pharmaceuticals",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 46.36,
-   "kurs_heimat": 46.36,
-   "marktkap_mrd": 377.58,
-   "kgv": 33.93
+   "kurs": 40.74,
+   "kurs_heimat": 40.74,
+   "marktkap_mrd": 339.98,
+   "kgv": 29.78
   },
   "600585.SS": {
    "bilanz": {},
    "name": "Anhui Conch Cement",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 17.65,
-   "kurs_heimat": 17.65,
-   "marktkap_mrd": 107.25,
-   "kgv": 12.12
+   "kurs": 17.56,
+   "kurs_heimat": 17.56,
+   "marktkap_mrd": 105.92,
+   "kgv": 12.04
   },
   "601088.SS": {
    "bilanz": {},
    "name": "China Shenhua Energy",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 39.3,
-   "kurs_heimat": 39.3,
-   "marktkap_mrd": 1216.52,
-   "kgv": 11.84
+   "kurs": 43.06,
+   "kurs_heimat": 43.06,
+   "marktkap_mrd": 1294.9,
+   "kgv": 12.96
   },
   "601186.SS": {
    "bilanz": {},
    "name": "China Railway Construction",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 3.84,
-   "kurs_heimat": 3.84,
-   "marktkap_mrd": 88.73,
-   "kgv": 4.22
+   "kurs": 4.04,
+   "kurs_heimat": 4.04,
+   "marktkap_mrd": 93.34,
+   "kgv": 4.43
   },
   "601211.SS": {
    "bilanz": {},
    "name": "Guotai Junan Securities",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 11.81,
-   "kurs_heimat": 11.81,
-   "marktkap_mrd": 295.28,
-   "kgv": 5.53
+   "kurs": 12.26,
+   "kurs_heimat": 12.26,
+   "marktkap_mrd": 296.14,
+   "kgv": 5.73
   },
   "601288.SS": {
    "bilanz": {},
    "name": "Agricultural Bank of China",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 6.43,
-   "kurs_heimat": 6.43,
-   "marktkap_mrd": 2956.61,
-   "kgv": 6.52
+   "kurs": 7.2,
+   "kurs_heimat": 7.2,
+   "marktkap_mrd": 3209.39,
+   "kgv": 7.29
   },
   "601318.SS": {
    "bilanz": {},
    "name": "Ping An Insurance",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 51.25,
-   "kurs_heimat": 51.25,
-   "marktkap_mrd": 1066.05,
-   "kgv": 1.85
+   "kurs": 52.65,
+   "kurs_heimat": 52.65,
+   "marktkap_mrd": 1096.86,
+   "kgv": 8.97
   },
   "601328.SS": {
    "bilanz": {},
    "name": "Bank of Communications",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 8.32,
-   "kurs_heimat": 8.32,
-   "marktkap_mrd": 837.43,
-   "kgv": 6.17
+   "kurs": 9.02,
+   "kurs_heimat": 9.02,
+   "marktkap_mrd": 898.63,
+   "kgv": 6.68
   },
   "601336.SS": {
    "bilanz": {},
    "name": "New China Life Insurance",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 34.64,
-   "kurs_heimat": 34.64,
-   "marktkap_mrd": 163.07,
-   "kgv": 2.08
+   "kurs": 36.98,
+   "kurs_heimat": 36.98,
+   "marktkap_mrd": 165.79,
+   "kgv": 2.22
   },
   "601390.SS": {
    "bilanz": {},
    "name": "China Railway Group",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 2.81,
-   "kurs_heimat": 2.81,
-   "marktkap_mrd": 118.1,
-   "kgv": 3.16
+   "kurs": 2.97,
+   "kurs_heimat": 2.97,
+   "marktkap_mrd": 119.95,
+   "kgv": 3.35
   },
   "601398.SS": {
    "bilanz": {},
    "name": "ICBC",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 7.52,
-   "kurs_heimat": 7.52,
-   "marktkap_mrd": 3476.87,
-   "kgv": 6.29
+   "kurs": 8.17,
+   "kurs_heimat": 8.17,
+   "marktkap_mrd": 3590.11,
+   "kgv": 6.64
   },
   "601601.SS": {
    "bilanz": {},
    "name": "China Pacific Insurance",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 26.54,
-   "kurs_heimat": 26.54,
-   "marktkap_mrd": 338.15,
-   "kgv": 5.15
+   "kurs": 27.56,
+   "kurs_heimat": 27.56,
+   "marktkap_mrd": 340.49,
+   "kgv": 5.34
   },
   "601628.SS": {
    "bilanz": {},
    "name": "China Life Insurance",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 22.78,
-   "kurs_heimat": 22.78,
-   "marktkap_mrd": 1038.36,
-   "kgv": 2.22
+   "kurs": 23.46,
+   "kurs_heimat": 23.46,
+   "marktkap_mrd": 1025.9,
+   "kgv": 2.28
   },
   "601800.SS": {
    "bilanz": {},
    "name": "China Communications Construction",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 2.95,
-   "kurs_heimat": 2.95,
-   "marktkap_mrd": 98.66,
-   "kgv": 2.91
+   "kurs": 3.2,
+   "kurs_heimat": 3.2,
+   "marktkap_mrd": 107.44,
+   "kgv": 3.16
   },
   "601818.SS": {
    "bilanz": {},
    "name": "China Everbright Bank",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 2.8,
-   "kurs_heimat": 2.8,
-   "marktkap_mrd": 208.93,
-   "kgv": 5.62
+   "kurs": 2.98,
+   "kurs_heimat": 2.98,
+   "marktkap_mrd": 215.36,
+   "kgv": 5.99
   },
   "601857.SS": {
    "bilanz": {},
    "name": "PetroChina",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 9.16,
-   "kurs_heimat": 9.16,
-   "marktkap_mrd": 2464.41,
-   "kgv": 7.66
+   "kurs": 10.07,
+   "kurs_heimat": 10.07,
+   "marktkap_mrd": 2696.64,
+   "kgv": 8.41
   },
   "603259.SS": {
    "bilanz": {},
    "name": "WuXi AppTec",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 184.2,
-   "kurs_heimat": 184.2,
-   "marktkap_mrd": 525.32,
-   "kgv": 17.46
+   "kurs": 210.4,
+   "kurs_heimat": 210.4,
+   "marktkap_mrd": 587.95,
+   "kgv": 19.91
   },
   "603288.SS": {
    "bilanz": {},
    "name": "Foshan Haitian",
    "land": "China",
    "waehrung": "HKD",
-   "kurs": 28.78,
-   "kurs_heimat": 28.78,
-   "marktkap_mrd": 249.68,
-   "kgv": 19.16
+   "kurs": 28.58,
+   "kurs_heimat": 28.58,
+   "marktkap_mrd": 236.58,
+   "kgv": 19.0
   },
   "6806.HK": {
    "bilanz": {},
    "name": "Shenwan Hongyuan",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 2.09,
-   "kurs_heimat": 2.09,
-   "marktkap_mrd": 119.42,
-   "kgv": 4.06
+   "kurs": 2.11,
+   "kurs_heimat": 2.11,
+   "marktkap_mrd": 119.41,
+   "kgv": 4.11
   },
   "6929.HK": {
    "bilanz": {},
    "name": "OrbusNeich",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 3.8,
-   "kurs_heimat": 3.8,
-   "marktkap_mrd": 3.15,
-   "kgv": 9.14
+   "kurs": 6.08,
+   "kurs_heimat": 6.08,
+   "marktkap_mrd": 5.03,
+   "kgv": 14.62
   },
   "9668.HK": {
    "bilanz": {},
    "name": "Bank of Bohai",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 0.67,
-   "kurs_heimat": 0.67,
-   "marktkap_mrd": 11.9,
-   "kgv": 1.83
+   "kurs": 0.52,
+   "kurs_heimat": 0.52,
+   "marktkap_mrd": 9.15,
+   "kgv": 1.41
   },
   "9869.HK": {
    "bilanz": {},
    "name": "Helens",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 0.69,
-   "kurs_heimat": 0.69,
-   "marktkap_mrd": 0.87,
+   "kurs": 0.59,
+   "kurs_heimat": 0.59,
+   "marktkap_mrd": 0.75,
    "kgv": null
   },
   "9969.HK": {
@@ -2379,70 +2379,70 @@
    "name": "InnoCare",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 10.74,
-   "kurs_heimat": 10.74,
-   "marktkap_mrd": 23.79,
-   "kgv": 17.21
+   "kurs": 10.21,
+   "kurs_heimat": 10.21,
+   "marktkap_mrd": 22.56,
+   "kgv": 16.34
   },
   "0053.HK": {
    "bilanz": {},
    "name": "Guoco Group",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 64.0,
-   "kurs_heimat": 64.0,
-   "marktkap_mrd": 21.06,
-   "kgv": 6.48
+   "kurs": 61.2,
+   "kurs_heimat": 61.2,
+   "marktkap_mrd": 20.14,
+   "kgv": 6.2
   },
   "0558.HK": {
    "bilanz": {},
    "name": "LK Technology",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 0.83,
-   "kurs_heimat": 0.83,
-   "marktkap_mrd": 1.13,
-   "kgv": 29.74
+   "kurs": 0.82,
+   "kurs_heimat": 0.82,
+   "marktkap_mrd": 1.11,
+   "kgv": null
   },
   "0883.HK": {
    "bilanz": {},
    "name": "CNOOC",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 21.04,
-   "kurs_heimat": 21.04,
-   "marktkap_mrd": 1039.9,
-   "kgv": 6.16
+   "kurs": 22.24,
+   "kurs_heimat": 22.24,
+   "marktkap_mrd": 1100.13,
+   "kgv": 6.5
   },
   "0941.HK": {
    "bilanz": {},
    "name": "China Mobile",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 77.15,
-   "kurs_heimat": 77.15,
-   "marktkap_mrd": 239.7,
-   "kgv": 11.23
+   "kurs": 80.3,
+   "kurs_heimat": 80.3,
+   "marktkap_mrd": 237.98,
+   "kgv": 11.67
   },
   "1519.HK": {
    "bilanz": {},
    "name": "J&T Express",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 8.61,
-   "kurs_heimat": 8.61,
-   "marktkap_mrd": 81.89,
-   "kgv": 27.81
+   "kurs": 8.7,
+   "kurs_heimat": 8.7,
+   "marktkap_mrd": 83.03,
+   "kgv": 28.1
   },
   "0981.HK": {
    "bilanz": {},
    "name": "SMIC",
    "land": "Hongkong",
    "waehrung": "HKD",
-   "kurs": 50.05,
-   "kurs_heimat": 50.05,
-   "marktkap_mrd": 670.59,
-   "kgv": 40.91
+   "kurs": 42.6,
+   "kurs_heimat": 42.6,
+   "marktkap_mrd": 582.1,
+   "kgv": 34.81
   }
  }
 }
