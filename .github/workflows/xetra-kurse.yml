@@ -10,6 +10,8 @@ on:
       - "tools/sieben_punkte.py"
       - "data/sieben-punkte-liste.json"
       - "data/dividenden-korrekturen.json"
+      - "data/dividenden-reihen.json"
+      - "tools/dividenden_reihen.py"
       - "data/kurse/isin-fest.json"
   schedule:
     - cron: "37 5,17 * * *"   # zweimal täglich, damit keine Tagesdatei verloren geht (bleibt nur rund einen Tag online)

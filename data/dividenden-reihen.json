@@ -1,0 +1,180 @@
+{
+ "hinweis": "Recherchierte ordentliche Jahresdividende je Aktie (Berichtswährung) für Firmen, bei denen die Berichtsdaten nur eine Teilzahlung oder einen falsch berechneten Wert enthalten. Jahr = Jahr, in dem das Geschäftsjahr endet. Ersetzt in tools/dividenden_reihen.py die ganze Reihe.",
+ "firmen": {
+  "KPN.AS": {
+   "jahre": {
+    "2020": 0.13,
+    "2021": 0.136,
+    "2022": 0.143,
+    "2023": 0.15,
+    "2024": 0.17,
+    "2025": 0.182
+   },
+   "text": "Summe aus Zwischen- und Schlussdividende",
+   "quelle": "https://www.marketscreener.com/quote/stock/KONINKLIJKE-KPN-N-V-445349/valuation-dividend/",
+   "stand": "2027-01-01"
+  },
+  "TEL.OL": {
+   "jahre": {
+    "2020": 9.0,
+    "2021": 9.3,
+    "2022": 9.4,
+    "2023": 9.5,
+    "2024": 9.6,
+    "2025": 9.7
+   },
+   "text": "Vorschläge des Vorstands je Geschäftsjahr",
+   "quelle": "https://www.telenor.com/investors/",
+   "stand": "2027-01-01"
+  },
+  "ASSA-B.ST": {
+   "jahre": {
+    "2020": 3.9,
+    "2021": 4.2,
+    "2022": 4.8,
+    "2023": 5.4,
+    "2024": 5.9,
+    "2025": 6.4
+   },
+   "text": "Mehrjahresübersicht der Firma",
+   "quelle": "https://www.assaabloy.com/group/en/investors/assa-abloy-share/data-per-share",
+   "stand": "2027-01-01"
+  },
+  "CAP.PA": {
+   "jahre": {
+    "2020": 1.95,
+    "2021": 2.4,
+    "2022": 3.25,
+    "2023": 3.4,
+    "2024": 3.4,
+    "2025": 3.4
+   },
+   "text": "Dividende je Geschäftsjahr",
+   "quelle": "https://reports.capgemini.com/2024/en/doc/article/25/",
+   "stand": "2027-01-01"
+  },
+  "ORA.PA": {
+   "jahre": {
+    "2020": 0.7,
+    "2021": 0.7,
+    "2022": 0.7,
+    "2023": 0.72,
+    "2024": 0.75,
+    "2025": 0.75
+   },
+   "text": "ohne einmalige 0,20 € für 2020",
+   "quelle": "https://www.orange.com/en/finance/orange-share/orange-shares-dividends-and-analyst-consensus",
+   "stand": "2027-01-01"
+  },
+  "ELE.MC": {
+   "jahre": {
+    "2020": 2.0136,
+    "2021": 1.4372,
+    "2022": 1.5854,
+    "2023": 1.0,
+    "2024": 1.3177,
+    "2025": 1.584
+   },
+   "text": "Summe aus Abschlag und Restzahlung",
+   "quelle": "https://www.endesa.com/en/shareholders-and-investors/the-share/shareholder-remuneration",
+   "stand": "2027-01-01"
+  },
+  "REP.MC": {
+   "jahre": {
+    "2021": 0.63,
+    "2022": 0.7,
+    "2023": 0.9,
+    "2024": 0.975,
+    "2025": 0.975
+   },
+   "text": "Summe der beiden Barzahlungen",
+   "quelle": "https://ca.marketscreener.com/quote/stock/REPSOL-S-A-75044/valuation-dividend/",
+   "stand": "2027-01-01"
+  },
+  "SSE.L": {
+   "jahre": {
+    "2021": 0.81,
+    "2022": 0.857,
+    "2023": 0.967,
+    "2024": 0.6,
+    "2025": 0.642,
+    "2026": 0.687
+   },
+   "text": "Geschäftsjahr bis 31. März, in Pfund; 2024 planmäßig neu angesetzt",
+   "quelle": "https://www.investegate.co.uk/announcement/rns/sse--sse/preliminary-results-/9588674",
+   "stand": "2027-01-01"
+  },
+  "AKZA.AS": {
+   "jahre": {
+    "2020": 1.95,
+    "2021": 1.98,
+    "2022": 1.98,
+    "2023": 1.98,
+    "2024": 1.98,
+    "2025": 1.98
+   },
+   "text": "Summe aus Zwischen- und Schlussdividende",
+   "quelle": "https://www.akzonobel.com/en/investors/dividend",
+   "stand": "2027-01-01"
+  },
+  "WKL.AS": {
+   "jahre": {
+    "2020": 1.36,
+    "2021": 1.57,
+    "2022": 1.81,
+    "2023": 2.08,
+    "2024": 2.33,
+    "2025": 2.52
+   },
+   "text": "Summe aus Zwischen- und Schlussdividende",
+   "quelle": "https://www.wolterskluwer.com/en/investors/equity-and-debt-information/dividend-policy",
+   "stand": "2027-01-01"
+  },
+  "GALP.LS": {
+   "jahre": {
+    "2020": 0.35,
+    "2021": 0.5,
+    "2022": 0.52,
+    "2023": 0.54,
+    "2024": 0.62,
+    "2025": 0.64
+   },
+   "text": "Summe aus Zwischen- und Schlussdividende",
+   "quelle": "https://www.galp.com/corp/en/investors/value-proposition",
+   "stand": "2027-01-01"
+  },
+  "NN.AS": {
+   "jahre": {
+    "2021": 2.49,
+    "2022": 2.79,
+    "2023": 3.2,
+    "2024": 3.44,
+    "2025": 3.88
+   },
+   "text": "Summe aus Zwischen- und Schlussdividende",
+   "quelle": "https://uk.marketscreener.com/quote/stock/NN-GROUP-N-V-16805129/finances-income-statement/",
+   "stand": "2027-01-01"
+  },
+  "ASRNL.AS": {
+   "jahre": {
+    "2024": 3.12,
+    "2025": 3.41
+   },
+   "text": "Summe aus Zwischen- und Schlussdividende",
+   "quelle": "https://www.asrnl.com/investor-relations/shareholders/dividend-policy",
+   "stand": "2027-01-01"
+  },
+  "BT-A.L": {
+   "jahre": {
+    "2022": 0.077,
+    "2023": 0.077,
+    "2024": 0.08,
+    "2025": 0.0816,
+    "2026": 0.0832
+   },
+   "text": "Geschäftsjahr bis 31. März, in Pfund",
+   "quelle": "https://www.investegate.co.uk/announcement/rns/bt-group--bt.a/results-for-the-full-year-to-31-march-2026/9578811",
+   "stand": "2027-01-01"
+  }
+ }
+}

@@ -6,6 +6,7 @@ Erzeugt: dividende/<slug>/, dividende/firmen/ (A-Z), dividende/sektor/<s>/, divi
 import datetime, json, math, os, re, html as _h
 import build_dividendenseiten as B
 import build_firma_ansicht
+import dividenden_reihen
 import energie_block
 import fair_value
 
@@ -446,6 +447,9 @@ def dividende_fuer(f):
         r = B.kennzahlen(cfg, {sym: kopie}, kurse_u, iz, usd, termine, wae=wae, fx_wae=fx_w)
         if not r or not r.get("dps") or not r.get("kurs_eur"):
             return ""
+        if "dividende_je_aktie_ber" in k_e:   # Wachstum nie aus gemeldeten und berechneten Jahren zusammen
+            w, jahre_w = dividenden_reihen.wachstum(dividenden_reihen.reine_reihe(k_e.get("dividende_je_aktie"), k_e["dividende_je_aktie_ber"]))
+            r["cagr5"], r["cagr_jahre"] = (w / 100 if w is not None else None), jahre_w
         return B.dividende_teile(r, f["name"], usd)
     return ""
 
