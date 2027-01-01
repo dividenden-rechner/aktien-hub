@@ -25,6 +25,9 @@ def pruefe(neu, alt, berichte, heute):
     ohne = lambda w: sum(1 for o in w.values() if not o.get("kurs_eur"))
     if alt and ohne(neu) > ohne(alt) + 40:
         b.append(("ohne-kurs", "Kurse", f"{ohne(neu)} Firmen ohne Kurs, vorher {ohne(alt)}."))
+    weg = sorted((o.get("name") or t for t, o in neu.items() if (alt.get(t) or {}).get("rendite") and not o.get("rendite")))
+    if len(weg) >= 10:
+        b.append((f"weg-{heute}", "Rendite", f"{len(weg)} Firmen haben keine Rendite mehr, zum Beispiel {', '.join(weg[:5])}."))
     gruppen = defaultdict(list)
     for t, o in neu.items():
         if o.get("datum") and o.get("kurs_eur"):
@@ -96,7 +99,7 @@ def main():
     schl = {x[0] for x in jetzt}
     # Sprünge sind nur am Tag selbst sichtbar: sieben Tage stehen lassen
     for x in vorher["befunde"]:
-        if x["id"].startswith("sprung-") and x["id"] not in schl and (heute - datetime.date.fromisoformat(x["seit"])).days < 7:
+        if x["id"].startswith(("sprung-", "weg-")) and x["id"] not in schl and (heute - datetime.date.fromisoformat(x["seit"])).days < 7:
             jetzt.append((x["id"], x["art"], x["text"]))
     seit = {x["id"]: x["seit"] for x in vorher["befunde"]}
     neue = [x for x in jetzt if x[0] not in seit]

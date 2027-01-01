@@ -117,3 +117,9 @@ def beschluss_waehlen(meldungen, rhythmus, letztes_gj):
             return m["betrag"], rhythmus
     wahl = [(abs(m["betrag"] * r / letztes_gj - 1.05), m["betrag"], r) for m in neu[:4] for r in (4, 2, 12, 1) if passt(m["betrag"], r, 0.85, 1.35)]
     return min(wahl)[1:] if wahl else (None, None)
+
+
+def aeltestes_jahr(heute):
+    """Ältestes Geschäftsjahr, dessen Dividende noch gezeigt wird. Bis Ende April gilt das Vorjahr weiter: Die neuen Jahresberichte
+    erscheinen erst im Frühjahr, sonst verschwinden an Neujahr Dutzende Renditen (Enel, UniCredit)."""
+    return heute.year - (3 if heute.month <= 4 else 2)

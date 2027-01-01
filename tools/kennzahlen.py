@@ -816,7 +816,7 @@ def ohne_kurs(out, rate):
                     o["boersenwert_eur"] = round(k_eur * (gew / eps))
             # Rendite: Dividende je Aktie, sonst aus Ausschuettungsquote x EPS (Dividenden und JCP des letzten Geschaeftsjahrs)
             d = dps or (eps * o["ausschuettung"] / 100 if eps and eps > 0 and o.get("ausschuettung") else None)
-            if d and d > 0 and int(gj[:4]) >= datetime.date.today().year - 2:
+            if d and d > 0 and int(gj[:4]) >= DR.aeltestes_jahr(datetime.date.today()):
                 rd = r2(d / k * 100, 2)
                 if 0 < rd <= 15:
                     o["rendite"] = rd; o["rendite_basis"] = "letztes Geschäftsjahr" + (" (Dividende je Aktie)" if dps else " (Dividenden und Zinsen auf Eigenkapital, brutto)")
@@ -917,7 +917,7 @@ def dividenden_korrektur(out):
         # Plausibilitaet
         if o.get("dividende_basis") != "aktuell":
             gj = str(o.get("gj") or "")
-            if gj[:4].isdigit() and int(gj[:4]) < heute.year - 2 and zahl(o.get("rendite")):
+            if gj[:4].isdigit() and int(gj[:4]) < DR.aeltestes_jahr(heute) and zahl(o.get("rendite")):
                 print(f"  {t}: Dividende aus Geschaeftsjahr {gj} veraltet, ausgeblendet")
                 o.update({"dividende": None, "rendite": None, "ausschuettung": None})
             elif zahl(o.get("rendite")) and o["rendite"] > 15 and not o.get("bdc") and o.get("sektor") != "BDC":
