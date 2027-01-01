@@ -11223,6 +11223,40 @@
    "boerse": "Frankfurt",
    "slug": "newag-spoka-akcyjna",
    "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+  },
+  {
+   "sym": "ALK-B.CO",
+   "name": "ALK-ABELLÓ A/S",
+   "land": "DK",
+   "waehrung": "DKK",
+   "isin": "DK0061802139",
+   "sektor": "",
+   "kurs": true,
+   "div": null,
+   "rend": null,
+   "umsatz": 6319071257,
+   "gewinn": 1198340987,
+   "kgv": 47.0,
+   "boerse": "Xetra",
+   "slug": "alk-abello",
+   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+  },
+  {
+   "sym": "MAIRE.MI",
+   "name": "MAIRE S.P.A.",
+   "land": "IT",
+   "waehrung": "EUR",
+   "isin": "IT0004931058",
+   "sektor": "",
+   "kurs": true,
+   "div": null,
+   "rend": null,
+   "umsatz": 7104559174,
+   "gewinn": 260562060,
+   "kgv": 19.2,
+   "boerse": "Frankfurt",
+   "slug": "maire-s-p-a",
+   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
   }
  ]
 }
