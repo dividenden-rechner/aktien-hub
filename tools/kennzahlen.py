@@ -477,7 +477,8 @@ def main():
                 IRPRUEF[t]["quelle"] = ir.get("quelle", "")
         fcf = ocf - abs(cx) if ocf is not None and cx is not None else None
         bw = kurs * aktien if aktien else None
-        o = {"isin": z["isin"], "kurs_eur": k_eur, "boerse": {"DETR": "Xetra", "DGAT": "Tradegate", "DFRA": "Frankfurt"}.get(boerse, boerse), "veraenderung": veraend, "datum": tag, "waehrung": w, "fx": 1.0 if w == "EUR" else rate[w], "gj": gj[:4],
+        o = {"isin": z["isin"], "kurs_eur": k_eur, "boerse": {"DETR": "Xetra", "DGAT": "Tradegate", "DFRA": "Frankfurt"}.get(boerse, boerse), "veraenderung": veraend, "datum": kurse["k"][z["isin"]][4] if len(kurse["k"][z["isin"]]) > 4 else tag,   # 5. Feld: letzter Handelstag, wenn zuletzt nicht gehandelt
+             "waehrung": w, "fx": 1.0 if w == "EUR" else rate[w], "gj": gj[:4],
              "boersenwert_eur": round(k_eur * aktien) if aktien else None,
              "dividende": r2(dps, 4), "rendite": r2(dps / kurs * 100) if dps and kurs else None,
              "kgv": r2(kurs / eps_kgv, 1) if eps_kgv and eps_kgv > 0 else None,
@@ -872,7 +873,9 @@ def dividenden_korrektur(out):
                 o.update({"dividende": 0, "rendite": 0, "dividende_basis": "ausgesetzt", "dividende_hinweis": ko.get("text"), "ausschuettung": 0})
                 continue
         elif regs and alter(regs[-1].get("meldung") or regs[-1].get("ex_tag")) <= 400:
-            reg = regs[-1]["betrag"]; rh = (cf or {}).get("rhythmus") or rhythmus_aus(regs); quelle = "beschluss"
+            reg, rh = DR.beschluss_waehlen([x for x in regs if alter(x.get("meldung") or x.get("ex_tag")) <= 400], (cf or {}).get("rhythmus") or rhythmus_aus(regs), o.get("dividende")); quelle = "beschluss"
+            if not reg:
+                print(f"  {t}: Dividendenbeschluss {regs[-1]['betrag']} passt nicht zum letzten Geschäftsjahr, nicht verwendet")
         elif cf and (cf.get("serie") or {}).get("betrag"):
             reg, rh, quelle = cf["serie"]["betrag"], cf.get("rhythmus"), "recherche"
         elif kurs and not o.get("bdc") and zahl(o.get("dividende")):   # alle übrigen US-Werte: letzte Quartalsdividende aus dem SEC-Bericht x 4
