@@ -1,6 +1,6 @@
 ---
-title: "Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen"
-seo_title: "Warren Buffett und Geico: Sein Aktienartikel von 1951 und was Anleger daraus lernen"
+title: "Buffetts erster Treffer. Was wir aus Geico lernen können."
+seo_title: "Buffetts erster Treffer: Was Anleger aus Geico lernen können"
 description: "Wenige Wochen nach Warren Buffetts Tod lohnt der Blick auf seinen ersten großen Treffer. 1951 begründete er in einer Zeitung, warum er Geico kaufte. Was damals stimmte, wie es weiterging und auf welche Bewertungen Anleger bei Versicherern achten sollten."
 date: 2027-01-01 08:20
 author: "Kilian Treß"
@@ -20,6 +20,8 @@ image_credit: "Foto: Rawpixel (gemeinfrei)"
 image_source: https://www.rawpixel.com/
 image_lizenz: "Rawpixel, gemeinfrei, von Divi bereitgestellt"
 ---
+Buffett hat immer gern zugehört, schon zu Beginn seiner Investmentzeit. Was er 2010 mit Barack Obama im Oval Office über Aktien besprach, ist wahrscheinlich nirgends überliefert. Überliefert ist dagegen ein Zeitungsartikel, den er 1951 mit 21 Jahren schrieb.
+
 Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
 
 !!! kurz "Kurz gesagt"
