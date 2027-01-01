@@ -19,34 +19,32 @@ image_source: https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-da
 image_artist_url: https://unsplash.com/@tylergm?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/pershing-square.png
 ---
-Es gibt Sätze, die man bei einem Hedgefonds-Manager selten liest. „DEFCON 1“ gehört dazu, die höchste Alarmstufe des US-Militärs. Bill Ackman, Gründer von Pershing Square, benutzte sie am 30. Dezember auf X und rief Sicherheitschefs von Unternehmen weltweit dazu auf, neue Bedrohungen und wirksame Gegenmittel öffentlich zu teilen. Seine Sorge: Autonome KI-Agenten könnten selbst vergleichsweise schlecht ausgestatteten Kriminellen die Fähigkeiten eines Staates in die Hand geben. Dieselbe Warnung kam am selben Tag aus einer ganz anderen Ecke.
+Bill Ackman benutzte am 30. Dezember auf X ein Wort, das man von einem Hedgefonds-Manager selten liest: „DEFCON 1“, die höchste Alarmstufe des US-Militärs. Der Gründer von Pershing Square forderte Sicherheitschefs von Unternehmen weltweit auf, neue Bedrohungen und wirksame Gegenmittel öffentlich zu teilen. Seine Sorge gilt autonomen KI-Agenten, die selbst Kriminellen mit wenig Mitteln „Hacking-Fähigkeiten auf dem Niveau von Staaten“ in die Hand geben könnten.
 
 !!! kurz "Kurz gesagt"
-    **Der Auslöser:** Ackman fordert eine koordinierte Antwort auf KI-gestützte Hackerangriffe. Microsofts KI-Chef Mustafa Suleyman erwartet 2027 einen schweren Angriff auf kritische Infrastruktur.
+    **Der Auslöser:** Ackman fordert eine koordinierte Antwort auf KI-gestützte Hackerangriffe. Microsofts KI-Chef Mustafa Suleyman erwartet für 2027 einen schweren Angriff auf kritische Infrastruktur.
 
-    **Der Investor:** Ackman führt Pershing Square mit rund 33 Milliarden Dollar Vermögen und gehört zu den bekanntesten Investoren der USA.
+    **Der Investor:** Ackman führt Pershing Square mit 14 Positionen und nennt Cyberrisiken seine aktuell größte Sorge. Eine kleine Absicherung dagegen gibt es.
 
-    **Die Absicherung:** Pershing Square hat nach Ackmans Worten eine kleine Position gegen Cyberrisiken. Welche, ist nicht bekannt.
+    **Die Frage:** Wer profitiert, wenn die Angst vor Cyberangriffen wächst?
 
-    **Die Frage:** Wer profitiert, wenn die Angst vor Cyberangriffen wächst, und was sagt es über Ackman, dass er sie nun zum Hauptrisiko erklärt?
+## Der Anlass
 
-## Zwei Warnungen am selben Tag
+Ackman antwortete mit seinem Beitrag auf eine Serie von Mike Losapio, dem Sicherheitschef von Palantir, der täglich praktische Empfehlungen für digitale Sicherheit veröffentlicht. Dazu kam eine Meldung von Alphabet: Ein Hacker hat Code aus zwei Gemini-Modellen gestohlen. Das zeigt, wie nah die Angriffe inzwischen an die Entwickler der KI selbst herangerückt sind, und es gab Ackmans Warnung zusätzlich Gewicht.
 
-Mustafa Suleyman, Chef von Microsoft AI und Mitgründer von DeepMind, veröffentlichte am 30. Dezember auf X 15 Prognosen für das KI-Jahr 2027. Er zeigt sich darin von der Geschwindigkeit „zutiefst erschüttert“. Einer seiner Punkte betrifft genau Ackmans Thema: Weil Kosten und Hürden für Angriffe sinken, erwartet er einen massiven KI-gestützten Angriff auf kritische nationale Infrastruktur. Hinzu kommen Thesen zu autonomen KI-Agenten, die ganze Unternehmen führen, zur Kontrolle von Spitzenmodellen durch Identitätsprüfung und zur Automatisierung der meisten Bürotätigkeiten bis August 2027. Suleyman betont allerdings, dass Aufgaben keine Jobs sind und der tatsächliche Stellenabbau sich über fünf Jahre und mehr hinziehen dürfte.
+Er steht mit seiner Sorge nicht allein. Am selben Tag veröffentlichte Mustafa Suleyman, Chef von Microsoft AI und Mitgründer von DeepMind, auf X 15 Prognosen für das KI-Jahr 2027. Darin zeigt er sich von der Geschwindigkeit „zutiefst erschüttert“. Einer seiner Punkte betrifft genau Ackmans Thema: Weil Kosten und Hürden für Angriffe sinken, erwartet er einen massiven KI-gestützten Angriff auf kritische nationale Infrastruktur. Weitere Thesen handeln von autonomen KI-Agenten, die ganze Unternehmen führen, von Identitätsprüfungen für den Zugang zu Spitzenmodellen und von der Automatisierung der meisten Bürotätigkeiten bis August 2027. Dazu sagt Suleyman selbst, Aufgaben seien keine Jobs, und der tatsächliche Stellenabbau werde sich über fünf Jahre und mehr ziehen.
 
-Prognosen von Köpfen, die ihr Geld mit KI verdienen, sind kein Fahrplan. Sie sind aber ein Hinweis darauf, was die Branche selbst für möglich hält. Dass ein Hedgefonds-Manager auf diese Debatte aufspringt, ist ungewöhnlich genug.
+Prognosen von Leuten, die mit KI ihr Geld verdienen, sind kein Fahrplan. Sie zeigen aber, was die Branche selbst für möglich hält.
 
-Ackmans Beitrag antwortete auf eine Serie des Sicherheitschefs von Palantir, Mike Losapio, der täglich praktische Empfehlungen für digitale Sicherheit veröffentlicht. Dazu kam die Meldung von Alphabet, dass ein Hacker Code aus zwei Gemini-Modellen gestohlen hat. Auch das ist ein Beispiel dafür, wie nah die Angriffe an die Entwickler der KI selbst herangerückt sind.
+## Was Ackman selbst tut
 
-## Pershing Square und die kleine Absicherung
+Ackman führt Pershing Square mit einem konzentrierten Portfolio aus 14 Positionen, zu denen unter anderem Restaurant Brands, Uber sowie Fannie Mae und Freddie Mac gehören. Er gilt als Investor, der große Risiken früh benennt und absichert. Im Dezember sagte er in einem Podcast-Interview, Cyberrisiken seien derzeit seine wichtigste Sorge, und Pershing Square halte dagegen eine kleine Absicherung. Um welche Position es sich handelt, hat er nicht gesagt, auch die Größe ist unbekannt. Wer daraus eine bestimmte Cybersecurity-Aktie im Depot ableitet, rät.
 
-In einem Interview im Dezember nannte Ackman Cyberrisiken als aktuell wichtigste Sorge und sagte, Pershing Square halte eine kleine Absicherung dagegen. Um welche Position es sich handelt, hat er nicht gesagt. Auch zur Größe gibt es keine Angabe. Wer also vermutet, Ackman habe eine bestimmte Cybersecurity-Aktie im Depot, rät. Die Quartalsmeldung (13F) zum 30. September weist 16 Positionen im Wert von 30,8 Milliarden Dollar aus, mit Uber, Amazon, Restaurant Brands, Netflix, Alcon und Brookfield unter den größeren Werten. Ob eine Cybersecurity-Aktie dabei ist, lässt sich aus den uns vorliegenden Angaben nicht ablesen, und Absicherungen laufen oft über Optionen oder Indizes, die eine solche Meldung nur teilweise zeigt.
-
-Wichtiger ist die Haltung dahinter. Ackman sagt, KI-bedingte Umbrüche seien das, worüber im Haus am meisten gesprochen werde, und glaubt, dass Intelligenz zur Massenware wird, sodass Unternehmen andere Vorteile brauchen. Bei Nvidia vermisst er die Berechenbarkeit des Geschäfts, bei Microsoft hat er nach eigener Aussage bei etwa dem 19-Fachen des Gewinns gekauft und hielte das 24-Fache für fair.
+Die Haltung dahinter ist bekannt: Ackman sagt, KI-bedingte Umbrüche seien das Thema, über das in seinem Haus am meisten gesprochen werde. Die Warnung vor Cyberangriffen passt dazu, denn je mehr Arbeit KI-Agenten übernehmen, desto größer wird die Angriffsfläche.
 
 ## Wer von der Angst vor Hackern profitieren könnte
 
-Falls Ackman recht hat, steigen die Ausgaben für Cybersicherheit. Davon profitieren würden Anbieter, die Angriffe erkennen und abwehren. Der Aktien-Hub zeigt, wie unterschiedlich diese Werte bewertet sind:
+Falls die Warner recht behalten, steigen die Ausgaben für Cybersicherheit. Davon würden Anbieter profitieren, die Angriffe erkennen und abwehren. Palantir hat mit Security Forge gerade eine Plattform vorgestellt, die Bedrohungen erkennt, Schwachstellen findet und Gegenmaßnahmen einleitet. Der Aktien-Hub zeigt, wie unterschiedlich die bekannten Anbieter bewertet sind:
 
 | Unternehmen | Börsenwert | Umsatzwachstum | Free-Cashflow-Marge |
 |---|---|---|---|
@@ -57,13 +55,13 @@ Falls Ackman recht hat, steigen die Ausgaben für Cybersicherheit. Davon profiti
 
 *Kennzahlen aus dem Aktien-Hub, letztes berichtetes Geschäftsjahr, Kurse vom 30. Dezember 2026. Keine dieser Gesellschaften zahlt eine Dividende. Ob Pershing Square eine davon hält, ist nicht bekannt.*
 
-Auffällig ist, dass der Markt hohe Erwartungen längst eingepreist hat. Palantir kostet etwa das 147-Fache des Gewinns, bei Palo Alto und CrowdStrike sagt das Kurs-Gewinn-Verhältnis wegen geringer ausgewiesener Gewinne wenig. Der Umsatz von Palantir hat sich im dritten Geschäftsquartal fast verdoppelt, die Aktie steht nahe ihrem Rekord. Der Hinweis auf eine mögliche Cyberwelle ist also kein Geheimtipp mehr, sondern Teil der Geschichte, die an der Börse schon erzählt wird.
+Der Markt hat hohe Erwartungen längst eingepreist. Palantir kostet etwa das 147-Fache des Gewinns, bei Palo Alto und CrowdStrike sagt das Kurs-Gewinn-Verhältnis wegen geringer ausgewiesener Gewinne wenig. Palantirs Umsatz hat sich im dritten Geschäftsquartal fast verdoppelt, und die Aktie steht bei etwa dem Doppelten ihres Stands von Ende Juni. Die Sorge vor einer Cyberwelle ist also kein Geheimtipp mehr, sondern Teil der Geschichte, die an der Börse schon erzählt wird.
 
 ## Unsere Einordnung
 
-Zwei Dinge lassen sich festhalten. Erstens ist die Warnung ernst zu nehmen, weil sie von mehreren Seiten kommt: von einem Investor, der Risiken für seinen Fonds abwägen muss, von einem Manager an der Spitze der KI-Entwicklung bei Microsoft und von den Unternehmen selbst, wie der Fall der gestohlenen Gemini-Teile zeigt. Zweitens bleibt vieles Spekulation. Suleymans Prognosen sind Meinungen, kein Fahrplan, und niemand kann sagen, ob der Angriff auf kritische Infrastruktur 2027 kommt oder nie. Ackmans Absicherung ist klein, und wir kennen weder ihre Form noch ihren Zweck.
+Die Warnung verdient Aufmerksamkeit, weil sie aus mehreren Richtungen kommt: von einem Investor, der Risiken für sein Geld abwägen muss, von einem Manager an der Spitze der KI-Entwicklung bei Microsoft und von den Unternehmen selbst, wie der Fall der gestohlenen Gemini-Teile zeigt. Vieles bleibt dennoch Spekulation. Suleymans Prognosen sind Meinungen, und niemand kann sagen, ob der Angriff auf kritische Infrastruktur 2027 kommt. Ackmans Absicherung ist klein, und wir kennen weder ihre Form noch ihren Zweck.
 
-Für Anleger bedeutet das: Cybersicherheit ist ein wachsender Markt, aber kein sicherer. Die Bewertungen sind hoch, und das Geschäft hängt an Budgets, die bei einem Konjunkturabschwung gekürzt werden können. Dass Ackman die Gefahr ernst nimmt, ist kein Kaufsignal für einzelne Aktien.
+Für Anleger heißt das: Cybersicherheit ist ein wachsender Markt, aber kein sicherer. Die Bewertungen sind hoch, und das Geschäft hängt an Budgets, die in einem Abschwung gekürzt werden. Dass Ackman die Gefahr ernst nimmt, ist kein Kaufsignal für einzelne Aktien.
 
 ## Quellen
 
