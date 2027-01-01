@@ -2,7 +2,7 @@
 title: "Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen"
 seo_title: "Warren Buffett und Geico: Sein Aktienartikel von 1951 und was Anleger daraus lernen"
 description: "Wenige Wochen nach Warren Buffetts Tod lohnt der Blick auf seinen ersten großen Treffer. 1951 begründete er in einer Zeitung, warum er Geico kaufte. Was damals stimmte, wie es weiterging und auf welche Bewertungen Anleger bei Versicherern achten sollten."
-date: 2026-12-23 10:50
+date: 2027-01-01 08:20
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
@@ -14,11 +14,9 @@ logo_file: assets/logos/brk-b.png
 story_image: assets/magazin/geico-schaden-kosten-quote-2020-2025.png
 story_kopf: "Geico: Quote 84,3 → 91,4 %"
 story_text: "Als Buffett 1951 auf Geico setzte, blieben dem Autoversicherer 27,5 % der Prämien als Gewinn, der Branchenschnitt lag bei 6,7 %. Der Grund war ein Kostenvorteil: Geico verkaufte direkt, ohne Vertreter.\nDen Vorsprung gibt es noch, er schrumpft aber. Die Schaden-Kosten-Quote lag 2024 bei 81,5 %, im dritten Quartal 2026 bei 91,4 %. Unfälle werden teurer, und Geico gibt mehr für Werbung aus.\nBerkshire-Chef Greg Abel sagt, die Wiedergewinnung von Kunden werde Zeit brauchen. Wer so einen Versicherer prüft, schaut auf Marge, Preis und Kostenvorsprung."
-image: https://images.unsplash.com/photo-1795353301630-b369d633df5f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8Y2FycyUyMGRyaXZpbmclMjBvbiUyMGhpZ2h3YXklMjBhdCUyMHN1bnNldHxlbnwxfDB8fHwxNzk4MDE5ODU4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Weißes Auto auf einer Autobahn im Abendlicht, umgeben von weiteren Fahrzeugen"
-image_credit: "Foto: Arlind Photography auf Unsplash"
-image_source: https://unsplash.com/photos/white-car-on-highway-at-golden-hour-40tNl1lg1ZI?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@arlindphotography?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/buffett-geico-1951-aufmacher.jpg
+image_alt: "Warren Buffett überreicht bzw. erhält eine gerahmte Urkunde, daneben ein Mann im grauen Anzug vor einer amerikanischen und einer israelischen Flagge"
+image_credit: "Foto: bereitgestellt von Divi, Quelle und Lizenz noch zu prüfen"
 ---
 Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
 
