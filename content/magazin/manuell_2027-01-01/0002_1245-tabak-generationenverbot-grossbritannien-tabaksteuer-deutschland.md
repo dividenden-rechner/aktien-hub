@@ -15,6 +15,11 @@ foto_branche: "Konsum"
 story_chart: assets/magazin/imperial-kurs-monat-2027-01-01.png
 story_kopf: "Tabak: Verbot für Jahrgang 2009"
 story_text: "In Großbritannien dürfen seit dem 1. Januar keine Zigaretten mehr an Menschen verkauft werden, die 2009 oder später geboren sind. Das Mindestalter steigt damit jedes Jahr um ein Jahr, wer 2008 geboren ist, darf für immer kaufen.\nFür die Konzerne ist der Schritt zunächst überschaubar: Bei Imperial Brands kommen nur 6 % des Umsatzes aus Großbritannien, und die Wirkung baut sich erst über Jahre auf. Dampfer und Nikotinbeutel sind vom Verbot nicht erfasst.\nIn Deutschland steigt dagegen zum 1. Januar die Tabaksteuer, die Schachtel könnte bis 2030 knapp 12 Euro kosten. Imperial macht hier 14 % seines Umsatzes, das Geschäft über die Marke Reemtsma."
+image: https://images.unsplash.com/photo-1718175503570-86ce6fa71bd7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8bGl0JTIwY2lnYXJldHRlJTIwZ2xvd2luZyUyMHRpcCUyMHNtb2tlJTIwZGFya3xlbnwxfDB8fHwxNzk4ODAzNjcxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: a person smoking a cigarette in the dark"
+image_credit: "Foto: Mitan Fetah auf Unsplash"
+image_source: https://unsplash.com/photos/a-person-smoking-a-cigarette-in-the-dark-kd7yAcuAXrw?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@mitansepal?utm_source=dividenden-rechner&utm_medium=referral
 ---
 In Großbritannien ist am Freitag das erste Tabakverbot in Kraft getreten, das Jahr für Jahr mehr Menschen vom Kauf ausschließt. Wer am 1. Januar 2009 oder später geboren ist, darf nie legal Zigaretten kaufen, auch nicht als Erwachsener. Für die großen Tabakkonzerne ist das Gesetz ein Signal, aber kein Einschnitt im Tagesgeschäft. Spürbarer ist für sie in Deutschland die Tabaksteuer, die zum Jahresbeginn steigt.
 
