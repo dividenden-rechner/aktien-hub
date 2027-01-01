@@ -5,6 +5,7 @@ Quelle ist die vom Betreiber selbst gepflegte Liste. Die Seite weist sie ausdrue
 "Kurs laut eigener BDC-Liste" aus. Dividenden und NAV kommen weiterhin aus den SEC-Daten.
 """
 import csv
+import kursarchiv
 import io
 import json
 import os
@@ -61,7 +62,7 @@ def main():
         kurse[t] = {"kurs": kurs, "marktkap_mrd": mc}
     jetzt = datetime.now(timezone(timedelta(hours=1)))
     daten = {
-        "stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)",
+        "stand": kursarchiv.boersentag(jetzt).strftime("%d.%m.%Y"),
         "quelle": "Eigene BDC-Liste (Google Sheets)",
         "anzahl": len(kurse),
         "kurse": kurse,

@@ -99,3 +99,21 @@ def zahlungen_glaetten(gezahlt, erwartet, letztes_gj):
         return gezahlt
     g, e, j = abs(gezahlt), abs(erwartet), abs(letztes_gj)
     return e if not 0.87 <= g / e <= 1.13 and 0.9 <= e / j <= 1.2 else g
+
+
+def beschluss_waehlen(meldungen, rhythmus, letztes_gj):
+    """Passenden Dividendenbeschluss wählen -> (Betrag, Zahlungen pro Jahr) oder (None, None).
+    Pressemitteilungen zu Übernahmen nennen auch die Dividende der anderen Firma (Essential Utilities/American Water), und ohne
+    gesicherten Rhythmus wird ein Halbjahreszahler leicht vervierfacht. Maßstab ist deshalb das letzte Geschäftsjahr:
+    erst der neueste Beschluss, dann ältere, dann andere Rhythmen."""
+    if not meldungen:
+        return None, None
+    neu = list(reversed(meldungen))
+    if not letztes_gj or letztes_gj <= 0:
+        return neu[0]["betrag"], rhythmus
+    passt = lambda b, r, lo=0.45, hi=1.8: r and lo <= b * r / letztes_gj <= hi
+    for m in neu[:4]:
+        if passt(m["betrag"], rhythmus):
+            return m["betrag"], rhythmus
+    wahl = [(abs(m["betrag"] * r / letztes_gj - 1.05), m["betrag"], r) for m in neu[:4] for r in (4, 2, 12, 1) if passt(m["betrag"], r, 0.85, 1.35)]
+    return min(wahl)[1:] if wahl else (None, None)

@@ -134,9 +134,9 @@ def main():
             eintraege[t] = {"w": w, "heute": kurs,
                             "hist": kursarchiv.historie(r[hist_idx]) if hist_idx is not None and hist_idx < len(r) else {}}
     jetzt = datetime.now(timezone(timedelta(hours=1)))
-    print("Archiv:", kursarchiv.schreiben("asien", "Eigene Asien-Liste (Google Sheets)", jetzt.date().isoformat(), eintraege), "Monatsdateien")
+    print("Archiv:", kursarchiv.schreiben("asien", "Eigene Asien-Liste (Google Sheets)", kursarchiv.boersentag(jetzt).isoformat(), eintraege), "Monatsdateien")
     daten = {
-        "stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)",
+        "stand": kursarchiv.boersentag(jetzt).strftime("%d.%m.%Y"),
         "quelle": "Eigene Asien-Liste (Google Sheets, Japan, Korea, Taiwan, China, Hongkong)",
         "anzahl": len(firmen),
         "jpy_je_usd": jpy_kurs,

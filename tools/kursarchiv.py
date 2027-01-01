@@ -9,7 +9,7 @@ fuer Firmen ohne deutsche Notierung und bleibt auch bei Ausfaellen einzelner Tag
 import json
 import os
 import re
-from datetime import date
+from datetime import date, timedelta
 
 
 def zahl(s):
@@ -23,6 +23,14 @@ def zahl(s):
     except ValueError:
         return None
     return v if v > 0 else None
+
+
+def boersentag(jetzt):
+    """Handelstag, zu dem ein abgerufener Kurs gehört: vor 9 Uhr der Vortag, am Wochenende der Freitag."""
+    t = jetzt.date() - timedelta(days=1 if jetzt.hour < 9 else 0)
+    while t.weekday() > 4:
+        t -= timedelta(days=1)
+    return t
 
 
 def historie(text):

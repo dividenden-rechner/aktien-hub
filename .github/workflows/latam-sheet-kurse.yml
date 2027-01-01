@@ -8,8 +8,10 @@ on:
       - "data/latam-sheet-url.txt"
       - ".github/workflows/latam-sheet-kurse.yml"
   schedule:
-    # 20:00 Berlin: zweimal, damit die Sommerzeit mit abgedeckt ist; der Lauf prueft die Ortszeit
-    - cron: "0 18,19 * * *"
+    # GitHub startet oft Stunden verspätet. Deshalb keine Prüfung der Uhrzeit: jeder Lauf holt die Kurse,
+    # kursarchiv.boersentag() ordnet sie dem richtigen Handelstag zu. Zweiter Lauf als Reserve.
+    - cron: "40 18 * * 1-5"
+    - cron: "40 2 * * 2-6"
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,20 +26,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Nur um 20 Uhr Berlin laufen (ausser manuell oder bei Aenderung)
-        id: zeit
-        run: |
-          h=$(TZ=Europe/Berlin date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" != "20" ]; then
-            echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Berlin $h Uhr, kein Lauf"
-          else
-            echo "skip=0" >> "$GITHUB_OUTPUT"
-          fi
       - name: Sheet-CSV lesen
-        if: steps.zeit.outputs.skip == '0'
         run: python3 tools/sheet_latam_kurse.py   # Sheet-Adresse steht in data/latam-sheet-url.txt
       - name: Ergebnis committen
-        if: steps.zeit.outputs.skip == '0'
         run: |
           git config user.name "kurse-bot"
           git config user.email "actions@users.noreply.github.com"

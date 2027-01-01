@@ -5,6 +5,7 @@ Erwartet werden die Spalten "Ticker" und eine Kurs-Spalte (Name beginnt mit "Kur
 Fehlt eine davon, bricht das Skript mit Fehlermeldung ab, statt falsche Daten zu schreiben.
 """
 import csv
+import kursarchiv
 import io
 import json
 import os
@@ -64,7 +65,7 @@ def main():
         kurse[t] = {"kurs": kurs, "marktkap_mrd": mc}
     jetzt = datetime.now(timezone(timedelta(hours=1)))
     daten = {
-        "stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)",
+        "stand": kursarchiv.boersentag(jetzt).strftime("%d.%m.%Y"),
         "quelle": "Eigene REIT-Liste (Google Sheets)",
         "anzahl": len(kurse),
         "kurse": kurse,

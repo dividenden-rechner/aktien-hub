@@ -47,9 +47,9 @@ def main():
     if len(kurse) < 20:
         print("Zu wenige Kurse, nichts geschrieben:", len(kurse), file=sys.stderr); sys.exit(1)
     jetzt = datetime.now(timezone(timedelta(hours=1)))
-    n = kursarchiv.schreiben("latam", "Eigene Amerika-Liste (Google Sheets)", jetzt.date().isoformat(), eintraege)
+    n = kursarchiv.schreiben("latam", "Eigene Amerika-Liste (Google Sheets)", kursarchiv.boersentag(jetzt).isoformat(), eintraege)
     print("Archiv:", n, "Monatsdateien")
-    json.dump({"stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)", "quelle": "Eigene Amerika-Liste (Google Sheets)", "anzahl": len(kurse), "kurse": kurse}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"stand": kursarchiv.boersentag(jetzt).strftime("%d.%m.%Y"), "quelle": "Eigene Amerika-Liste (Google Sheets)", "anzahl": len(kurse), "kurse": kurse}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(kurse), "Kurse nach", OUT)
 
 

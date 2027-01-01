@@ -43,3 +43,11 @@ def test_coca_cola_fuenf_zahlungen():
 def test_reihe_ersetzt_teilzahlung():
     f = d.anwenden({"k": {"umsatz": r(j2024=5, j2025=6), "dividende_je_aktie": r(j2025=.073), "dividende_je_aktie_ber": r(j2024=.12)}}, "KPN.AS")
     assert f["k"]["dividende_je_aktie"] == r(j2024=.17, j2025=.182) and "dividende_je_aktie_ber" not in f["k"]
+
+def test_beschluss_der_falschen_firma():
+    m = lambda *b: [{"betrag": x} for x in b]
+    for rh in (12, 4, None):
+        assert d.beschluss_waehlen(m(.3606, .895), rh, 1.3362) == (.3606, 4)
+    assert d.beschluss_waehlen(m(.56), 4, 1.01) == (.56, 2)      # Halbjahreszahler
+    assert d.beschluss_waehlen(m(1.05), 4, 2.68) == (1.05, 4)
+    assert d.beschluss_waehlen(m(9.0), 4, 1.0) == (None, None)
