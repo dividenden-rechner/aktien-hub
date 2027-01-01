@@ -332,6 +332,53 @@
    "stand": "2026-12-30"
   },
   {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "datum": "2027-01-01",
+   "seite": "aktien-hub/pepsico/",
+   "video": "https://www.youtube.com/watch?v=-pWN1zEDgZM",
+   "summe": 11,
+   "kriterien": {
+    "umsatz": {
+     "wert": 5.9,
+     "punkte": 2,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 3.0,
+     "punkte": 1,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 4.19,
+     "punkte": 3,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 6.9,
+     "punkte": 3,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 100.0,
+     "punkte": 0,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 2.68,
+     "punkte": 1,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 3.96,
+     "punkte": 1,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 133.3,
+   "stand": "2026-12-30"
+  },
+  {
    "ticker": "PFE",
    "name": "Pfizer",
    "datum": "2026-12-15",

@@ -11,6 +11,7 @@ quelle_name: "Pressemitteilung PepsiCo (PR Newswire)"
 logo_name: "PepsiCo"
 logo_symbol: PEP
 logo_domain: pepsico.com
+youtube: "-pWN1zEDgZM"
 image: assets/magazin/pepsico-kfc-verlaengerung-internationale-maerkte-foto.jpg
 image_alt: "Collage mit KFC-Gerichten und Pepsi-Bechern: Hähnchenburger, Doritos Loaded, Menü mit Pepsi und eine lächelnde Frau mit Pepsi-Becher"
 image_credit: "Bild: PepsiCo (Pressemitteilung)"

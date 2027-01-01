@@ -10,6 +10,7 @@ quelle_name: "Coca-Cola (Quartalsbericht vom 27. Oktober 2026), PepsiCo (Quartal
 logo_symbol: KO
 logo_name: "Coca-Cola"
 logo_file: assets/logos/ko.png
+youtube: "-pWN1zEDgZM"
 image: assets/magazin/kfc-sweet-lightning-aufmacher.jpg
 image_alt: "Glas Mountain Dew Sweet Lightning Peaches and Cream vor KFC-Verpackungen"
 image_credit: "Foto: KFC"
