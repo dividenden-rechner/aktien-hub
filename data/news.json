@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:54:26.740173+00:00",
+ "updated": "2027-01-01T17:24:30.560580+00:00",
  "items": [
   {
    "sym": "BT-A.L",
@@ -1270,15 +1270,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
-   "date": "2026-12-16T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
@@ -2044,15 +2035,6 @@
    "name": "Bristol-Myers Squibb",
    "title": "Bristol Myers Squibb to Acquire Halia Therapeutics",
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
-   "date": "2026-12-10T11:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
-   "link": "http://localhost/en/jp/news/release/2026/group/21890",
    "date": "2026-12-10T11:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -2863,15 +2845,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Change",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
-   "date": "2026-12-01T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAN.MC",
    "name": "Santander",
    "title": "Banco Santander, BBVA and CaixaBank launch FrauDfense Check to strengthen the fight against financial crime across the sector",
@@ -3581,15 +3554,6 @@
    "form": "8-K"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
-   "link": "http://localhost/en/jp/news/release/2026/group/21810",
-   "date": "2026-11-17T10:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova launches SF₆-free compact switchgear for space-constrained high-voltage substations",
@@ -3631,15 +3595,6 @@
    "title": "ExxonMobil: Cash tender offers to purchase certain outstanding notes",
    "link": "https://investor.exxonmobil.com/company-information/press-releases/detail/1215/exxonmobil-cash-tender-offers-to-purchase-certain",
    "date": "2026-11-16T14:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
-   "date": "2026-11-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -4262,24 +4217,6 @@
    "quelle": "SEC",
    "kat": "Führungswechsel",
    "form": "8-K"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Financial Results for the Six-month Period ended September 30, 2026",
-   "link": "http://localhost/en/jp/ir/report",
-   "date": "2026-11-02T13:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
-   "date": "2026-11-02T12:59:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   }
  ],
  "errors": [
@@ -4505,7 +4442,7 @@
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
@@ -4517,15 +4454,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AAL.L",
@@ -4533,11 +4470,15 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
    "fehler": "XML or text declaration not at start of entity: line 2, column 4"
+  },
+  {
+   "sym": "8053.T",
+   "fehler": "HTTP Error 403: Forbidden"
   }
  ]
 }
