@@ -51,21 +51,9 @@
    "seit": "2027-01-01"
   },
   {
-   "id": "sprung-SEIC-1.12",
-   "art": "Dividende",
-   "text": "SEI INVESTMENTS COMPANY: Dividende je Aktie springt von 2,24 auf 1,12 USD.",
-   "seit": "2027-01-01"
-  },
-  {
    "id": "hoch-STWD",
    "art": "Rendite",
    "text": "Starwood Property Trust, Inc.: 17,10 % Rendite ist ungewöhnlich hoch.",
-   "seit": "2027-01-01"
-  },
-  {
-   "id": "sprung-WTRG-1.4424",
-   "art": "Dividende",
-   "text": "Essential Utilities, Inc.: Dividende je Aktie springt von 10,74 auf 1,44 USD.",
    "seit": "2027-01-01"
   },
   {
@@ -324,6 +312,18 @@
    "id": "hoch-WLMM3.SA",
    "art": "Rendite",
    "text": "WLM: 13,02 % Rendite ist ungewöhnlich hoch.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "sprung-SEIC-1.12",
+   "art": "Dividende",
+   "text": "SEI INVESTMENTS COMPANY: Dividende je Aktie springt von 2,24 auf 1,12 USD.",
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "sprung-WTRG-1.4424",
+   "art": "Dividende",
+   "text": "Essential Utilities, Inc.: Dividende je Aktie springt von 10,74 auf 1,44 USD.",
    "seit": "2027-01-01"
   }
  ]
