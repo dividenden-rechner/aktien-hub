@@ -3,16 +3,14 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (2)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 31.12.2026 19:00 | DEFCON 1: Warum Bill Ackman und Microsofts KI-Chef vor der Cyber-Welle warnen | [manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md) |
 | 31.12.2026 18:00 | Die Dividende, der der Markt nicht traut: Was bei FS KKR schiefgelaufen ist | [manuell_2026-12-31/0002_1800-fs-kkr-capital-dividende-haken.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0002_1800-fs-kkr-capital-dividende-haken.md) |
 | 28.12.2026 07:30 | FIS: Warum die Aktie um zwei Drittel fiel und was die hohe Rendite wert ist | [manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md) |
-| 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 
 ### Zur Freigabe: Entwürfe (2)
 
@@ -23,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (997)
+### Online (1000)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -100,7 +98,9 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 01.01.2027 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2027 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 01.01.2027 09:00 | Beste Dividendenaktien Europa: Die Top 10 für 2027 | [9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md) |
 | 01.01.2027 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2027 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
+| 01.01.2027 07:45 | Mehr Hund im Depot? Das sind die Dogs of the Dow für 2027 | [manuell_2027-01-01/0001_0745-dogs-of-the-dow-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0001_0745-dogs-of-the-dow-2027.md) |
 | 31.12.2026 22:10 | Intel ernennt Vishnu Gangaswamy Venkatesh zum Chief Accounting Officer | [79738768_2026-12-31/7789_2210-intel-vernaktsch-cfo-wechsel-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738768_2026-12-31/7789_2210-intel-vernaktsch-cfo-wechsel-2027.md) |
+| 31.12.2026 19:00 | DEFCON 1: Warum Bill Ackman und Microsofts KI-Chef vor der Cyber-Welle warnen | [manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md) |
 | 31.12.2026 13:12 | Kurz bevor Novos neue Spritze startet: Lilly lockt Zepbound-Kunden mit Rabatt | [manuell_2026-12-31/0003_1315-eli-lilly-zepbound-rabatt-glemway-preiskampf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0003_1315-eli-lilly-zepbound-rabatt-glemway-preiskampf.md) |
 | 31.12.2026 12:12 | Stellantis verkauft 49-Prozent-Anteil an StarPlus Energy an Samsung SDI | [79738768_2026-12-31/8787_1212-stellantis-starplus-energy-verkauf-samsung-sdi.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738768_2026-12-31/8787_1212-stellantis-starplus-energy-verkauf-samsung-sdi.md) |
 | 31.12.2026 12:10 | Xcel Energy schließt 20-jährigen Stromliefervertrag für Rechenzentrum ab | [79738768_2026-12-31/8789_1210-xcel-energy-stromliefervertrag-rechenzentrum.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738768_2026-12-31/8789_1210-xcel-energy-stromliefervertrag-rechenzentrum.md) |
@@ -158,6 +158,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 23.12.2026 12:04 | Neuausrichtung der Elektronik-Architektur: Toyota stoppt integrierte Chip-Plattform und verhandelt mit Nissan | [79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md) |
 | 23.12.2026 12:04 | Neuer Fünfjahresvertrag über 660 Mio. SGD: Sembcorp baut Gasgeschäft mit Aster Power aus | [79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md) |
 | 23.12.2026 12:04 | New World Development: Aktie sinkt um 46 % seit Ankündigung der Kapitalerhöhung um 24,9 Mrd. HKD | [79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md) |
+| 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 | 23.12.2026 06:50 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 | 23.12.2026 00:00 | Constellation Energy gibt Ergebnisse der PJM-Leistungsauktion bekannt | [79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md) |
 | 23.12.2026 00:00 | American Water Works informiert über neue Tarife und Hilfsprogramme | [79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md) |

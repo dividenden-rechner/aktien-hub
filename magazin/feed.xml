@@ -1,6 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 01 Jan 2027 06:59:07 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 01 Jan 2027 07:12:21 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mehr Hund im Depot? Das sind die Dogs of the Dow für 2027</title><link>https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/dogs-of-the-dow-2027/</guid><pubDate>Fri, 01 Jan 2027 07:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Nike verlor 2026 fast die Hälfte und führt trotzdem die Liste der zehn Dow-Werte mit der höchsten Dividendenrendite an. Was die Strategie taugt und wo sie sich täuscht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/dogs-of-the-dow-2027-gymnastallie345.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenstrategien/" title="Dividendenstrategien im Überblick: Aristokraten, Dogs of the Dow und mehr">Dogs of the Dow</a> sind eine einfache Regel. Am letzten Handelstag des Jahres werden die 30 Werte des Dow nach ihrer <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> sortiert, und die zehn höchsten kommen für ein Jahr in den Korb, zu gleichen Teilen. Die Idee dahinter: Wer Firmen mit hoher Rendite kauft, kauft oft Unternehmen, deren Kurs gefallen ist, und die Dividende ist dann bezogen auf den Kurs groß.</p>
+<h2 id="die-liste-fur-2027">Die Liste für 2027</h2>
+<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nike/">Nike</a> führt die Liste mit einer Rendite von gut fünf Prozent an, gefolgt von <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/chevron/">Chevron</a> und Home Depot. Ab Platz drei bewegen sich die Renditen eng zwischen 2,3 und 2,9 Prozent.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>Rendite zum 31.12.</th>
+<th>Einschätzung Analysten</th>
+<th>Kursentwicklung 2026*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nike</td>
+<td>5,06 %</td>
+<td>Halten</td>
+<td>−49,2 %</td>
+</tr>
+<tr>
+<td>Chevron</td>
+<td>3,30 %</td>
+<td>Kaufen</td>
+<td>+40,9 %</td>
+</tr>
+<tr>
+<td>Home Depot</td>
+<td>2,91 %</td>
+<td>Kaufen</td>
+<td>−7,2 %</td>
+</tr>
+<tr>
+<td><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/mcdonalds/">McDonald's</a></td>
+<td>2,68 %</td>
+<td>Kaufen</td>
+<td>−5,8 %</td>
+</tr>
+<tr>
+<td>UnitedHealth</td>
+<td>2,65 %</td>
+<td>Kaufen</td>
+<td>+5,7 %</td>
+</tr>
+<tr>
+<td>Merck</td>
+<td>2,56 %</td>
+<td>Kaufen</td>
+<td>+30,1 %</td>
+</tr>
+<tr>
+<td>Procter &amp; Gamble</td>
+<td>2,52 %</td>
+<td>Kaufen</td>
+<td>+20,3 %</td>
+</tr>
+<tr>
+<td>Goldman Sachs</td>
+<td>2,51 %</td>
+<td>Kaufen</td>
+<td>−9,3 %</td>
+</tr>
+<tr>
+<td>IBM</td>
+<td>2,42 %</td>
+<td>Kaufen</td>
+<td>−5,7 %</td>
+</tr>
+<tr>
+<td><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/coca-cola/">Coca-Cola</a></td>
+<td>2,27 %</td>
+<td>Kaufen</td>
+<td>+33,4 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>*Kursentwicklung 2026 ohne Dividenden.</p>
+<p>Fünf der zehn Werte haben 2026 im Kurs verloren, darunter Nike, Goldman Sachs und IBM. Genau diese Verluste haben die Renditen nach oben getrieben. Die Liste bestätigt damit das Grundprinzip der Strategie, auch wenn sie es nicht beweist.</p>
+<h2 id="die-verlierer-die-keine-dogs-sind">Die Verlierer, die keine Dogs sind</h2>
+<p>Im Dow gab es 2026 noch schlechtere Kursverläufe. Salesforce verlor mehr als 42 Prozent, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> knapp 28 Prozent, Boeing fast 27 Prozent. Diese Werte stehen nicht auf der Liste, weil ihre Dividendenrendite deutlich unter den Schwellen der Dogs liegt. Nvidia zahlt praktisch keine Dividende, und bei Salesforce reicht die Rendite nicht annähernd an die zehn höchsten.</p>
+<p>Das zeigt die Grenze der Strategie. Sie greift nur nach Verlierern, deren Dividende hoch genug ist, um die Rendite über die Schwelle zu heben. Wer die Liste als Spiegel des Marktes liest, sollte deshalb nicht erwarten, dass sie die stärksten Kursverluste des Jahres abbildet.</p>
+<h2 id="was-2026-aus-den-dogs-wurde">Was 2026 aus den Dogs wurde</h2>
+<p>Die Dogs des Vorjahres waren überwiegend eine gute Wahl. Mit Dividenden gerechnet stiegen neun von zehn Werten, angeführt von Amgen mit rund 51 Prozent, Chevron mit rund 44 Prozent und Coca-Cola mit rund 41 Prozent. Nike war die Ausnahme und fiel um rund 44 Prozent.</p>
+<p>Der Fall Nike zeigt, wo die Strategie Schwächen hat. Eine Rendite von rund fünf Prozent ist zugleich ein Warnsignal, weil ein so hoher Wert oft erst dadurch entsteht, dass der Kurs stark gefallen ist. Der Markt preist in diesem Fall Risiken ein, die in der Dividendenzahl nicht sichtbar sind, etwa schwächere Nachfrage oder einen engeren Gewinnspielraum.</p>
+<h2 id="wie-gut-die-strategie-historisch-war">Wie gut die Strategie historisch war</h2>
+<p>Die Ergebnisse schwanken je nach Zeitraum stark. Von 1973 bis 1991 kamen die Dogs auf rund 14,6 Prozent pro Jahr, der Dow auf 11,2 Prozent. Danach verlor der Vorsprung an Kraft. In den zehn Jahren bis 2020 lagen die Dogs bei 9,2 Prozent pro Jahr, der Dow bei 11,4 Prozent und der S&amp;P 500 bei 12,3 Prozent.</p>
+<p>Eine Untersuchung aus den 1990er-Jahren kam zu dem Schluss, dass die Strategie nach Kosten und Steuern wahrscheinlich nicht besser abschneidet als der Dow. Wer die Liste nutzt, sollte das im Hinterkopf behalten.</p>
+<h2 id="einordnung">Einordnung</h2>
+<p>Die Liste für 2027 ist eine Wette auf Erholung, kein Befund. Nike mit seiner hohen Rendite verlangt Vertrauen, dass der Gewinn die Dividende trägt und das Geschäft wieder wächst. Chevron und Merck dagegen haben 2026 gezeigt, dass eine hohe Rendite auch mit einem steigenden Kurs zusammenfallen kann.</p>
+<p>Zwei Dinge sollte man vor einer Entscheidung prüfen: die Dividendendeckung jedes Werts und die Frage, warum der Kurs gefallen ist. Ein Kursverlust, der auf einen Gewinnrückgang folgt, ist etwas anderes als einer, der nur die Stimmung widerspiegelt. Die Dogs-Liste sagt dazu nichts.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Intel ernennt Vishnu Gangaswamy Venkatesh zum Chief Accounting Officer</title><link>https://dividenden-rechner.github.io/aktien-hub/news/intel-vernaktsch-cfo-wechsel-2027/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/intel-vernaktsch-cfo-wechsel-2027/</guid><pubDate>Thu, 31 Dec 2026 22:10:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>Intel hat Vishnu Gangaswamy Venkatesh zum neuen Chief Accounting Officer mit Wirkung zum 1. Februar 2027 ernannt.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/intel-vernaktsch-cfo-wechsel-2027.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Intel hat Vishnu Gangaswamy Venkatesh am 24. Dezember 2026 zum Corporate Vice President und Chief Accounting Officer ernannt. Die Position tritt zum 1. Februar 2027 in Kraft, womit er gleichzeitig die Funktion des hauptverantwortlichen Rechnungslegungsleiters des Unternehmens übernimmt.</p>
 <p>Der 47-jährige Venkatesh wechselt von Sanmina zu Intel, wo er von Januar 2025 bis Dezember 2026 als Senior Vice President, Global Controller und Chief Accounting Officer tätig war sowie davor von März 2024 bis Januar 2025 als Senior Vice President für Finanztransformation. Vor seiner Zeit bei Sanmina war er von November 2021 bis März 2024 als Assistant Controller bei HP beschäftigt und bekleidete dort zuvor von Mai 2017 bis Oktober 2021 verschiedene leitende Positionen mit Zuständigkeiten in der externen Finanzberichterstattung, der Bilanzierung und in Kontrollfunktionen.</p>
 <p>Im Zusammenhang mit seiner Ernennung wurde ein Arbeitsvertrag geschlossen, der ein jährliches Grundgehalt von 575.000 US-Dollar vorsieht. Zudem ist er für einen jährlichen Leistungsbonus mit einer Zielvorgabe von 90 Prozent des Grundgehalts im Rahmen des Bonuserlassplans für Führungskräfte sowie für eine langfristige aktienbasierte Vergütung in Form von leistungsorientierten Aktieneinheiten mit einem Zielwert für 2027 von rund 1,6 Millionen US-Dollar berechtigt.</p>
@@ -19,6 +108,72 @@
 <ul>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/intel-sammelklage/">Intel: Sammelklage nach Kurssturz von 29 %, Vorwurf: PC-Schwäche verschwiegen</a> (16.11.2026)</li>
 </ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>DEFCON 1: Warum Bill Ackman und Microsofts KI-Chef vor der Cyber-Welle warnen</title><link>https://dividenden-rechner.github.io/aktien-hub/news/ackman-cyber-suleyman/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/ackman-cyber-suleyman/</guid><pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Bill Ackman ruft zu einer Reaktion auf Stufe DEFCON 1 gegen KI-gestützte Hackerangriffe auf, Microsofts KI-Chef Mustafa Suleyman erwartet 2027 einen schweren Angriff auf kritische Infrastruktur. Was dahintersteckt und welche Aktien davon profitieren könnten.</description><enclosure url="https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8ZGFyayUyMHNlcnZlciUyMHJvb20lMjBibHVlJTIwbGVkJTIwbGlnaHRzfGVufDF8MHx8fDE3OTg3MzkyMDJ8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Es gibt Sätze, die man bei einem Hedgefonds-Manager selten liest. „DEFCON 1“ gehört dazu, die höchste Alarmstufe des US-Militärs. Bill Ackman, Gründer von Pershing Square, benutzte sie am 30. Dezember auf X und rief Sicherheitschefs von Unternehmen weltweit dazu auf, neue Bedrohungen und wirksame Gegenmittel öffentlich zu teilen. Seine Sorge: Autonome KI-Agenten könnten selbst vergleichsweise schlecht ausgestatteten Kriminellen die Fähigkeiten eines Staates in die Hand geben. Dieselbe Warnung kam am selben Tag aus einer ganz anderen Ecke.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Der Auslöser:</strong> Ackman fordert eine koordinierte Antwort auf KI-gestützte Hackerangriffe. Microsofts KI-Chef Mustafa Suleyman erwartet 2027 einen schweren Angriff auf kritische Infrastruktur.</p>
+<p><strong>Der Investor:</strong> Ackman führt Pershing Square mit rund 33 Milliarden Dollar Vermögen und gehört zu den bekanntesten Investoren der USA.</p>
+<p><strong>Die Absicherung:</strong> Pershing Square hat nach Ackmans Worten eine kleine Position gegen Cyberrisiken. Welche, ist nicht bekannt.</p>
+<p><strong>Die Frage:</strong> Wer profitiert, wenn die Angst vor Cyberangriffen wächst, und was sagt es über Ackman, dass er sie nun zum Hauptrisiko erklärt?</p>
+</div>
+<h2 id="zwei-warnungen-am-selben-tag">Zwei Warnungen am selben Tag</h2>
+<p>Mustafa Suleyman, Chef von <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a> AI und Mitgründer von DeepMind, veröffentlichte am 30. Dezember auf X 15 Prognosen für das KI-Jahr 2027. Er zeigt sich darin von der Geschwindigkeit „zutiefst erschüttert“. Einer seiner Punkte betrifft genau Ackmans Thema: Weil Kosten und Hürden für Angriffe sinken, erwartet er einen massiven KI-gestützten Angriff auf kritische nationale Infrastruktur. Hinzu kommen Thesen zu autonomen KI-Agenten, die ganze Unternehmen führen, zur Kontrolle von Spitzenmodellen durch Identitätsprüfung und zur Automatisierung der meisten Bürotätigkeiten bis August 2027. Suleyman betont allerdings, dass Aufgaben keine Jobs sind und der tatsächliche Stellenabbau sich über fünf Jahre und mehr hinziehen dürfte.</p>
+<p>Prognosen von Köpfen, die ihr Geld mit KI verdienen, sind kein Fahrplan. Sie sind aber ein Hinweis darauf, was die Branche selbst für möglich hält. Dass ein Hedgefonds-Manager auf diese Debatte aufspringt, ist ungewöhnlich genug.</p>
+<p>Ackmans Beitrag antwortete auf eine Serie des Sicherheitschefs von Palantir, Mike Losapio, der täglich praktische Empfehlungen für digitale Sicherheit veröffentlicht. Dazu kam die Meldung von <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a>, dass ein Hacker Code aus zwei Gemini-Modellen gestohlen hat. Auch das ist ein Beispiel dafür, wie nah die Angriffe an die Entwickler der KI selbst herangerückt sind.</p>
+<h2 id="pershing-square-und-die-kleine-absicherung">Pershing Square und die kleine Absicherung</h2>
+<p>In einem Interview im Dezember nannte Ackman Cyberrisiken als aktuell wichtigste Sorge und sagte, Pershing Square halte eine kleine Absicherung dagegen. Um welche Position es sich handelt, hat er nicht gesagt. Auch zur Größe gibt es keine Angabe. Wer also vermutet, Ackman habe eine bestimmte Cybersecurity-Aktie im Depot, rät. Die Quartalsmeldung (13F) zum 30. September weist 16 Positionen im Wert von 30,8 Milliarden Dollar aus, mit Uber, Amazon, Restaurant Brands, Netflix, Alcon und Brookfield unter den größeren Werten. Ob eine Cybersecurity-Aktie dabei ist, lässt sich aus den uns vorliegenden Angaben nicht ablesen, und Absicherungen laufen oft über Optionen oder Indizes, die eine solche Meldung nur teilweise zeigt.</p>
+<p>Wichtiger ist die Haltung dahinter. Ackman sagt, KI-bedingte Umbrüche seien das, worüber im Haus am meisten gesprochen werde, und glaubt, dass Intelligenz zur Massenware wird, sodass Unternehmen andere Vorteile brauchen. Bei <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> vermisst er die Berechenbarkeit des Geschäfts, bei Microsoft hat er nach eigener Aussage bei etwa dem 19-Fachen des Gewinns gekauft und hielte das 24-Fache für fair.</p>
+<h2 id="wer-von-der-angst-vor-hackern-profitieren-konnte">Wer von der Angst vor Hackern profitieren könnte</h2>
+<p>Falls Ackman recht hat, steigen die Ausgaben für Cybersicherheit. Davon profitieren würden Anbieter, die Angriffe erkennen und abwehren. Der Aktien-Hub zeigt, wie unterschiedlich diese Werte bewertet sind:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>Börsenwert</th>
+<th>Umsatzwachstum</th>
+<th>Free-Cashflow-Marge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pltr.png" alt="" width="24" height="24" loading="lazy">Palantir</td>
+<td>538 Mrd. USD</td>
+<td>56,2 %</td>
+<td>90,6 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/panw.png" alt="" width="24" height="24" loading="lazy">Palo Alto Networks</td>
+<td>400 Mrd. USD</td>
+<td>24,5 %</td>
+<td>37,2 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/crwd.png" alt="" width="24" height="24" loading="lazy">CrowdStrike</td>
+<td>68 Mrd. USD</td>
+<td>21,7 %</td>
+<td>37,3 %</td>
+</tr>
+<tr>
+<td>Fortinet</td>
+<td>164 Mrd. USD</td>
+<td>14,2 %</td>
+<td>52,2 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Kennzahlen aus dem Aktien-Hub, letztes berichtetes Geschäftsjahr, Kurse vom 30. Dezember 2026. Keine dieser Gesellschaften zahlt eine Dividende. Ob Pershing Square eine davon hält, ist nicht bekannt.</em></p>
+<p>Auffällig ist, dass der Markt hohe Erwartungen längst eingepreist hat. Palantir kostet etwa das 147-Fache des Gewinns, bei Palo Alto und CrowdStrike sagt das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">Kurs-Gewinn-Verhältnis</a> wegen geringer ausgewiesener Gewinne wenig. Der Umsatz von Palantir hat sich im dritten Geschäftsquartal fast verdoppelt, die Aktie steht nahe ihrem Rekord. Der Hinweis auf eine mögliche Cyberwelle ist also kein Geheimtipp mehr, sondern Teil der Geschichte, die an der Börse schon erzählt wird.</p>
+<h2 id="unsere-einordnung">Unsere Einordnung</h2>
+<p>Zwei Dinge lassen sich festhalten. Erstens ist die Warnung ernst zu nehmen, weil sie von mehreren Seiten kommt: von einem Investor, der Risiken für seinen Fonds abwägen muss, von einem Manager an der Spitze der KI-Entwicklung bei Microsoft und von den Unternehmen selbst, wie der Fall der gestohlenen Gemini-Teile zeigt. Zweitens bleibt vieles Spekulation. Suleymans Prognosen sind Meinungen, kein Fahrplan, und niemand kann sagen, ob der Angriff auf kritische Infrastruktur 2027 kommt oder nie. Ackmans Absicherung ist klein, und wir kennen weder ihre Form noch ihren Zweck.</p>
+<p>Für Anleger bedeutet das: Cybersicherheit ist ein wachsender Markt, aber kein sicherer. Die Bewertungen sind hoch, und das Geschäft hängt an Budgets, die bei einem Konjunkturabschwung gekürzt werden können. Dass Ackman die Gefahr ernst nimmt, ist kein Kaufsignal für einzelne Aktien.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Mustafa Suleyman, Beitrag mit 15 Prognosen für 2027 auf X, 30. Dezember 2026</li>
+<li>Bill Ackman, Beitrag auf X, 30. Dezember 2026, und Interview im Podcast Master Investor, Dezember 2026</li>
+<li>Pershing Square, 13F-Meldung zum dritten Quartal 2026, und <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/quartalszahlen-lesen/" title="Quartalszahlen lesen: Umsatz, Gewinn, Ausblick richtig einordnen">Quartalszahlen</a> von Pershing Square Inc.</li>
+<li>Presseberichte zu Pershing Square, Howard Hughes Holdings und Palantir</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Kurz bevor Novos neue Spritze startet: Lilly lockt Zepbound-Kunden mit Rabatt</title><link>https://dividenden-rechner.github.io/aktien-hub/news/eli-lilly-zepbound-rabatt-glemway-preiskampf/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/eli-lilly-zepbound-rabatt-glemway-preiskampf/</guid><pubDate>Thu, 31 Dec 2026 13:12:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Eli Lilly senkt den Einstiegspreis für Zepbound um 100 Dollar im Monat, pünktlich zu den guten Vorsätzen und kurz vor dem Start von Glemway. Was der Preiskampf für die Aktie bedeutet.</description><enclosure url="https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8aW5qZWN0aW9uJTIwcGVuJTIwYW5kJTIwdGFwZSUyMG1lYXN1cmV8ZW58MXwwfHx8MTc5ODcxODk0Mnww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Kaum ein Vorsatz ist zu Neujahr so verbreitet wie der, endlich abzunehmen. Eli Lilly macht daraus ein Angebot: Wer in den USA die Abnehmspritze Zepbound aus eigener Tasche bezahlt, bekommt ab dem 1. Januar für die ersten beiden Monate je 100 Dollar Nachlass. Die guten Vorsätze sind aber nur der halbe Grund. Anfang Januar bringt Novo Nordisk mit <a href="https://dividenden-rechner.github.io/aktien-hub/news/novo-nordisk-glemway-fda-zulassung/">Glemway</a> einen neuen Gegner in die Apotheken, und der wirbt mit einem noch niedrigeren Einstiegspreis.</p>
 <div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
@@ -1454,93 +1609,4 @@
 <ul>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/block-vereinbarung-justizministerium/">Block schließt Vereinbarung mit US-Justizministerium ab</a> (17.12.2026)</li>
 </ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Lebensmittelaktien erholen sich: Campbell&#x27;s springt um mehr als 7 Prozent</title><link>https://dividenden-rechner.github.io/aktien-hub/news/lebensmittelaktien-erholung-campbells-hershey-kraft-heinz/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/lebensmittelaktien-erholung-campbells-hershey-kraft-heinz/</guid><pubDate>Mon, 28 Dec 2026 17:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Campbell&#x27;s, Hershey, Kraft Heinz und General Mills steigen am Montag um vier bis sieben Prozent. Eine eigene Nachricht gibt es nicht. Die Aktien erholen sich von sehr niedrigen Kursen, während die Technologiewerte schwächeln.</description><enclosure url="https://images.unsplash.com/photo-1646763925272-990e7000e566?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8Z3JvY2VyeSUyMHN0b3JlJTIwc2hlbHZlcyUyMGNhbm5lZCUyMGZvb2R8ZW58MXwwfHx8MTc5ODQ3MzU0Mnww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die Lebensmittelwerte sind am Montag die Gewinner an der Wall Street. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/campbells/">Campbell's</a> legt auf dem Frankfurter Handelsplatz am Nachmittag um mehr als 7 Prozent auf gut 20 Euro zu, Hershey und <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/kraft-heinz/">Kraft Heinz</a> steigen um jeweils rund 4 Prozent, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/general-mills/">General Mills</a> ebenfalls. Auffällig ist dabei vor allem, dass es keinen Anlass gibt. Kein Konzern hat eine Meldung veröffentlicht, auch am Montag selbst lagen keine Konjunkturdaten vor, die den Sektor bewegen könnten. Die Bewegung ist deshalb eher eine Erholung von sehr niedrigen Kursen als eine Antwort auf Neuigkeiten.</p>
-<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Anlass:</strong> Keine Firmenmeldung. Die Zahlen von Campbell's vom 9. Dezember und die Prognosen der Branche sind bekannt.</p>
-<p><strong>Auslöser:</strong> Offenbar eine Mischung aus Kursen nahe Mehrjahrestiefs, dem Eindecken von Leerverkäufern und einer Flucht aus schwächelnden Technologiewerten.</p>
-<p><strong>Offen:</strong> Die Zinsen steigen weiter und die Mengen bei Snacks sinken. An diesen Problemen ändert der Tagesgewinn nichts.</p>
-</div>
-<h2 id="was-an-diesem-montag-passiert">Was an diesem Montag passiert</h2>
-<p>Zu den Einzelhandelsumsätzen, die als Erklärung naheliegen, gibt es heute nichts Neues. Die Zahlen für November lagen schon vor, die für Dezember kommen erst am 15. Januar. Die Kartenzahlungsdaten von Mastercard zeigten zuletzt ein Plus von 5,7 Prozent im Weihnachtsgeschäft, getragen von Elektronik und Onlinehandel. Für Lebensmittelhersteller sagt das wenig, denn dort belasten hohe Preise im Supermarkt die Haushalte.</p>
-<p>Stattdessen fällt der Blick auf die Börse insgesamt. Die US-Indizes starten schwächer, vor allem Technologiewerte stehen wegen des Streits um die Exportbeschränkungen für KI-Chips unter Druck. In solchen Tagen weichen Anleger gern auf Branchen aus, die als krisenfest gelten. Dazu kommt bei Campbell's, dass die Aktie rund ein Viertel im Jahr verloren hat und die Leerverkäufe hoch sind. Wer auf fallende Kurse gesetzt hat, muss bei steigenden Kursen Aktien zurückkaufen, und das verstärkt den Anstieg.</p>
-<h2 id="warum-die-aktien-so-tief-stehen">Warum die Aktien so tief stehen</h2>
-<p>Die Branche hat ein Jahr hinter sich, in dem Verbraucher stärker auf den Preis achteten und die Mengen sanken. General Mills senkte im Februar die Prognose, die Aktie brach damals um 8 Prozent ein, und auch im Dezember lag die Prognose am unteren Ende der Spanne. Campbell's meldete am 9. Dezember zwar mehr Umsatz als erwartet und bestätigte die Jahresziele, der bereinigte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> fiel jedoch von 0,77 auf 0,45 US-Dollar. Bei Snacks sinken die Mengen um mehr als 8 Prozent. Kraft Heinz hatte im November Preiserhöhungen für 2027 angekündigt, was den Sektor damals kurz beflügelte.</p>
-<p>Hinzu kommt die Geldpolitik. Die Fed hat den <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/zinsen-und-dividendenaktien/" title="Zinsen und Dividendenaktien: Warum steigende Zinsen so wehtun können">Leitzins</a> auf 4,00 bis 4,25 Prozent angehoben, und die Märkte rechnen mit weiteren Schritten im kommenden Jahr. Hohe Zinsen machen Dividendenwerte weniger attraktiv, weil Anleihen eine Alternative bieten. Am Mittwoch erscheint das Protokoll der Dezember-Sitzung, davon hängt viel ab.</p>
-<h2 id="die-kennzahlen-im-aktien-hub">Die Kennzahlen im Aktien-Hub</h2>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Unternehmen</th>
-<th>KGV</th>
-<th>Dividendenrendite</th>
-<th>Ausschüttung auf Free Cashflow</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/cpb.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/campbells/">Campbell's</a></td>
-<td>21,0</td>
-<td>5,0 %</td>
-<td>47 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hsy.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/hershey/">Hershey</a></td>
-<td>19,4</td>
-<td>3,4 %</td>
-<td>55 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/khc.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kraft-heinz/">Kraft Heinz</a></td>
-<td>k. A.</td>
-<td>6,8 %</td>
-<td>54 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gis.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/general-mills/">General Mills</a></td>
-<td>k. A.</td>
-<td>8,0 %</td>
-<td>100 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Werte aus dem Aktien-Hub, Stand vor dem heutigen Handel, Gewinne und Cashflow der letzten vier Quartale. Für Kraft Heinz und General Mills liegt im Aktien-Hub kein KGV vor.</em></p>
-<p>Auffällig ist General Mills: Die hohe Rendite wird derzeit fast vollständig aus dem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflow</a> bezahlt, für Rückschläge bleibt kaum Spielraum. Bei Campbell's und Kraft Heinz ist die Dividende besser gedeckt, bei Hershey sogar deutlich. Ob die Erholung hält, hängt vor allem davon ab, ob die Firmen 2027 ihre Preise anheben können, ohne dass die Käufer abwandern.</p>
-<p><img alt="Grafik: Campbell's-Kurs in den letzten vier Wochen, in Euro" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/campbells-kurs-monat-1228.png" /></p>
-<p>Der Chart zeigt, wie klein der heutige Sprung im Vergleich zum Verlust des Monats ist: Auch nach dem Plus liegt die Aktie in vier Wochen noch fast 9 Prozent im Minus. Ein Tag mit steigenden Kursen macht noch keine Wende.</p>
-<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/campbells-quartalszahlen-umsatz-gewinn-erwartung/">Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/general-mills-quartalszahlen-q2-2027-prognose-unteres-ende/">General Mills: Quartalszahlen und Prognose am unteren Ende</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/kraft-heinz-q3-2026-zahlen/">Kraft Heinz: Zahlen zum dritten Quartal 2026</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/hershey-q3-2026-zahlen/">Hershey: Zahlen zum dritten Quartal 2026</a></li>
-</ul>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Investing.com, 28.12.2026: Why is Campbell's stock climbing today?</li>
-<li>Mastercard SpendingPulse, 22.12.2026</li>
-<li>Aktiencheck und Zacks, 28.12.2026: Marktberichte</li>
-<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
-</ul></details>
-<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Toyota verdoppelt geplante Aktionärsrückzahlungen auf bis zu 14 Billionen Yen</title><link>https://dividenden-rechner.github.io/aktien-hub/news/toyota-aktienrueckkauf-kapitalallokation-dividende/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/toyota-aktienrueckkauf-kapitalallokation-dividende/</guid><pubDate>Mon, 28 Dec 2026 13:42:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Toyota steigert die geplanten Aktionärsrückzahlungen von 7 auf bis zu 14 Billionen JPY. Zudem legten die japanischen Aktienrückkäufe im Halbjahr um 64 Prozent zu.</description><enclosure url="https://images.unsplash.com/photo-1786027875636-f37ee2bbdf0d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8VG95b3RhJTIwUkFWNCUyMGRyaXZpbmclMjBtb3VudGFpbiUyMHJvYWR8ZW58MXwwfHx8MTc5ODQ2MjUyNHww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<ol>
-<li>Die japanischen <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkäufe</a> stiegen im Zeitraum April bis September um 64 Prozent im Vergleich zur Vorperiode. Toyota machte dabei knapp ein Drittel des gesamten Rückkaufvolumens aus.</li>
-<li>Für die kommenden fünf Jahre plant Toyota eine Steigerung der Aktionärsrückzahlungen von 7 Billionen JPY auf 11 bis 14 Billionen JPY. Die Investitionen in Forschung und Anlagen steigen zugleich um 38 Prozent von 16 auf 22 Billionen JPY.</li>
-<li>Die erwartete Jahresdividende liegt bei 100 JPY je Aktie, was einer Rendite von etwa 2,90 Prozent beim Kurs von 3.447 JPY entspricht. Im Monat November 2026 tätigte Toyota jedoch null Aktienrückkäufe.</li>
-</ol>
-</div>
-<h2 id="rekordwelle-bei-japanischen-aktienruckkaufen">Rekordwelle bei japanischen Aktienrückkäufen</h2>
-<p>Im Zeitraum von April bis September verzeichneten die an der japanischen Börse notierten Unternehmen einen Anstieg der Aktienrückkäufe um 64 Prozent im Vergleich zur Vorperiode. Erstmals seit der globalen Finanzkrise von 2008 übertraf das Volumen der Aktienrückkäufe die ausgezahlten Dividenden. Der Automobilhersteller Toyota Motor machte in den Monaten April bis September knapp ein Drittel des gesamten Werts aller japanischen Aktienrückkäufe aus.</p>
-<p>Ein maßgeblicher Kurstreiber für die Toyota-Aktie (7203.T) ist neben den Rückkäufen der Devisenmarkt. Nach einem Anstieg des US-Dollars auf über 161 JPY kletterte der Aktienkurs an einem Handelstag um 1,11 Prozent auf einen Schlusskurs von 3.447 JPY. Da Toyota für das Gesamtjahr mit einem Wechselkurs von 157 JPY kalkuliert, führt der schwächere Yen zu Erwartungen auf verbesserte Gewinne. Dennoch gibt es Risiken: Für den Monat November 2026 meldete Toyota null zurückgekaufte Stammaktien (0 JPY), während das bestehende Rückkaufprogramm ein Gesamtvolumen von bis zu 610 Millionen Aktien im Wert von bis zu 1,3 Billionen JPY vorsieht. Bis Ende November wurden 108.933.600 Aktien für knapp 330,0 Milliarden JPY zurückgekauft. Bei einem öffentlichen Rückkaufangebot zum Preis von 2.725 JPY lag die Überzeichnung beim 2,53-Fachen, sodass lediglich 39,6 Prozent der angedienten Papiere akzeptiert wurden. Grund für das Angebot war der Abbau von Überkreuzbeteiligungen durch vier große Nicht-Lebensversicherer.</p>
-<h2 id="einordnung">Einordnung</h2>
-<p>Toyota verändert seine Kapitalallokation für den Fünfjahreszeitraum bis Ende März 2031 im Vergleich zur vorherigen Fünfjahresperiode grundlegend. Der Bestand an Netto-Finanzmitteln außerhalb des Finanzgeschäfts sinkt von rund 15 Billionen JPY Ende März 2026 auf 7 Billionen JPY Ende März 2031, was einer Reduzierung um mehr als 50 Prozent beziehungsweise rund 8 Billionen JPY entspricht. Gleichzeitig steigen die Aufwendungen für Ausrüstungsinvestitionen und Forschung von 16 Billionen JPY in den vergangenen fünf Jahren auf 22 Billionen JPY in den kommenden fünf Jahren, was ein Plus von rund 38 Prozent darstellt.</p>
-<p>Auch die Summe aus Dividenden und Aktienrückkäufen erhöht sich von zuvor 7 Billionen JPY auf künftig 11 bis 14 Billionen JPY. Dies entspricht im maximalen Szenario einer Verdopplung um 100 Prozent. Die erwartete Dividende je Aktie liegt bei 100 JPY, was bei einem Kurs von 3.447 JPY eine erwartete <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> von etwa 2,90 Prozent ergibt. Das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">Kurs-Gewinn-Verhältnis</a> (KGV) beläuft sich auf ungefähr 11, während das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Buchwert-Verhältnis</a> (KBV) bei etwa 1,03 liegt. Die künftige Ausschüttungshöhe hängt jedoch direkt von der künftigen Gewinnentwicklung ab.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Nikkei Asia</li>
-<li>STOCK EXPRESS</li>
-<li>TipRanks</li>
-<li><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/toyota-motor/">Toyota Motor Corporation</a></li>
-</ul></details>
-<p><em>Dieser Beitrag fasst Informationen aus den genannten Quellen in eigenen Worten zusammen. Keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
