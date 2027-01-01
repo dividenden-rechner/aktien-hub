@@ -19,6 +19,11 @@ story_portrait_seite: rechts
 story_portrait_schnitt: unten
 story_kopf: "Oracle: Gericht stoppt Steuervorteil"
 story_text: "Ein Richter in Michigan hat die 12-jährige Steuerbefreiung für Oracles Stargate-Rechenzentrum in Saline Township vorerst eingefroren, zwei Tage bevor sie gegolten hätte.\nEine Anwohnerin bestreitet, dass die Gemeinde die nötige öffentliche Anhörung abgehalten hat. Der Bau läuft weiter, die Steuerbefreiung ist aber offen. Über die Klage wird am 5. Januar verhandelt.\nFür Oracle geht es um einen Teil der Steuerlast eines Projekts, das laut Berichten rund 43 Milliarden Dollar wert ist und für OpenAI gebaut wird."
+image: https://images.unsplash.com/photo-1785682117394-4c8d27afc12a?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8c2VydmVyJTIwcmFjayUyMGluc3RhbGxhdGlvbiUyMHRlY2huaWNpYW4lMjB3b3JraW5nfGVufDF8MHx8fDE3OTg3ODc3MzR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Technician inspecting server racks with a handheld diagnostic tool"
+image_credit: "Foto: Valentin Lacoste auf Unsplash"
+image_source: https://unsplash.com/photos/technician-inspecting-server-racks-with-a-handheld-diagnostic-tool-A-b2nPSSK6E?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@valentinlacoste?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Ein Gericht in Michigan hat die zwölfjährige Steuerbefreiung für Oracles Rechenzentrum in Saline Township vorläufig gestoppt. Richterin Rosemarie Aquilina vom Ingham County Circuit Court ordnete das Einfrieren am 29. Dezember an, nur zwei Tage bevor die Regelung gegolten hätte. Die Steuerbefreiung wird damit nicht aufgehoben, muss aber warten, bis über die Beschwerde der Anwohnerin Kathryn Haushalter entschieden ist. Der Bau des Campus läuft unverändert weiter.
 
