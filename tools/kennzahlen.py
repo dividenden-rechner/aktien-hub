@@ -7,6 +7,7 @@ Der Kurs wird mit dem EZB-Referenzkurs des Handelstags in die Berichtswaehrung u
 import glob, json, os, re, urllib.request, xml.etree.ElementTree as ET
 
 import skala_pruefung
+import dividenden_reihen as DR
 
 EZB = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
 
@@ -401,6 +402,7 @@ def main():
         pass
     for t, f in alle.items():
         skala_pruefung.pruefe(f, t)      # Aktienzahl in Tausend/Millionen, Cent statt Euro
+        DR.anwenden(f, t)                # recherchierte Dividendenreihen (nur Teilzahlung oder falsch berechnet)
         if t in AUSGENOMMEN:
             continue
         z = isin.get(t) or ({"isin": f["isin"]} if f.get("isin") else None)
@@ -416,8 +418,11 @@ def main():
         kurs = k_eur * (rate[w] if w != "EUR" else 1.0)   # Kurs in Berichtswaehrung
         gj = f["gj"]
         dps_r = f["k"].get("dividende_je_aktie") or f["k"].get("dividende_je_aktie_ber") or []
-        if f.get("quelle") == "ESEF":   # Europa: Luecken der getaggten Reihe aus der gezahlten Summe (getaggt geht vor)
-            dps_r = [list(x) for x in sorted({**dict(f["k"].get("dividende_je_aktie_ber") or []), **dict(f["k"].get("dividende_je_aktie") or [])}.items())]
+        dps_serie = dps_r   # Zählung der Erhöhungen: alle Jahre
+        if f.get("quelle") == "ESEF":   # Europa: Lücken der gemeldeten Reihe aus der gezahlten Summe, aber nie fürs Wachstum mischen (Telenor, KPN)
+            ber, gem = f["k"].get("dividende_je_aktie_ber") or [], f["k"].get("dividende_je_aktie") or []
+            dps_serie = [list(x) for x in sorted({**dict(ber), **dict(gem)}.items())]
+            dps_r = DR.reine_reihe(gem, ber)
         dps = wert_am(f, "dividende_je_aktie", gj) or wert_am(f, "dividende_je_aktie_ber", gj)
         dw = f.get("dps_w")   # Dividende in anderer Waehrung als der Bericht (ESEF, z. B. AB InBev): in Berichtswaehrung umrechnen
         if dw and dw != w and dps:
@@ -479,7 +484,7 @@ def main():
              "kbv": r2(bw / ek, 2) if bw and ek and ek > 0 else None,
              "ausschuettung": r2(dps / eps * 100, 0) if dps and eps and eps > 0 else None,
              "fcf_rendite": r2(fcf / bw * 100) if fcf is not None and bw else None,
-             "div_wachstum_5j": sinnvoll(cagr_best(dps_r)[0]), "div_wachstum_jahre": cagr_best(dps_r)[1], "div_wachstum_10j": sinnvoll(cagr(dps_r, 9)),
+             "div_wachstum_5j": sinnvoll(DR.wachstum(dps_r)[0]), "div_wachstum_jahre": DR.wachstum(dps_r)[1], "div_wachstum_10j": sinnvoll(DR.wachstum(dps_r, 9, 9)[0]),
              "dividende_berechnet": "dividende_je_aktie" not in f["k"], "cf_basis": cf_basis}
         # Erweiterte Werte fuer den Screener (Geldbetraege zusaetzlich in USD, damit sie vergleichbar sind)
         usd = (rate["USD"] / rate[w]) if w != "EUR" and w in rate else rate.get("USD", 1.0)   # 1 Einheit Berichtswaehrung in USD
@@ -499,7 +504,7 @@ def main():
         eps_a = vj("eps_verw")
         fcf_a = (vj("operativer_cf") - abs(vj("capex"))) if vj("operativer_cf") is not None and vj("capex") is not None else None
         streak = 0
-        for (e1, a), (e2, b) in zip(reversed(dps_r[:-1]), reversed(dps_r[1:])):
+        for (e1, a), (e2, b) in zip(reversed(dps_serie[:-1]), reversed(dps_serie[1:])):
             if b > a * 1.001:
                 streak += 1
             else:
@@ -526,10 +531,10 @@ def main():
             "umsatz_wachstum": wachs(ums, vj("umsatz")), "umsatz_wachstum_3j": wachs(ums, vj("umsatz", 3), 3), "umsatz_wachstum_5j": wachs(ums, vj("umsatz", 5), 5),
             "gewinn_wachstum": wachs(gew, vj("gewinn")), "gewinn_wachstum_5j": wachs(gew, vj("gewinn", 5), 5),
             "eps_wachstum": wachs(eps, eps_a), "fcf_wachstum": wachs(fcf, fcf_a) if cf_basis != "ttm" else None,
-            "div_wachstum_1j": wachs(dps_r[-1][1], dps_r[-2][1]) if len(dps_r) > 1 else None,
+            "div_wachstum_1j": DR.wachstum(dps_r, 1, 1)[0],
             # Ganze Datenreihe (bis 10 Jahre) durchgehend erhoeht: die echte Serie ist vermutlich laenger -> 99 = "9+"
             # Recherchierte Serie aus der Aristokraten-/Dividend-Kings-Liste (dividendenseiten.json) hat Vorrang vor der Zählung aus SEC-Daten
-            "dividendenserie": ((CFG.get(t) or {}).get("serie") or {}).get("jahre") if ((CFG.get(t) or {}).get("serie") or {}).get("jahre") is not None else ((99 if dps_r and streak >= len(dps_r) - 1 and streak >= 9 else streak) if dps_r else None),
+            "dividendenserie": ((CFG.get(t) or {}).get("serie") or {}).get("jahre") if ((CFG.get(t) or {}).get("serie") or {}).get("jahre") is not None else ((99 if dps_serie and streak >= len(dps_serie) - 1 and streak >= 9 else streak) if dps_serie else None),
             # Zahlweise: Zahlungen pro Jahr und die Monate, in denen gezahlt wird (Monate noch zu recherchieren, siehe zahlmonate)
             "zahlweise": {4: "vierteljährlich", 12: "monatlich", 2: "halbjährlich", 1: "jährlich"}.get((CFG.get(t) or {}).get("rhythmus")),
             "zahlmonate": (CFG.get(t) or {}).get("zahlmonate") or ZM.get(t),
@@ -700,6 +705,7 @@ def main():
     asien_werte(out, rate, tag)
     idx_werte(out, rate, tag)
     dividenden_korrektur(out)
+    zahlungen_zwoelf_monate(out, alle)
     modellwerte(out)
     ohne_kurs(out, rate)
     boersenwert_normalisieren(out)
@@ -833,6 +839,7 @@ def dividenden_korrektur(out):
     KORR = lade("data/dividenden-korrekturen.json", "firmen")
     TER = lade("data/dividenden-termine.json", "firmen")
     CFG = {f["sym"]: f for f in (lade("data/dividendenseiten.json", "firmen") or [])}
+    QUARTAL = lade("data/sec/quartal.json", "firmen")
     def alter(d):
         try:
             return (heute - _dt.date.fromisoformat(str(d)[:10])).days
@@ -850,6 +857,10 @@ def dividenden_korrektur(out):
         kurs = o.get("kurs_usd") if o.get("waehrung") == "USD" else None
         reg = rh = sonder = None; quelle = None
         ko, cf = KORR.get(t), CFG.get(t)
+        if ko and not ko.get("regulaer") and not ko.get("ausgesetzt"):   # reiner Hinweis (z. B. fcf_hinweis) darf die aktuelle Dividende nicht blockieren
+            for feld, wert in (ko.get("felder") or {}).items():
+                o[feld] = wert
+            ko = None
         for feld, wert in ((ko or {}).get("felder") or {}).items():   # belegte Einzelkorrekturen, z. B. Wachstum ohne Corona-Basisjahr, auch bei Nicht-USD-Werten
             o[feld] = wert
         ter = [x for x in TER.get(t, []) if x.get("waehrung", "USD") == "USD"]
@@ -864,6 +875,10 @@ def dividenden_korrektur(out):
             reg = regs[-1]["betrag"]; rh = (cf or {}).get("rhythmus") or rhythmus_aus(regs); quelle = "beschluss"
         elif cf and (cf.get("serie") or {}).get("betrag"):
             reg, rh, quelle = cf["serie"]["betrag"], cf.get("rhythmus"), "recherche"
+        elif kurs and not o.get("bdc") and zahl(o.get("dividende")):   # alle übrigen US-Werte: letzte Quartalsdividende aus dem SEC-Bericht x 4
+            j = DR.jahresbetrag_aus_quartalen(((QUARTAL.get(t) or {}).get("quartale") or {}).get("dividende_je_aktie"), o["dividende"], heute)
+            if j:
+                reg, rh, quelle = j / 4, 4, "quartalsbericht"
         if sonder is None and sond:
             sonder = sum(x["betrag"] for x in sond)
         if sonder is None and cf and (cf.get("sonder") or {}).get("betrag_jahr"):
@@ -910,6 +925,26 @@ def dividenden_korrektur(out):
                 o.update({"dividende": None, "rendite": None})
             elif o.get("bdc") and o["bdc"].get("rendite"):
                 o["rendite"] = o["bdc"]["rendite"]   # BDCs: regulaere Quartalsdividende statt SEC-Summe mit Zusatzdividenden
+
+
+def zahlungen_zwoelf_monate(out, alle):
+    """Verschobene Zahltage ausgleichen: sonst stehen fünf oder drei Quartalszahlungen gegen zwölf Monate Cashflow."""
+    n = []
+    for t, o in out.items():
+        if o.get("dividende_basis") != "aktuell" or o.get("dividende_sonder"):   # nur mit belegter laufender Dividende
+            continue
+        if o.get("cf_basis") != "ttm" or o.get("waehrung") != "USD" or not o.get("dividenden_usd") or not o.get("dividende") or not o.get("boersenwert_usd") or not o.get("kurs_usd"):
+            continue
+        jahr = ((alle.get(t) or {}).get("k", {}).get("dividenden_gezahlt") or [[None, None]])[-1][1]
+        neu = DR.zahlungen_glaetten(o["dividenden_usd"], o["dividende"] * o["boersenwert_usd"] / o["kurs_usd"], jahr)
+        if neu == abs(o["dividenden_usd"]):
+            continue
+        o["dividenden_usd"], o["dividenden_geglaettet"] = round(neu), True
+        for feld, basis in (("fcf_ausschuettung", "fcf_usd"), ("ocf_ausschuettung", "ocf_usd"), ("ffo_ausschuettung", "ffo_usd")):
+            if o.get(feld) is not None and o.get(basis) and o[basis] > 0:
+                o[feld] = r2(neu / o[basis] * 100, 0)
+        n.append(t)
+    print(len(n), "Firmen mit verschobenen Dividendenzahlungen ausgeglichen:", " ".join(n))
 
 
 def modellwerte(out):
