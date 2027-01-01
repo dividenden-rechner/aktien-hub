@@ -27,3 +27,11 @@ def test_boersentag():
     assert kursarchiv.boersentag(d(2027, 1, 1, 0, 10)).isoformat() == "2026-12-31"   # verspäteter Lauf nach Mitternacht
     assert kursarchiv.boersentag(d(2027, 1, 3, 15)).isoformat() == "2026-12-31"   # Sonntag, Freitag war Neujahr
     assert kursarchiv.boersentag(d(2027, 1, 10, 15)).isoformat() == "2027-01-08"
+
+def test_viele_renditen_verschwunden():
+    alt = {str(i): o() for i in range(12)}
+    assert ids({k: o(rendite=None, dividende=None) for k in alt}, alt, {}, H) == ["weg-2027-01-01"]
+
+def test_neujahr_blendet_nichts_aus():
+    import dividenden_reihen as d
+    assert d.aeltestes_jahr(H) == 2024 and d.aeltestes_jahr(datetime.date(2027, 5, 1)) == 2025
