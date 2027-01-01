@@ -21,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (1001)
+### Online (1002)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -98,8 +98,9 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 01.01.2027 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2027 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 01.01.2027 09:00 | Beste Dividendenaktien Europa: Die Top 10 für 2027 | [9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md) |
 | 01.01.2027 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2027 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
+| 01.01.2027 08:50 | Die Zahlen kommen: Banken, Arbeitsmarkt und Inflation im Januar 2027 | [manuell_2027-01-01/0002_0850-news-ausblick.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0002_0850-news-ausblick.md) |
 | 01.01.2027 08:30 | Richter friert Steuervorteil für Oracles Rechenzentrum in Michigan ein | [manuell_2027-01-01/0001_0830-oracle-michigan-steuervorteil-gericht.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0001_0830-oracle-michigan-steuervorteil-gericht.md) |
-| 01.01.2027 08:20 | Was Buffetts erste Lieblingsaktie für unsere Strategie zeigt | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
+| 01.01.2027 08:20 | Von Buffett lernen: Was seine erste Lieblingsaktie für unsere Anlagestrategie sagt | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 | 01.01.2027 07:45 | Dogs of the Dow 2027: Was die Investmentstrategie taugt | [manuell_2027-01-01/0001_0745-dogs-of-the-dow-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-01/0001_0745-dogs-of-the-dow-2027.md) |
 | 31.12.2026 22:10 | Intel ernennt Vishnu Gangaswamy Venkatesh zum Chief Accounting Officer | [79738768_2026-12-31/7789_2210-intel-vernaktsch-cfo-wechsel-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738768_2026-12-31/7789_2210-intel-vernaktsch-cfo-wechsel-2027.md) |
 | 31.12.2026 19:00 | DEFCON 1: Warum Bill Ackman und Microsofts KI-Chef vor der Cyber-Welle warnen | [manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0003_1900-ackman-cyber-suleyman.md) |

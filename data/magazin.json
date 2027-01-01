@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "slug": "news-ausblick",
+   "title": "Die Zahlen kommen: Banken, Arbeitsmarkt und Inflation im Januar 2027",
+   "sym": "",
+   "date": "2027-01-01T08:50:00+01:00"
+  },
+  {
    "slug": "oracle-michigan-steuervorteil-gericht",
    "title": "Richter friert Steuervorteil für Oracles Rechenzentrum in Michigan ein",
    "sym": "ORCL",
@@ -8,7 +14,7 @@
   },
   {
    "slug": "buffett-geico-1951-the-security-i-like-best",
-   "title": "Was Buffetts erste Lieblingsaktie für unsere Strategie zeigt",
+   "title": "Von Buffett lernen: Was seine erste Lieblingsaktie für unsere Anlagestrategie sagt",
    "sym": "BRK-B",
    "date": "2027-01-01T08:20:00+01:00"
   },
