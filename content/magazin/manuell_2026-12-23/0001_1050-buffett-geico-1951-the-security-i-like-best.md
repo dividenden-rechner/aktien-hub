@@ -1,6 +1,6 @@
 ---
-title: "Was Buffetts erste Lieblingsaktie für unsere Strategie zeigt"
-seo_title: "Was Buffetts erste Lieblingsaktie für unsere Strategie zeigt"
+title: "Von Buffett lernen: Was seine erste Lieblingsaktie für unsere Anlagestrategie sagt"
+seo_title: "Von Buffett lernen: Was seine erste Lieblingsaktie für unsere Anlagestrategie sagt"
 description: "Wenige Wochen nach Warren Buffetts Tod lohnt der Blick auf seinen ersten großen Treffer. 1951 begründete er in einer Zeitung, warum er Geico kaufte. Was damals stimmte, wie es weiterging und auf welche Bewertungen Anleger bei Versicherern achten sollten."
 date: 2027-01-01 08:20
 author: "Kilian Treß"
