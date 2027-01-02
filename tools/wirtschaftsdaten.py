@@ -27,6 +27,9 @@ FRED_REIHEN = {
     "ICSA": ("Erstanträge auf Arbeitslosengeld USA (wöchentlich)", "Anzahl"),
     "PAYEMS": ("Beschäftigte außerhalb der Landwirtschaft USA", "Tausend"),
     "CES0500000003": ("Durchschnittlicher Stundenlohn USA", "US-Dollar"),
+    "ECBDFR": ("Einlagensatz der EZB", "Prozent"),
+    "DGS10": ("Rendite zehnjähriger US-Staatsanleihen", "Prozent"),
+    "IRLTLT01DEM156N": ("Rendite zehnjähriger Bundesanleihen", "Prozent"),
 }
 
 # Fed-Feeds: Quelle -> URL
@@ -67,7 +70,7 @@ def fred_laden(schluessel):
         try:
             d = json.loads(holen("https://api.stlouisfed.org/fred/series/observations?" + q))
         except Exception as e:  # Netzfehler je Reihe nicht den ganzen Lauf abbrechen lassen
-            fehler.append(f"{kennung}: {e}")
+            fehler.append(f"{kennung}: {str(e).replace(schluessel, '***')}")
             continue
         werte = []
         for b in d.get("observations", []):
@@ -87,6 +90,42 @@ def fred_laden(schluessel):
         "stand": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "reihen": reihen,
     }
+
+
+def europa_laden(alt):
+    """Inflation und Arbeitslosenquote für den Euroraum und Deutschland (Eurostat). Fällt eine Abfrage aus, bleibt der alte Stand."""
+    basis = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
+    abfragen = {"inflation": "prc_hicp_minr?unit=RCH_A&coicop18=TOTAL&geo=EA&geo=DE",
+                "arbeitslos": "une_rt_m?s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&geo=EA21&geo=DE"}
+    out = dict((alt or {}).get("reihen", {}))
+    for name, q in abfragen.items():
+        try:
+            d = json.loads(holen(basis + q + "&format=JSON&lang=EN&sinceTimePeriod=2015-01"))
+            zeit, geo = d["dimension"]["time"]["category"]["index"], d["dimension"]["geo"]["category"]["index"]
+            neu = {}
+            for g, gi in geo.items():
+                w = [[m + "-01", d["value"][str(gi * len(zeit) + ti)]] for m, ti in sorted(zeit.items()) if d["value"].get(str(gi * len(zeit) + ti)) is not None]
+                if len(w) < 24:
+                    raise ValueError(f"{g}: zu wenige Werte")
+                neu[name + ("_de" if g == "DE" else "_ea")] = w
+            out.update(neu)
+            print("Eurostat", name, {k: v[-1] for k, v in neu.items()})
+        except Exception as e:
+            print("WARNUNG Eurostat", name, e, file=sys.stderr)
+    return {"quelle": "Eurostat", "stand": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "reihen": out}
+
+
+def termine_laden(schluessel):
+    """Nächste Veröffentlichungstage der US-Berichte."""
+    out = []
+    for rid, name in ((50, "US-Arbeitsmarktbericht"), (10, "US-Inflation")):
+        q = urllib.parse.urlencode({"release_id": rid, "api_key": schluessel, "file_type": "json", "include_release_dates_with_no_data": "true",
+                                    "sort_order": "desc", "limit": 40})
+        try:
+            out += [[x["date"], name] for x in json.loads(holen("https://api.stlouisfed.org/fred/release/dates?" + q))["release_dates"] if x["date"] >= date.today().isoformat()]
+        except Exception as e:
+            print("WARNUNG Termine", name, str(e).replace(schluessel, "***"), file=sys.stderr)
+    return sorted(out)
 
 
 def _text(el, tag):
@@ -132,10 +171,25 @@ def fed_laden():
 def main():
     schluessel = os.environ.get("FRED_API_KEY", "").strip()
     if schluessel:
-        schreiben("fred.json", fred_laden(schluessel))
+        neu = fred_laden(schluessel)
+        try:      # fällt eine Reihe aus, bleibt ihr letzter Stand
+            with open(os.path.join(OUT, "fred.json"), encoding="utf-8") as f:
+                neu["reihen"] = {**json.load(f)["reihen"], **neu["reihen"]}
+        except (OSError, ValueError, KeyError):
+            pass
+        schreiben("fred.json", neu)
         print("FRED geschrieben")
+        t = termine_laden(schluessel)
+        if t:
+            schreiben("termine.json", {"termine": t}); print("Termine", t)
     else:
         print("Kein FRED_API_KEY gesetzt, fred.json bleibt unverändert", file=sys.stderr)
+    try:
+        with open(os.path.join(OUT, "europa.json"), encoding="utf-8") as f:
+            alt = json.load(f)
+    except (OSError, ValueError):
+        alt = None
+    schreiben("europa.json", europa_laden(alt))
     schreiben("fed-meldungen.json", fed_laden())
     print("Fed-Meldungen geschrieben")
 
