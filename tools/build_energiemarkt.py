@@ -240,7 +240,7 @@ def live_block(reihen, schluss=None):
             f'<p class="s" style="margin-bottom:10px">{text}</p><div>{zl}</div></div>')
 
 
-LIVE_JS = '<script src="../../assets/live-kurse.js?v=20270102a" defer></script>'
+LIVE_JS = '<script src="../../assets/live-kurse.js?v=20270102b" defer></script>'
 
 
 def oel_abschnitt(js):
