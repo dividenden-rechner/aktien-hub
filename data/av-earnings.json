@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 02:55 UTC",
+ "updated": "2027-01-02 12:37 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -37,7 +37,7 @@
    "fiscal": "2026-09-30",
    "cur": "USD",
    "zeit": "vor",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02"
   },
   {
    "sym": "TECH",
@@ -285,7 +285,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-17",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02"
   },
   {
    "sym": "DIS",
@@ -1086,7 +1086,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02"
   },
   {
    "sym": "DELL",
@@ -1241,7 +1241,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02"
   },
   {
    "sym": "CPRT",
@@ -1489,7 +1489,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-08",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02"
   },
   {
    "sym": "CASY",
@@ -1665,7 +1665,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-12",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02"
   },
   {
    "sym": "LEN",
@@ -1679,7 +1679,11 @@
    "rev_est": 8765866660.0,
    "rev_n": 7,
    "est_stand": "2026-12-12",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02",
+   "eps_act": 0.79,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-16",
+   "rev_act": 7646146000.0
   },
   {
    "sym": "NDSN",
@@ -1693,7 +1697,11 @@
    "rev_est": 828750000.0,
    "rev_n": 6,
    "est_stand": "2026-12-12",
-   "act_try": "2026-12-15"
+   "act_try": "2027-01-02",
+   "eps_act": 3.52,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-15",
+   "rev_act": 848124000.0
   },
   {
    "sym": "JBL",
@@ -1706,7 +1714,12 @@
    "eps_n": 8,
    "rev_est": 11013646260.0,
    "rev_n": 7,
-   "est_stand": "2026-12-16"
+   "est_stand": "2026-12-16",
+   "act_try": "2027-01-02",
+   "eps_act": 4.96,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-16",
+   "rev_act": 12546000000.0
   },
   {
    "sym": "LEN",
@@ -1719,7 +1732,12 @@
    "eps_n": 11,
    "rev_est": 8765866660.0,
    "rev_n": 7,
-   "est_stand": "2026-12-16"
+   "est_stand": "2026-12-16",
+   "act_try": "2027-01-02",
+   "eps_act": 0.79,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-16",
+   "rev_act": 7646146000.0
   },
   {
    "sym": "ACN",
