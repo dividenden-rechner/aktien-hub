@@ -1,19 +1,32 @@
-import os,json,time,urllib.request,urllib.parse
-K=os.environ["FMP_API_KEY"].strip()
-def g(n,u,h=None,t=20):
+import os,json,time,re,io,urllib.request,urllib.parse
+def raw(u,h=None,t=60):
+    with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36",**(h or {})}),timeout=t) as r: return r.read()
+def v(n,f):
     a=time.time()
-    try:
-        with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36",**(h or {})}),timeout=t) as r: b=r.read().decode("utf-8","replace")
-        print("==",n,round(time.time()-a,1),len(b),b[:420].replace("\n"," | ").replace(K,"***"))
-    except Exception as e: print("==",n,round(time.time()-a,1),"FEHLER",str(e)[:150].replace(K,"***"))
-F="https://financialmodelingprep.com/stable/"
-g("fmp quote",F+"quote?symbol=BZUSD&apikey="+K)
-for p in("historical-price-eod/light","historical-price-eod/full"): g("fmp "+p,F+p+"?symbol=BZUSD&from=2026-12-15&apikey="+K)
-g("fmp 2023",F+"historical-price-eod/light?symbol=BZUSD&from=2023-12-01&to=2023-12-20&apikey="+K)
-for s in("CLUSD","NGUSD","GCUSD","SIUSD"): g("fmp hist "+s,F+"historical-price-eod/light?symbol="+s+"&from=2026-12-20&apikey="+K)
-for h in("query1","query2"): g("yahoo "+h,f"https://{h}.finance.yahoo.com/v8/finance/chart/CL=F?range=1mo&interval=1d")
-g("agsi",'https://agsi.gie.eu/api?country=DE&size=3',{"x-key":os.environ["AGSI_API_KEY"].strip()})
-g("energy-charts","https://api.energy-charts.info/price?bzn=DE-LU&start=2026-12-30&end=2027-01-02",t=60)
-g("smard","https://www.smard.de/app/chart_data/4067/DE/index_hour.json")
-g("frankfurter","https://api.frankfurter.app/latest?from=USD&to=EUR")
-g("elexon","https://data.elexon.co.uk/bmrs/api/v1/datasets/MID?from=2026-12-31T00:00Z&to=2027-01-01T23:59Z&format=json")
+    try: print("==",n,round(time.time()-a,1),str(f())[:900],"|",round(time.time()-a,1),"s",flush=True)
+    except Exception as e: print("==",n,round(time.time()-a,1),"FEHLER",str(e)[:150],flush=True)
+def sm(f,reg):
+    i=json.loads(raw(f"https://www.smard.de/app/chart_data/{f}/{reg}/index_hour.json",t=20))["timestamps"]
+    s=json.loads(raw(f"https://www.smard.de/app/chart_data/{f}/{reg}/{f}_{reg}_hour_{i[-1]}.json",t=20))["series"]
+    s=[x for x in s if x[1] is not None];return len(i),len(s),time.strftime("%Y-%m-%d %H",time.gmtime(s[-1][0]/1000)),s[-1][1]
+for f,n in((4169,"DE"),(254,"FR"),(256,"NL"),(4997,"BE"),(4170,"AT"),(257,"PL"),(259,"CH"),(252,"DK1"),(255,"IT"),(258,"258"),(260,"260"),(4996,"Anr"),(4998,"NO2"),(253,"DK2"),(261,"261"),(262,"262")):
+    v(f"smard {f} {n}",lambda:sm(f,"DE"))
+k=os.environ["AGSI_API_KEY"].strip()
+v("agsi de",lambda:raw("https://agsi.gie.eu/api?country=DE&from=2026-12-20&to=2027-01-02&size=30",{"x-key":k},80)[:500])
+v("agsi uebersicht",lambda:raw("https://agsi.gie.eu/api?date=2026-12-31",{"x-key":k},80)[:700])
+def oil():
+    h=raw("https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en").decode("utf-8","replace")
+    l=re.findall(r'href="([^"]+\.xlsx[^"]*)"',h);return [x[-130:] for x in l]
+v("oil links",oil)
+def hist():
+    import openpyxl
+    h=raw("https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en").decode("utf-8","replace")
+    l=[x for x in re.findall(r'href="([^"]+\.xlsx[^"]*)"',h) if re.search("2005|istory",x)]
+    u=l[0].replace("&amp;","&");u=u if u.startswith("http") else "https://energy.ec.europa.eu"+u
+    wb=openpyxl.load_workbook(io.BytesIO(raw(u,t=120)),read_only=True,data_only=True)
+    out=[wb.sheetnames]
+    for n in wb.sheetnames[:2]:
+        rows=list(wb[n].iter_rows(values_only=True))[:8];kopf=rows[0];ix=[i for i,c in enumerate(kopf) if c and str(c).startswith("DE")]
+        out.append((n,len(kopf),[kopf[i] for i in ix][:10],[[str(r[0])[:12]]+[r[i] for i in ix][:10] for r in rows[1:6]]))
+    return out
+v("oil hist",hist)

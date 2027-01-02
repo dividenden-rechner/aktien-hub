@@ -10,6 +10,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
       - run: python3 tools/probe_oel.py
         env:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
