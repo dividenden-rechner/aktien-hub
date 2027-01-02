@@ -2,7 +2,7 @@
 
 Spalten der Liste: 153
 Instrumente nach Filter: 2322
-Zugeordnet: **668** von 666. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
+Zugeordnet: **669** von 667. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
