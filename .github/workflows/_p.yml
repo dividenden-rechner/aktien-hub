@@ -1,0 +1,17 @@
+name: Liste Probe
+on: {push: {branches: [liste-probe]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: |
+          cat > p.py <<'P'
+          import json,urllib.request
+          def q(b): return json.loads(urllib.request.urlopen(urllib.request.Request("https://api.hyperliquid.xyz/info",data=json.dumps(b).encode(),headers={"Content-Type":"application/json"}),timeout=20).read())
+          m,c=q({"type":"metaAndAssetCtxs","dex":"xyz"})
+          l=sorted(((float(x["dayNtlVlm"]),u["name"][4:],x["markPx"],x["prevDayPx"]) for u,x in zip(m["universe"],c) if not u.get("isDelisted")),reverse=True)
+          print("LI",len(l))
+          for i in range(0,len(l),8): print("LI"," | ".join(f"{n} {p} ({pv}) {v/1e6:.1f}M" for v,n,p,pv in l[i:i+8]))
+          P
+          python3 p.py
