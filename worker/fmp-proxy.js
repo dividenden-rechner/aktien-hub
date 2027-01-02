@@ -21,6 +21,44 @@ function ttl(pfad) {
 }
 const MAX_PRO_MINUTE = 40;   // neue (nicht gemerkte) Abrufe pro Besucher und Minute
 
+// ---- /live: Oel, Gas, Gold und Silber aus dem ausserboerslichen Handel, rund um die Uhr. Regeln wie in tools/wochenendkurs.py ----
+const COINS = { brent: "xyz:BRENTOIL", wti: "xyz:CL", erdgas: "xyz:NATGAS", gold: "xyz:GOLD", silber: "xyz:SILVER" };
+const STD = 3600000, NYF = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric" });
+function ny(t) { const o = {}; NYF.formatToParts(new Date(t)).forEach((p) => { o[p.type] = +p.value; }); return o; }
+function karfreitag(j) {
+  const f = Math.floor, a = j % 19, b = f(j / 100), c = j % 100, h = (19 * a + b - f(b / 4) - f((b - f((b + 8) / 25) + 1) / 3) + 15) % 30;
+  const l = (32 + 2 * (b % 4) + 2 * f(c / 4) - h - (c % 4)) % 7, m = f((a + 11 * h + 22 * l) / 451), s = h + l - 7 * m + 114;
+  return Date.UTC(j, f(s / 31) - 1, (s % 31) + 1 - 2);
+}
+function offen(t) {   // Handelstag: 18 Uhr am Vorabend bis 17 Uhr New York, die Stunde Pause zaehlt als offen
+  const p = ny(t), d = new Date(Date.UTC(p.year, p.month - 1, p.day + (p.hour >= 18 ? 1 : 0))), md = (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
+  return d.getUTCDay() % 6 !== 0 && md !== 101 && md !== 1225 && d.getTime() !== karfreitag(d.getUTCFullYear());
+}
+function schluss(t) { t = Math.floor(t / STD) * STD; while (!(ny(t).hour === 17 && offen(t))) t -= STD; return t; }   // Ende des letzten vollen Handelstags
+function oeffnet(t) { t = Math.floor(t / STD) * STD; while (!offen(t)) t += STD; return t; }
+async function hl(b) {
+  const r = await fetch("https://api.hyperliquid.xyz/info", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) });
+  if (!r.ok) throw new Error("Quelle " + r.status);
+  return r.json();
+}
+async function live(t, cache) {
+  const s = schluss(t), rk = new Request("https://cache.fmp-proxy.internal/live-schluss/" + s), da = await cache.match(rk);
+  let ref = da ? await da.json() : null;
+  if (!ref) {
+    ref = {};
+    for (const k in COINS) {
+      const c = await hl({ type: "candleSnapshot", req: { coin: COINS[k], interval: "1h", startTime: s - 6 * STD, endTime: s - 1 } });
+      if (c.length) ref[k] = +c[c.length - 1].c;
+    }
+    await cache.put(rk, new Response(JSON.stringify(ref), { headers: { "Cache-Control": "max-age=" + (Object.keys(ref).length === Object.keys(COINS).length ? 86400 : 300) } }));
+  }
+  const m = await hl({ type: "allMids", dex: "xyz" }), werte = {};
+  for (const k in COINS) { const p = +m[COINS[k]], r = ref[k]; if (p && r && p / r > 0.6 && p / r < 1.6) werte[k] = { preis: p, schluss: r }; }
+  if (!Object.keys(werte).length) throw new Error("keine Werte");
+  const auf = offen(t);
+  return { zeit: t, offen: auf, oeffnet: auf ? null : oeffnet(t), schluss: s, werte };
+}
+
 export default {
   async fetch(req, env, ctx) {
     const o = req.headers.get("Origin") || "";
@@ -54,6 +92,20 @@ export default {
         } catch (e) { /* naechste Quelle */ }
       }
       return new Response("kein Logo", { status: 404, headers: { ...cors, "Cache-Control": "public, max-age=3600" } });
+    }
+    if (lu.pathname === "/live") {
+      const c = caches.default, k = new Request("https://cache.fmp-proxy.internal/live"), alt = new Request("https://cache.fmp-proxy.internal/live-letzter");
+      const aus = (b, st) => new Response(b, { status: st || 200, headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "no-store" } });
+      const hit = await c.match(k);
+      if (hit) return aus(await hit.text());
+      try {
+        const b = JSON.stringify(await live(Date.now(), c));
+        ctx.waitUntil(Promise.all([c.put(k, new Response(b, { headers: { "Cache-Control": "max-age=60" } })), c.put(alt, new Response(b, { headers: { "Cache-Control": "max-age=10800" } }))]));
+        return aus(b);
+      } catch (e) {          // Quelle gestoert: letzter Stand mit seiner Uhrzeit, hoechstens drei Stunden alt
+        const l = await c.match(alt);
+        return l ? aus(await l.text()) : aus(JSON.stringify({ fehler: "nicht erreichbar" }), 502);
+      }
     }
     if (!env.FMP_API_KEY) return new Response(JSON.stringify({ "Error Message": "Server nicht eingerichtet (FMP_API_KEY fehlt)" }), { status: 503, headers: { ...cors, "Content-Type": "application/json" } });
 
