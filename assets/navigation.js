@@ -231,3 +231,31 @@
     else { var nl = nav.querySelector(".hub-nl"); if (nl) nav.insertBefore(a, nl); else nav.appendChild(a); }
   } catch (e) {}
 })();
+
+/* Firmenseiten (Übersicht, Dividende, Fair Value): Adresse kopieren oder über das Teilen-Menü des Handys verschicken */
+(function () {
+  function los() {
+    if (!/\/aktien-hub\/[a-z0-9-]+\/((dividende|fair-value)\/)?(index\.html)?$/.test(location.pathname)) return;
+    var zeile = document.querySelector("main .titlerow") || document.querySelector(".titlerow"), h = zeile && zeile.querySelector("h1");
+    if (!h || document.getElementById("teilen")) return;
+    var url = location.origin + location.pathname.replace(/index\.html$/, ""), titel = h.textContent.trim();
+    var st = document.createElement("style");
+    st.textContent = "#teilen{display:flex;flex-wrap:wrap;align-items:center;gap:2px 22px;margin:0 0 8px}#teilen button{font:inherit;font-size:14px;font-weight:600;color:#1a7a45;background:none;border:0;padding:0;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}#teilen button:hover{text-decoration:underline}#teilen svg{width:17px;height:17px;flex:none}#teilen input{font:inherit;font-size:16px;width:100%;padding:9px 10px;border:1px solid #dfe5ea;border-radius:6px}";
+    document.head.appendChild(st);
+    var S = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+    var box = document.createElement("div"); box.id = "teilen";
+    box.innerHTML = '<button type="button">' + S + '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span aria-live="polite">Link kopieren</span></button>' +
+      (navigator.share ? '<button type="button">' + S + '<path d="M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>Teilen</button>' : "");
+    zeile.parentNode.insertBefore(box, zeile.nextSibling);
+    var b = box.querySelectorAll("button"), t = b[0].querySelector("span"), uhr;
+    function fertig() { t.textContent = "Link kopiert"; clearTimeout(uhr); uhr = setTimeout(function () { t.textContent = "Link kopieren"; }, 2500); }
+    function ersatz() {      // ohne Zwischenablage: Adresse markiert anzeigen
+      var f = box.querySelector("input") || box.appendChild(document.createElement("input"));
+      f.readOnly = true; f.value = url; f.setAttribute("aria-label", "Adresse dieser Seite"); f.focus(); f.select();
+      try { if (document.execCommand("copy")) { f.remove(); fertig(); } } catch (e) {}
+    }
+    b[0].onclick = function () { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(fertig, ersatz); else ersatz(); };
+    if (b[1]) b[1].onclick = function () { navigator.share({ title: titel, url: url }).catch(function () {}); };
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", los); else los();
+})();
