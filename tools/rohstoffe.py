@@ -100,9 +100,22 @@ def main():
     meldungen = []
     gelungen = set()
     gesperrt = False
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import fmp_rohstoffe
+    for k in fmp_rohstoffe.SYMBOLE:      # Terminkurse mit eigenem Schluessel, verlaesslicher als Yahoo
+        try:
+            w = fmp_rohstoffe.reihe(k)
+            _, name, einheit, _f = YAHOO[k]
+            frueher = [x for x in alt.get(k, {}).get("werte", []) if x[0] < w[0][0]]   # aeltere Jahre bleiben (Kassapreis bzw. Monatswerte)
+            reihen[k] = {"name": name, "einheit": einheit, "frequenz": "täglich", "quelle": "Terminkontrakt " + fmp_rohstoffe.SYMBOLE[k], "werte": frueher + w}
+            gelungen.add(k)
+        except Exception as ex:
+            meldungen.append(f"fmp {k}: {str(ex)[:120]}")
     for k, (tk, name, einheit, faktor) in YAHOO.items():
         if gesperrt:
             break
+        if k in gelungen:
+            continue
         try:
             w = yahoo(tk, faktor)
             if len(w) > 30:

@@ -1,6 +1,6 @@
 /* Rohstoffe: Klick auf eine Zeile öffnet darunter den Verlauf (Daten aus daten/<id>.json), Zeitraum wählbar, Werte beim Darüberfahren oder Antippen. */
 (function () {
-  var Z = [["1 Monat", 31], ["3 Monate", 92], ["1 Jahr", 366], ["5 Jahre", 1830], ["10 Jahre", 3660]];
+  var Z = [["1 Monat", 31], ["3 Monate", 92], ["1 Jahr", 365], ["5 Jahre", 1830], ["10 Jahre", 3660]];
   var cache = {};
   function de(v, dez) { return v.toLocaleString("de-DE", { minimumFractionDigits: dez, maximumFractionDigits: dez }); }
   function dez(v) { return Math.abs(v) >= 1000 ? 0 : (Math.abs(v) >= 100 ? 1 : 2); }
@@ -16,29 +16,30 @@
     if (v.length < 2) v = pts.slice(-2);
     var lo = Infinity, hi = -Infinity;
     v.forEach(function (p) { if (p[1] < lo) lo = p[1]; if (p[1] > hi) hi = p[1]; });
-    var pad = (hi - lo) * .08 || 1; lo -= pad; hi += pad;
-    var W = 720, H = 280, L = 56, R = 10, T = 10, B = 26, n = v.length;
+    var sp = (hi - lo || 1) / 4, po = Math.pow(10, Math.floor(Math.log10(sp))), fa = sp / po, st = (fa < 1.5 ? 1 : fa < 3.5 ? 2 : fa < 7.5 ? 5 : 10) * po, nk = Math.max(0, -Math.floor(Math.log10(st) + 1e-9));
+    lo = Math.floor(lo / st) * st; hi = Math.ceil(hi / st) * st;
+    var s = window.innerWidth < 600, F = s ? 23 : 12, W = 720, H = s ? 440 : 300, L = s ? 84 : 56, R = 10, T = 14, B = s ? 44 : 28, n = v.length;
     var t0 = new Date(v[0][0] + "T00:00:00Z").getTime(), t1 = new Date(v[n - 1][0] + "T00:00:00Z").getTime() || t0 + 1;
     function X(s) { return L + (new Date(s + "T00:00:00Z").getTime() - t0) / ((t1 - t0) || 1) * (W - L - R); }
     function Y(x) { return T + (hi - x) / (hi - lo) * (H - T - B); }
     var g = "", i;
-    for (i = 0; i < 5; i++) {
-      var yv = lo + (hi - lo) * i / 4, yy = Y(yv);
+    for (i = 0; i <= Math.round((hi - lo) / st); i++) {
+      var yv = lo + st * i, yy = Y(yv);
       g += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + yy.toFixed(1) + '" y2="' + yy.toFixed(1) + '" stroke="currentColor" stroke-opacity=".12"/>' +
-        '<text x="' + (L - 6) + '" y="' + (yy + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="currentColor" fill-opacity=".65">' + de(yv, dez(hi)) + "</text>";
+        '<text x="' + (L - 6) + '" y="' + (yy + 4).toFixed(1) + '" text-anchor="end" font-size="' + F + '" fill="currentColor" fill-opacity=".65">' + de(yv, nk) + "</text>";
     }
-    var spann = tage, last = "";
-    for (i = 0; i <= 5; i++) {
-      var tt = t0 + (t1 - t0) * i / 5, dd = new Date(tt), lab;
+    var spann = tage, last = "", K = s ? 3 : 5;
+    for (i = 0; i <= K; i++) {
+      var tt = t0 + (t1 - t0) * i / K, dd = new Date(tt), lab;
       lab = spann > 800 ? String(dd.getUTCFullYear()) : (spann > 120 ? ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"][dd.getUTCMonth()] + " " + String(dd.getUTCFullYear()).slice(2) : dd.getUTCDate() + "." + (dd.getUTCMonth() + 1) + ".");
       if (lab === last) continue; last = lab;
-      g += '<text x="' + (L + (W - L - R) * i / 5).toFixed(1) + '" y="' + (H - 7) + '" text-anchor="' + (i === 0 ? "start" : (i === 5 ? "end" : "middle")) + '" font-size="11" fill="currentColor" fill-opacity=".65">' + lab + "</text>";
+      g += '<text x="' + (L + (W - L - R) * i / K).toFixed(1) + '" y="' + (H - 7) + '" text-anchor="' + (i === 0 ? "start" : (i === K ? "end" : "middle")) + '" font-size="' + F + '" fill="currentColor" fill-opacity=".65">' + lab + "</text>";
     }
     var xy = v.map(function (p) { return X(p[0]).toFixed(1) + "," + Y(p[1]).toFixed(1); }).join(" L");
     var flaeche = "M" + X(v[0][0]).toFixed(1) + "," + (H - B) + " L" + xy + " L" + X(v[n - 1][0]).toFixed(1) + "," + (H - B) + "Z";
     box.querySelector(".cv").innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Verlauf ' + d.name + '">' + g +
-      '<path d="' + flaeche + '" fill="#2f9e5b" fill-opacity=".08"/><path d="M' + xy + '" fill="none" stroke="#2f9e5b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>' +
-      '<line class="ch" y1="' + T + '" y2="' + (H - B) + '" stroke="#14202b" stroke-opacity=".4" visibility="hidden"/><circle class="dot" r="4" fill="#2f9e5b" stroke="#fff" stroke-width="2" visibility="hidden"/></svg>';
+      '<path d="' + flaeche + '" fill="#99e6b1" fill-opacity=".35"/><path d="M' + xy + '" fill="none" stroke="#17693a" stroke-width="' + (s ? 4 : 2.5) + '" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<line class="ch" y1="' + T + '" y2="' + (H - B) + '" stroke="#14202b" stroke-opacity=".4" visibility="hidden"/><circle class="dot" r="' + (s ? 8 : 5) + '" fill="#17693a" stroke="#fff" stroke-width="2" visibility="hidden"/></svg>';
     var a = v[0][1], b = v[n - 1][1], p = (b / a - 1) * 100, mx = Math.max.apply(null, v.map(function (q) { return q[1]; })), mn = Math.min.apply(null, v.map(function (q) { return q[1]; }));
     var dz = dez(b);
     box.querySelector(".zf").textContent = "Veränderung im Zeitraum: " + (p >= 0 ? "▲ " : "▼ ") + de(Math.abs(p), 1) + " % · Hoch " + de(mx, dz) + " · Tief " + de(mn, dz) + " · " + d.einheit;
@@ -65,7 +66,7 @@
     tr.parentNode.insertBefore(neu, tr.nextSibling); tr.setAttribute("aria-expanded", "true");
     var box = td.firstChild, bt = box.querySelector(".bt");
     laden(id).then(function (d) {
-      var gewaehlt = 366;
+      var gewaehlt = 365;
       Z.forEach(function (z) {
         var b = document.createElement("button"); b.type = "button"; b.textContent = z[0];
         if (z[1] === gewaehlt) b.className = "on";

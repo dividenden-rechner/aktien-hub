@@ -3,14 +3,15 @@
 Kopf und Fuss kommen von einer bestehenden Seite (ranglisten/index.html), damit Menue und Stil gleich bleiben.
 Seite liegt im Aktien-Hub: aktien-hub/energie-markt/."""
 import datetime, glob, html, json, os, re
+from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = "https://dividenden-rechner.github.io/aktien-hub/"
 TITEL = "Energiemarkt: Öl, Gas und Strom in den USA und Europa"
-BESCHR = "Aktuelle Zahlen zum Energiemarkt: Ölpreise, Lagerbestände, Gasspeicher, Strompreise und Stromerzeugung mit Verlauf, täglich aus den Datenreihen des Aktien-Hubs."
+BESCHR = "Ölpreis Brent aktuell mit Chart, Spritpreise und Heizöl in Deutschland, Füllstand der Gasspeicher und Strompreise in Europa. Täglich aktualisiert im Aktien-Hub."
 GRUPPEN = [
-    ("USA", "Öl, Benzin, Gas und Strom in den USA", ["wti", "brent", "benzin", "diesel", "rohoel-lager", "rohoel-produktion", "raffinerie-auslastung",
+    ("USA", "Öl, Benzin, Gas und Strom in den USA", ["wti", "benzin", "diesel", "rohoel-lager", "rohoel-produktion", "raffinerie-auslastung",
                                                      "henry-hub", "erdgas-speicher", "strompreis", "kernkraft-ausfall", "prognose-brent", "prognose-henry-hub"]),
     ("Europa", "Gas und Strom in Europa", ["gasspeicher-eu", "gasspeicher-de", "strom-de", "strom-fr", "strom-es", "strom-it", "wind-de", "solar-de",
                                            "braunkohle-de", "erdgas-strom-de", "haushaltsstrom-de"]),
@@ -147,6 +148,181 @@ def meldungen():
     return [o[1] for o in sorted(out, key=lambda x: x[0], reverse=True)[:8]]
 
 
+HANDY = """@media(max-width:600px){.em table:not(#lv-tab){display:block;border-top:2px solid #14202b}.em table:not(#lv-tab) thead{display:none}.em table:not(#lv-tab) tbody{display:block}
+.em table:not(#lv-tab) tr:not(.cr){display:grid;grid-template-columns:minmax(0,1fr) 60px auto;gap:1px 14px;align-items:center;padding:11px 0;border-bottom:1px solid #dfe5ea}.em table:not(#lv-tab) tr:not(.cr)>td{display:block;width:auto;padding:0;border:0;text-align:right;white-space:nowrap}
+.em table:not(#lv-tab) tr>td.n{grid-column:1;grid-row:1/4;text-align:left;white-space:normal}.em table:not(#lv-tab) tr>td.s{grid-column:2;grid-row:1/4}.em td.s svg{width:60px}.em table:not(#lv-tab) tr>td.v{grid-column:3;grid-row:1;min-width:74px;font-size:16px}.em table:not(#lv-tab) tr>td.c{grid-column:3;grid-row:2;font-size:13px}.em table:not(#lv-tab) tr>td.c.vj{grid-row:3}.em tr.cr,.em tr.cr>td{display:block;width:auto}}"""
+EW_CSS = """<style>
+.ew{--g:#99e6b1;--d:#17693a;--b:#2563c9;font-size:15px}
+.ew h1{font-size:24px;line-height:1.2;margin:10px 0 8px}.ew h2{font-size:18px;line-height:1.3;margin:0 0 4px}
+.ew section{margin-top:44px}.ew .s{color:#55635b;font-size:13px;line-height:1.45;margin:0}.ew .lead{margin:0;font-size:16px;max-width:680px;color:#35433b;line-height:1.55}
+.ew .gross{display:flex;align-items:baseline;gap:10px;margin:10px 0 0}.ew .gross b{font-size:34px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums}
+.ew .gross span{color:#55635b;font-size:14px}.ew .vgl{display:flex;gap:28px;margin:14px 0 4px}.ew .vgl div{font-size:13px;color:#55635b}.ew .vgl b{display:block;font-size:16px;color:#14202b;font-variant-numeric:tabular-nums}
+.ew .tabs{display:flex;gap:22px;border-bottom:1px solid #dfe5ea;margin:10px 0 8px}.ew .tabs button{font:inherit;font-size:14px;color:#14202b;background:none;border:0;border-bottom:3px solid transparent;height:44px;padding:0;cursor:pointer}
+.ew .tabs button[aria-pressed=true]{border-bottom-color:var(--d);font-weight:700}.ew .chart svg{display:block;width:100%;height:auto;touch-action:pan-y;overflow:visible}.ew .tip{font-size:13px;min-height:20px;color:#14202b;font-variant-numeric:tabular-nums}
+.ew .zl{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 14px;border-bottom:1px solid #dfe5ea;padding:11px 0}.ew .zl.k{border-top:2px solid #14202b}
+.ew .zl .n{font-weight:600}.ew .zl .n small,.ew .zl .w small{display:block;font-weight:400;font-size:13px;color:#55635b;margin-top:1px}.ew .zl .w{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ew .bl{border-top:2px solid #14202b;margin-top:12px;padding-top:6px}.ew .br{display:grid;grid-template-columns:104px minmax(0,1fr) 54px;align-items:center;gap:10px;min-height:34px;font-size:14px}
+.ew .br .sp{position:relative;height:16px;background:#eef2ef}.ew .br i{position:absolute;left:0;top:0;bottom:0;background:#cfdad3}.ew .br u{position:absolute;top:-4px;bottom:-4px;width:2px;background:#14202b}
+.ew .br em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.ew .br.de{font-weight:700}.ew .br.de i{background:linear-gradient(to right,var(--g) 0,var(--g) calc(100% - 3px),var(--d) calc(100% - 3px))}
+.ew .lg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:#35433b;margin:8px 0 0}.ew .lg span{display:inline-flex;align-items:center;gap:7px}.ew .lg i{width:16px;height:3px;display:inline-block}
+.ew .ak{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:52px;border-bottom:1px solid #dfe5ea;text-decoration:none;color:#14202b}.ew .ak:hover{background:#f6faf7}.ew .ak img{width:32px;height:32px;object-fit:contain}
+.ew .ak span{font-weight:600}.ew .ak em{font-style:normal;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.ew .ak small{display:block;font-weight:400;font-size:13px;color:#55635b}
+.ew .ab{margin-top:24px}@media(min-width:760px){.ew .ab{margin-top:0}}.ew .zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 56px}.ew details>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #dfe5ea;border-bottom:1px solid #dfe5ea;font-weight:600;list-style:none}
+.ew details>summary::-webkit-details-marker{display:none}.ew details>summary::after{content:"";width:9px;height:9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);margin:-4px 4px 0 0}.ew details[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.ew details .lv{margin-top:18px}.ew ul.m{list-style:none;padding:0;margin:8px 0 0;border-top:2px solid #14202b}.ew ul.m li{margin:0;padding:11px 0;border-bottom:1px solid #dfe5ea}.ew ul.m a{color:#14202b;text-decoration:none;font-weight:500}.ew ul.m .mt{display:block;font-size:13px;color:#55635b}
+</style><style>""" + HANDY + "</style>"
+MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+AKTIEN = ["XOM", "CVX", "SHEL.L", "TTE.PA", "COP", "BP.L", "EQNR.OL", "ENI.MI", "REP.MC", "OMV.VI"]
+
+
+def lies(sid):
+    p = f"data/energie/{sid}.json"
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+def tag(s, jahr=False):
+    j, m, t = s[:10].split("-")
+    return f"{int(t)}. {MON[int(m) - 1]}" + (f" {j}" if jahr else "")
+
+
+def pz(a, b, n=1):
+    """Veränderung mit Vorzeichen, zum Beispiel '+7,1 %'."""
+    if not b:
+        return "–"
+    p = (a / b - 1) * 100
+    return "0 %" if abs(p) < 0.05 else f"{'+' if p > 0 else '−'}{de(abs(p), n)} %"
+
+
+def frisch(d, tage=5):
+    return d and (datetime.date.today() - datetime.date.fromisoformat(d["stand"][:10])).days <= tage
+
+
+def saison(pts, n=3):
+    """Gasspeicher nach Speicherjahr (Juli bis Juni): [[Name, [[Tag im Speicherjahr, Füllstand], ...]], ...], neuestes zuletzt."""
+    j = defaultdict(list)
+    for d, v in pts:
+        t = datetime.date.fromisoformat(d)
+        a = t.year if t.month >= 7 else t.year - 1
+        j[a].append([(t - datetime.date(a, 7, 1)).days, v])
+    return [[f"{a}/{str(a + 1)[2:]}", j[a]] for a in sorted(j)[-n:]]
+
+
+def balken(werte, einheit, dez, hoch=None, marke=None):
+    """werte: [(Name, Wert, ist_de)] ; marke: {Name: Vorjahreswert}"""
+    mx = hoch or max([w for _, w, _ in werte] + [0.01])
+    o = ""
+    for n, w, d in werte:
+        u = f'<u style="left:{min(marke[n] / mx * 100, 99.5):.1f}%"></u>' if marke and marke.get(n) else ""
+        o += f'<div class="br{" de" if d else ""}"><span>{html.escape(n)}</span><span class="sp"><i style="width:{max(w, 0) / mx * 100:.1f}%"></i>{u}</span><em>{de(w, dez)}{einheit}</em></div>'
+    return f'<div class="bl">{o}</div>'
+
+
+def oel_abschnitt(js):
+    d = lies("brent-termin") or lies("brent")
+    p = d["punkte"]
+    a, b = p[-1], p[-2]
+    m, j = _nahe(p, 30), _nahe(p, 365)
+    js["brent"] = p[-780:]
+    hoch = max(x[1] for x in p if x[0] >= (datetime.date.fromisoformat(a[0]) - datetime.timedelta(days=365)).isoformat())
+    v = (a[1] / b[1] - 1) * 100
+    satz = f"Ein Fass Brent kostet {de(a[1], 2)} Dollar, " + ("fast genauso viel wie" if abs(v) < 0.05 else f"{de(abs(v), 1)} Prozent {'mehr' if v > 0 else 'weniger'} als") + " am Handelstag davor."
+    k = (f'<section style="margin-top:28px"><h2>Ölpreis Brent</h2><p class="s">Letzter Kurs vom {tag(a[0], True)}, Terminkontrakt mit nächster Fälligkeit</p>'
+         f'<div class="gross"><b>{de(a[1], 2)}</b><span>Dollar je Fass (159 Liter)</span></div>'
+         f'<div class="vgl"><div><b>{pz(a[1], b[1])}</b>zum Vortag</div>' + (f"<div><b>{pz(a[1], m)}</b>in 30 Tagen</div>" if m else "") + (f"<div><b>{pz(a[1], j)}</b>in einem Jahr</div>" if j else "") + "</div>"
+         '<div class="tabs" id="oel-tabs" role="group" aria-label="Zeitraum"></div><div class="chart" id="oel" data-name="Brent"></div><div class="tip" id="oel-tip" aria-live="polite"></div>'
+         f'<noscript><p class="s">Höchster Schlusskurs der letzten zwölf Monate: {de(hoch, 2)} Dollar.</p></noscript></section>')
+    return satz, k
+
+
+def sprit_abschnitt():
+    o = ""
+    for i, (sid, n, zus) in enumerate((("super-de", "Super", "95 Oktan"), ("diesel-de", "Diesel", "an der Tankstelle"), ("heizoel-de", "Heizöl", "ab 2.000 Liter, mit Steuern"))):
+        d = lies(sid)
+        if not d:
+            continue
+        p = d["punkte"]
+        j = min(p, key=lambda x: abs((datetime.date.fromisoformat(p[-1][0]) - datetime.date.fromisoformat(x[0])).days - 365))
+        o += (f'<div class="zl{" k" if not o else ""}"><div class="n">{n}<small>{zus}</small></div><div class="w">{de(p[-1][1], 2)} €<small>{pz(p[-1][1], j[1])} in einem Jahr</small></div></div>')
+        st = d["stand"]
+    if not o:
+        return ""
+    return f'<section><h2>Was Tanken und Heizen in Deutschland kostet</h2><p class="s">Durchschnitt je Liter, Stand {tag(st, True)}</p><div style="margin-top:12px">{o}</div></section>'
+
+
+def gas_abschnitt(js):
+    d = lies("gasspeicher-de")
+    if not d:
+        return "", ""
+    p, vj = d["punkte"], _nahe(d["punkte"], 365)
+    js["gas"] = saison(p)
+    w, marke = [], {}
+    for c, n in [("EU", "EU gesamt")] + [x for x in SPALTEN if x[0] != "EU"]:
+        g = lies(f"gasspeicher-{c.lower()}")
+        if g and frisch(g, 8):
+            w.append((n, g["letzter"], c == "DE")); marke[n] = _nahe(g["punkte"], 365)
+    w = w[:1] + sorted(w[1:], key=lambda x: -x[1])
+    satz = f"Die deutschen Gasspeicher sind zu {de(p[-1][1], 1)} Prozent gefüllt" + (f", vor einem Jahr waren es {de(vj, 1)} Prozent." if vj else ".")
+    return satz, (f'<section><h2>Wie voll sind die Gasspeicher?</h2><p class="s">Füllstand in Prozent, Stand {tag(d["stand"], True)}</p><div class="zwei"><div>'
+                  f'<div class="gross"><b>{de(p[-1][1], 1)} %</b><span>in Deutschland</span></div><div class="chart" id="gas" style="margin-top:12px"></div><div class="lg" id="gas-lg"></div></div>'
+                  f'<div><p class="s" style="margin-top:14px">Länder im Vergleich. Der Strich zeigt den Stand vor einem Jahr.</p>{balken(w, "", 1, 100, marke)}</div></div></section>')
+
+
+def strom_abschnitt():
+    w, st = [], ""
+    for c, n in SPALTEN:
+        d = lies(f"strom-{c.lower()}") if c not in ("US", "EU") else None
+        if d and frisch(d, 4):
+            p = d["punkte"][-7:]
+            w.append((n, sum(x[1] for x in p) / len(p) / 10, c == "DE")); st = max(st, d["stand"])
+    hh = []
+    for c, n in SPALTEN:
+        d = lies(f"haushaltsstrom-{c.lower()}") if c not in ("GB", "EU", "US") else None
+        if d:
+            hh.append((n, d["letzter"], c == "DE"))
+    w.sort(key=lambda x: -x[1]); hh.sort(key=lambda x: -x[1])
+    eigen = next((x[1] for x in w if x[2]), None)
+    satz = f"Strom kostet an der deutschen Börse im Wochenschnitt {de(eigen, 1)} Cent je Kilowattstunde." if eigen else ""
+    hst = lies("haushaltsstrom-de")
+    o = '<section><h2>Was kostet Strom in Europa?</h2><div class="zwei">'
+    if w:
+        o += f'<div><p class="s">Börsenpreis in Cent je Kilowattstunde, Schnitt der letzten sieben Tage bis {tag(st)}</p>{balken(w, "", 1)}</div>'
+    if hh:
+        o += f'<div><p class="s ab">Haushalte zahlen mit Steuern und Netzentgelten, Cent je Kilowattstunde, {datum(hst["stand"])}</p>{balken(hh, "", 1)}</div>'
+    return satz, o + "</div></section>"
+
+
+def mix_abschnitt():
+    w, st = [], ""
+    for sid, n in (("wind-de", "Wind an Land"), ("erdgas-strom-de", "Erdgas"), ("braunkohle-de", "Braunkohle"), ("solar-de", "Solar")):
+        d = lies(sid)
+        if d and frisch(d, 10):
+            p = d["punkte"][-30:]
+            w.append((n, sum(x[1] for x in p) / len(p), n.startswith(("Wind", "Solar")))); st = max(st, d["stand"])
+    if len(w) < 3:
+        return ""
+    w.sort(key=lambda x: -x[1])
+    return (f'<section><h2>Woher kommt der deutsche Strom?</h2><p class="s">Vier wichtige Quellen, mittlere Leistung in Gigawatt, letzte 30 Tage bis {tag(st)}. Grün sind Wind und Sonne.</p>{balken(w, "", 1)}</section>')
+
+
+def aktien_abschnitt():
+    try:
+        kz = json.load(open("data/kennzahlen.json", encoding="utf-8"))["werte"]
+        fs = json.load(open("data/firmenseiten.json", encoding="utf-8"))["firmen"]
+    except (OSError, ValueError, KeyError):
+        return ""
+    slug = {x["sym"]: x["slug"] for x in fs}
+    if os.path.exists("data/firmen-slugs.json"):
+        for k, v in json.load(open("data/firmen-slugs.json", encoding="utf-8")).items():
+            slug.setdefault(k, v.get("slug") if isinstance(v, dict) else v)
+    slug.setdefault("SHEL.L", slug.get("SHEL"))
+    KURZ = {"XOM": "Exxon Mobil", "CVX": "Chevron", "SHEL.L": "Shell", "TTE.PA": "TotalEnergies", "COP": "ConocoPhillips", "BP.L": "BP"}
+    w = [(t, kz[t]) for t in AKTIEN if kz.get(t) and kz[t].get("rendite") and slug.get(t) and os.path.exists(f"aktien-hub/{slug[t]}/index.html") and os.path.exists(f"assets/logos/hub/{t}.png")]
+    w.sort(key=lambda x: -x[1]["rendite"])
+    o = "".join(f'<a class="ak" href="../{slug[t]}/"><img src="../../assets/logos/hub/{t}.png" alt="" width="32" height="32" loading="lazy"><span>{html.escape(KURZ.get(t) or o_["name"])}'
+                f'<small>{html.escape(de(o_["kurs_eur"], 2))} €</small></span><em>{de(o_["rendite"], 2)} %<small>Rendite</small></em></a>' for t, o_ in w)
+    return (f'<section><h2>Welche Dividendenaktien hängen am Ölpreis?</h2><p class="s">Ölkonzerne, sortiert nach Dividendenrendite</p><div class="zwei ao" style="border-top:2px solid #14202b;margin-top:12px">{o}</div></section>') if w else ""
+
+
 def main():
     tpl = open("ranglisten/index.html", encoding="utf-8").read()
     kopf, rest = tpl.split('<main class="wrap">', 1)
@@ -159,22 +335,27 @@ def main():
     kopf = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">', kopf)
     kopf = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", kopf, flags=re.S)
     kopf = kopf.replace('="../', '="../../'); fuss = fuss.replace('="../', '="../../')
-    idx = json.load(open("data/energie/index.json", encoding="utf-8"))
-    stand = idx.get("stand", "")
-    css = CSS + LV_CSS
-    o = kopf + '<main class="wrap em">\n' + css + f'\n<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">Energiemarkt</span></nav>\n'
-    o += f"<h1>{html.escape(TITEL)}</h1>\n<p>Ölpreise, Lagerbestände, Gasspeicher, Strompreise und Stromerzeugung. Die Zahlen kommen aus eigenen Datenreihen, die der Aktien-Hub regelmäßig fortschreibt. Die Grafik zeigt jeweils den jüngsten Zeitraum.</p>\n"
-    o += vergleichsmatrix()
-    for _, ueber, ids in GRUPPEN:
+    js = {}
+    s1, oel = oel_abschnitt(js)
+    s2, gas = gas_abschnitt(js)
+    s3, strom = strom_abschnitt()
+    o = kopf + '<main class="wrap em ew">\n' + CSS + LV_CSS + EW_CSS + '\n<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">Energiemarkt</span></nav>\n'
+    o += f'<h1>{html.escape(TITEL)}</h1>\n<p class="lead">{" ".join(x for x in (s1, s2, s3) if x)}</p>\n'
+    o += oel + sprit_abschnitt() + aktien_abschnitt() + gas + strom + mix_abschnitt()
+    for g, ueber, ids in GRUPPEN:
+        if g != "USA":
+            continue
         rows = "".join(zeile(i) for i in ids)
-        if rows:
-            o += f'<h2>{html.escape(ueber)}</h2>\n<table><thead><tr><th>Reihe</th><th>Aktuell</th><th>Änderung</th><th>Verlauf</th></tr></thead><tbody>{rows}</tbody></table>\n'
+        o += f'<section><h2>{html.escape(ueber)}</h2><p class="s">Amtliche Zahlen, teils mit einigen Tagen Verzug. WTI ist hier der Kassapreis.</p>\n<table style="margin-top:10px"><thead><tr><th>Reihe</th><th>Aktuell</th><th>Änderung</th><th>Verlauf</th></tr></thead><tbody>{rows}</tbody></table></section>\n'
     m = meldungen()
     if m:
-        o += "<h2>Neueste Energie-Meldungen</h2>\n<ul>" + "".join(m) + "</ul>\n"
-    o += ('<p class="qu">Änderung: Veränderung gegenüber dem vorherigen Wert der Reihe (Tag, Woche, Monat oder Halbjahr, je nach Reihe). '
-          "Quellen: U.S. Energy Information Administration (EIA), Gas Infrastructure Europe (AGSI+), Energy-Charts (Fraunhofer ISE), Bundesnetzagentur (SMARD), Eurostat. "
-          f"Datenstand des letzten Laufs: {html.escape(stand)}.</p>\n</main>\n")
+        o += '<section><h2>Neueste Energie-Meldungen</h2>\n<ul class="m">' + "".join(m).replace(' <span class="mt">· ', '<span class="mt">') + "</ul></section>\n"
+    o += f'<section><details><summary>Alle Länder und Kennzahlen als Tabelle</summary>{vergleichsmatrix()}</details></section>\n'
+    stand = json.load(open("data/energie/index.json", encoding="utf-8")).get("stand", "")
+    o += ('<section><p class="qu">Änderung in der Tabelle: gegenüber dem vorherigen Wert der Reihe (Tag, Woche, Monat oder Halbjahr). Der Ölpreis Brent wird mehrmals täglich aktualisiert; am Wochenende ruht der Handel. '
+          "Quellen: U.S. Energy Information Administration (EIA), Europäische Kommission (Weekly Oil Bulletin), Gas Infrastructure Europe (AGSI+), Energy-Charts (Fraunhofer ISE), Bundesnetzagentur (SMARD), Eurostat, Terminkurse (aggregiert). "
+          f'Datenstand des letzten Laufs: {html.escape(stand)}. Gold, Kupfer, Weizen und mehr: <a href="../rohstoffe/">Rohstoffpreise</a>.</p></section>\n'
+          '<script type="application/json" id="ew-daten">' + json.dumps(js, ensure_ascii=False, separators=(",", ":")) + '</script><script src="../../assets/energie.js?v=20270102a" defer></script>\n</main>\n')
     os.makedirs("aktien-hub/energie-markt", exist_ok=True)
     open("aktien-hub/energie-markt/index.html", "w", encoding="utf-8").write(o + fuss)
     print("Seite geschrieben: aktien-hub/energie-markt/index.html")
