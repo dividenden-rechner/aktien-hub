@@ -83,7 +83,7 @@ def main():
     kopf = kopf.replace('="../', '="../../'); fuss = fuss.replace('="../', '="../../')
     o = kopf + '<main class="wrap em">\n' + CSS + EXTRA + '\n<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">Rohstoffe</span></nav>\n'
     o += f"<h1>{html.escape(TITEL)}</h1>\n<p>Preise der wichtigsten Rohstoffe in US-Dollar, mit Veränderung zum Vormonat und zum Vorjahr. Antippen öffnet den Verlauf bis zu zehn Jahre zurück.</p>\n"
-    o += EW_CSS.replace("<style>" + HANDY + "</style>", "") + '<div class="ew">' + live_block(["brent", "wti", "erdgas", "gold", "silber"]) + "</div>\n"
+    o += EW_CSS.replace("<style>" + HANDY + "</style>", "") + '<div class="ew">' + live_block(["brent", "wti", "erdgas", "gold", "silber", "platin", "kupfer"]) + "</div>\n"
     for titel, ids in GRUPPEN:
         rows = "".join(zeile(reihen[i]) for i in ids if i in reihen)
         if rows:
