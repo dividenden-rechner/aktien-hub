@@ -1,6 +1,149 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 02 Jan 2027 12:10:11 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 02 Jan 2027 14:54:03 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Nach zwei Jahren Rückgang wieder Rekord: Tesla verkauft im Schlussquartal mehr Autos als je zuvor</title><link>https://dividenden-rechner.github.io/aktien-hub/news/tesla-q4-2026-auslieferungen-rekord/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/tesla-q4-2026-auslieferungen-rekord/</guid><pubDate>Sat, 02 Jan 2027 16:00:00 +0100</pubDate><category>Nachrichten</category><dc:creator>Kilian Treß</dc:creator><description>Tesla hat im vierten Quartal 2026 erstmals mehr als 500.000 Fahrzeuge ausgeliefert und das Jahr mit dem ersten Wachstum seit 2023 beendet. Was hinter den Zahlen steckt, wie die Quartale des Jahres verliefen und was sie für die Aktie nicht sagen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/tesla-model-s-logo-tesla-fans-schweiz.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Tesla hat das Jahr 2026 mit einem Rekord beendet und damit eine Durststrecke gebrochen. Im vierten Quartal lieferte der Konzern 511.037 Fahrzeuge aus, so viele wie in keinem Quartal zuvor und gut 22 % mehr als ein Jahr früher. Für das Gesamtjahr stehen 1.835.718 Auslieferungen zu Buche, zwölf Prozent mehr als 2025 und mehr als im bisherigen Rekordjahr 2023. Es ist das erste Wachstum nach zwei Jahren mit sinkenden Verkaufszahlen. Die Börse reagiert erst am Montag, denn Tesla hat die Zahlen am Samstagmorgen veröffentlicht.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Das Quartal:</strong> 511.037 Auslieferungen, 506.455 produzierte Fahrzeuge und 20,7 Gigawattstunden Energiespeicher. Bei allen drei Werten meldet Tesla einen Quartalsrekord.</p>
+<p><strong>Die Erwartung:</strong> Die Analysten hatten im Schnitt mit rund 479.000 Auslieferungen gerechnet. Tesla lag damit knapp sieben Prozent darüber.</p>
+<p><strong>Die Einschränkung:</strong> Auslieferungen sind kein Gewinn. Die Aktie wird an der Börse vor allem an Robotaxi, Robotern und künstlicher Intelligenz gemessen, und darüber sagt die Mitteilung nichts. Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/quartalszahlen-lesen/" title="Quartalszahlen lesen: Umsatz, Gewinn, Ausblick richtig einordnen">Quartalszahlen</a> folgen am 21. Januar.</p>
+</div>
+<h2 id="das-quartal-in-zahlen">Das Quartal in Zahlen</h2>
+<p>Der Zuwachs kommt fast vollständig aus dem Model 3 und Model Y, die zusammen auf 503.307 Auslieferungen kamen und damit 98 % der Gesamtzahl ausmachen. Die übrigen Modelle, zu denen Model S, Model X, Cybertruck, Semi und Cybercab zählen, lieferten dagegen nur noch 7.730 Fahrzeuge aus, gut ein Drittel weniger als im Vorjahresquartal. Tesla hat im Quartal 4.582 Fahrzeuge weniger produziert als ausgeliefert und damit leicht Lagerbestände abgebaut.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Kennzahl</th>
+<th>Q4 2026</th>
+<th>Q3 2026</th>
+<th>Q4 2025</th>
+<th>Veränderung zum Vorjahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auslieferungen gesamt</td>
+<td>511.037</td>
+<td>486.532</td>
+<td>418.227</td>
+<td>+22 %</td>
+</tr>
+<tr>
+<td>davon Model 3/Y</td>
+<td>503.307</td>
+<td>478.237</td>
+<td>406.585</td>
+<td>+24 %</td>
+</tr>
+<tr>
+<td>davon andere Modelle</td>
+<td>7.730</td>
+<td>8.295</td>
+<td>11.642</td>
+<td>−34 %</td>
+</tr>
+<tr>
+<td>Produktion</td>
+<td>506.455</td>
+<td>464.391</td>
+<td>434.358</td>
+<td>+17 %</td>
+</tr>
+<tr>
+<td>Energiespeicher (GWh)</td>
+<td>20,7</td>
+<td>13,7</td>
+<td>14,2</td>
+<td>+46 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Die Auslieferungen enthalten keine Fahrzeuge, die Tesla in das eigene Robotaxi-Netz gestellt hat.</em></p>
+<h2 id="wie-das-jahr-verlief">Wie das Jahr verlief</h2>
+<p>Das Jahr begann schwach. Im ersten Quartal lieferte Tesla nur 358.023 Fahrzeuge aus und baute rund 50.000 Autos mehr, als es verkaufte. Im zweiten Quartal kam der Umschwung mit 480.126 Auslieferungen, deutlich mehr als die damals erwarteten 406.000. Als Gründe nannten Beobachter günstigere Varianten von Model 3 und Model Y, hohe Benzinpreise in Europa und die Ausweitung der Fahrassistenz FSD. Das dritte Quartal brachte 486.532, das vierte nun 511.037.</p>
+<p><img alt="Tesla Auslieferungen je Quartal 2025 und 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/tesla-auslieferungen-quartale-2025-2026.png" /></p>
+<p>Bei der Einordnung des Zuwachses hilft der Blick auf das Vorjahr. Das dritte Quartal 2025 war mit 497.099 Fahrzeugen der bisherige Rekord, weil US-Käufer vor dem Ende der Steuergutschrift von 7.500 Dollar am 30. September 2025 noch schnell zugriffen. Das vierte Quartal 2025 fiel danach auf 418.227 und ist eine niedrige Vergleichsbasis. Das Plus von 22 % im Schlussquartal ist deshalb zum Teil eine Gegenbewegung. Das dritte Quartal 2026 lag mit 486.532 sogar knapp zwei Prozent unter dem Rekordwert des Vorjahres.</p>
+<h2 id="was-dahintersteckt">Was dahintersteckt</h2>
+<p>Regionale Zahlen nennt Tesla nicht. Nach Berichten von Reuters trugen eine Erholung in Europa und kräftige Exporte aus China den Rekord, während die Nachfrage in China selbst schwach blieb. Bemerkenswert ist zudem das Geschäft mit Energiespeichern, das im Schlussquartal auf 20,7 Gigawattstunden wuchs. Im Gesamtjahr waren es 56,7 Gigawattstunden, gut ein Fünftel mehr als 2025 mit 46,7.</p>
+<p><img alt="Blick auf das Display eines Tesla mit aktivierter Fahrassistenz auf einer mehrspurigen Straße" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/tesla-fsd-display-josh-sorenson.jpg" />
+<em>Foto: Josh Sorenson auf Unsplash</em></p>
+<h2 id="was-die-zahlen-nicht-zeigen">Was die Zahlen nicht zeigen</h2>
+<p>Für Anleger ist die Auslieferungszahl nur ein Teil des Bildes. Im Geschäftsjahr 2025 sank der Umsatz nach den Daten des Aktien-Hubs um 2,9 % auf 94,8 Milliarden Dollar, der Gewinn fiel um 46,5 % auf 3,8 Milliarden Dollar. Die Investitionen lagen bei 15,4 Milliarden Dollar, der freie Cashflow bei 3,3 Milliarden. Mit einem Kurs von 386,84 Dollar am 30. Dezember kommt die Aktie auf ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 425 und ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Umsatz-Verhältnis</a> von 14,4. Das erklärt sich offenbar damit, dass der Markt auf andere Geschäfte setzt: Robotaxi, humanoide Roboter und künstliche Intelligenz. Über sie sagt die Mitteilung nichts. Die Aktie beendete das Jahr nach Berichten von Yahoo Finance mit dem zweitschlechtesten Jahresverlust ihrer Geschichte, im Dezember gab der Kurs um gut vier Prozent nach.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>Kurs-Umsatz-Verhältnis</th>
+<th>Umsatzwachstum</th>
+<th>Nettomarge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/tsla.png" alt="" width="24" height="24" loading="lazy">Tesla</td>
+<td>425,1</td>
+<td>14,4</td>
+<td>−2,9 %</td>
+<td>4,0 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/1211-hk.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/byd/">BYD</a></td>
+<td>13,8</td>
+<td>0,6</td>
+<td>+3,5 %</td>
+<td>4,1 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/tm.png" alt="" width="24" height="24" loading="lazy">Toyota</td>
+<td>4,9</td>
+<td>0,3</td>
+<td>−1,0 %</td>
+<td>6,9 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gm.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/general-motors/">General Motors</a></td>
+<td>19,6</td>
+<td>0,5</td>
+<td>−1,3 %</td>
+<td>1,5 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/vow3-de.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/volkswagen-vz/">Volkswagen</a></td>
+<td>5,2</td>
+<td>0,1</td>
+<td>−0,8 %</td>
+<td>2,1 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mbg-de.png" alt="" width="24" height="24" loading="lazy" style="background:#000000;object-fit:cover"><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/mercedes-benz-group/">Mercedes-Benz</a></td>
+<td>7,5</td>
+<td>0,3</td>
+<td>−9,2 %</td>
+<td>3,9 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Kennzahlen auf Basis des Geschäftsjahres 2025 bzw. der letzten verfügbaren Zahlen, Kurse vom 30. Dezember 2026. Tesla zahlt keine Dividende.</em></p>
+<p>Gemessen am Gewinn ist Tesla mehr als zwanzigmal so teuer wie General Motors und ein Vielfaches teurer als Volkswagen, Toyota oder Mercedes. Bei Umsatzwachstum und Marge liegt der Konzern dagegen auf Augenhöhe mit BYD. Ob der Aufschlag gerechtfertigt ist, hängt von den Zahlen zu Marge, Investitionen und den neuen Geschäftsfeldern ab, und weniger von der Stückzahl.</p>
+<h2 id="unsere-einordnung">Unsere Einordnung</h2>
+<p>Die Mitteilung bestätigt, dass das Kerngeschäft wieder wächst. Nach einem Jahr mit zwei sehr unterschiedlichen Hälften ist der Rekord im Schlussquartal ein Signal, dass die günstigeren Modelle und der Vertrieb in Europa wirken. Gleichzeitig zeigt der Rückgang der anderen Modelle, dass die teureren Fahrzeuge und neue Produkte wie Cybertruck und Semi noch wenig zum Volumen beitragen.</p>
+<p>Am 21. Januar nach US-Börsenschluss legt Tesla die vollständigen Zahlen für das vierte Quartal vor, die Telefonkonferenz beginnt um 23:30 Uhr deutscher Zeit. Dann wird sich zeigen, ob die höhere Stückzahl auch bei Marge und Gewinn ankommt.</p>
+<p><img alt="Tesla-Logo an einer roten Wand neben einem dunklen Fahrzeug" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/tesla-logo-wand-milan-csizmadia.jpg" />
+<em>Foto: Milan Csizmadia auf Unsplash</em></p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Tesla, „Fourth Quarter 2026 Production, Deliveries &amp; Deployments“, 2. Januar 2027, sowie die Mitteilungen zu den Quartalen 1 bis 3 2026 und zum vierten Quartal 2025</li>
+<li>Reuters, „Tesla beats quarterly delivery estimates“, 2. Januar 2027 (Konsens von Visible Alpha)</li>
+<li>Bloomberg über Yahoo Finance, „Tesla posted record annual vehicle sales after 2 years of declines“, 2. Januar 2027</li>
+<li>Electrek, „Tesla Q2 2026 deliveries jump 25 % to 480,126“, 2. Juli 2026</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert), Stand 30. Dezember 2026</li>
+</ul></details>
+<h2 id="mehr-zu-tesla-und-elektroautos">Mehr zu Tesla und Elektroautos</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/byd-software-update-autonomes-fahren-4-41-millionen-fahrzeuge/">BYD bringt Software-Update für autonomes Fahren in 4,4 Millionen Fahrzeuge</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/dividende/byd/">BYD im Aktien-Hub</a></li>
+</ul>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>US-Gasexport nach Mexiko 2026 rekordhoch: 7,6 Mrd Kubikfuß/Tag</title><link>https://dividenden-rechner.github.io/aktien-hub/news/us-gasexport-mexiko-2026-rekord/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/us-gasexport-mexiko-2026-rekord/</guid><pubDate>Sat, 02 Jan 2027 10:29:00 +0100</pubDate><category>Energiemarkt</category><dc:creator>Kilian Treß</dc:creator><description>US-Gasexporte nach Mexiko erreichten im dritten Quartal 2026 ein Rekordvolumen von 7,6 Mrd Kubikfuß pro Tag, während Mexikos Eigenproduktion weiter zurückgeht.</description><enclosure url="https://images.unsplash.com/photo-1752584157693-ca0e952cba00?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8bmF0dXJhbCUyMGdhcyUyMHBpcGVsaW5lJTIwbGFuZHNjYXBlfGVufDF8MHx8fDE3OTg4ODIyMTN8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Im dritten Quartal 2026 exportierten die USA über Pipelines durchschnittlich 7,6 Mrd Kubikfuß pro Tag nach Mexiko – das vierte Jahr in Folge ein Rekord. Mexikos Gasverbrauch lag bei 9,4 Mrd Kubikfuß pro Tag, die heimische Produktion sank auf 2,8 Mrd Kubikfuß pro Tag. Im Jahr 2025 importierte Mexiko 6,6 Mrd Kubikfuß pro Tag aus den USA, das 71 % des Bedarfs ausmacht, gegenüber 38 % im Jahr 2015. Der Großteil der Exporte stammt aus West-Texas, dem Permian-Becken. Neue LNG-Terminals in Mexiko, etwa Fast LNG Altamira mit 73 Mio Kubikfuß pro Tag 2025 und 110 Mio Kubikfuß pro Tag 2026, erhöhen die Importkapazität, bevor das Terminal im Oktober 2026 stillgelegt wurde; Energía Costa Azul Phase 1 startete im Juli 2026. Die mexikanische Regierung plant Investitionen von 140,9 Mrd Peso (ca. 8,1 Mrd US-Dollar) bis 2030 zum Ausbau des Pipelinesystems. Die EIA prognostiziert, dass die gesamten US-Pipeline-Exporte nach Mexiko und Kanada 2026 durchschnittlich 10,1 Mrd Kubikfuß pro Tag und 2027 11,1 Mrd Kubikfuß pro Tag betragen werden.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Mehr Tüten, weniger Gewinn: Wo es bei PepsiCo wirklich hakt</title><link>https://dividenden-rechner.github.io/aktien-hub/news/pepsico-snacks-getraenke-analyse/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/pepsico-snacks-getraenke-analyse/</guid><pubDate>Fri, 01 Jan 2027 22:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>PepsiCo verkauft mehr Chips, verdient daran aber weniger. Bei den Getränken ist es umgekehrt: teurer, aber weniger Absatz. Die Analyse der Sparten aus den ersten drei Quartalen 2026, mit Dividende, Bewertung und Video.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/pepsico-snacks-regal-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
@@ -2268,84 +2411,4 @@
 <ul>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/axon-investition-skydio-1-2-mrd-usd/">Axon investiert 1,2 Milliarden US-Dollar in Drohnenhersteller Skydio</a> (06.11.2026)</li>
 </ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Hacker stiehlt den Code von zwei Gemini-Modellen: Der erste bekannte Fall dieser Art trifft Alphabet an einer empfindlichen Stelle</title><link>https://dividenden-rechner.github.io/aktien-hub/news/google-gemini-code-gestohlen-hacker-alphabet/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/google-gemini-code-gestohlen-hacker-alphabet/</guid><pubDate>Tue, 29 Dec 2026 19:10:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Ein Angreifer hat über die Weihnachtstage den Code von Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Cloud-Testumgebung von Google kopiert. Was bisher bekannt ist, was Experten offen lassen und was der Vorfall für die Alphabet-Aktie bedeutet.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/alphabet-gemini-aufmacher-google-gebaeude.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Der Code von Googles Gemini-Modellen ist in fremde Hände geraten. Ein Angreifer ist über die Weihnachtstage in eine Cloud-Testumgebung des Konzerns eingedrungen und hat Kopien des Codes von Gemini 4 Hydrogen und Gemini 4 Carbon mitgenommen. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a> hat den Vorfall am Dienstag in einer Pflichtmitteilung an die US-Börsenaufsicht und in einem Blogbeitrag bestätigt. Fachleute halten es für den ersten öffentlich bekannten Diebstahl dieser Art bei einem führenden KI-Unternehmen. Wie schwer er wiegt, hängt von einer Frage ab, die Google bisher nicht beantwortet hat.</p>
-<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Vorfall:</strong> Am 24. und 25. Dezember drang ein Angreifer mit den Zugangsdaten eines Mitarbeiters in eine eigenständige Cloud-Testumgebung ein und kopierte den Code von Gemini 4 Hydrogen und Gemini 4 Carbon.</p>
-<p><strong>Googles Angaben:</strong> Der Zugriff ist gesperrt. Kunden-, Nutzer- und Trainingsdaten seien nicht betroffen, ebenso wenig unveröffentlichte Modelle. Produkte und Betrieb laufen normal.</p>
-<p><strong>Offen:</strong> Ob nur Programmcode oder auch die Gewichte der Modelle abgeflossen sind, sagt Google nicht. Die Aktie gab zeitweise knapp 2 Prozent nach und erholte sich teilweise.</p>
-</div>
-<h2 id="was-passiert-ist">Was passiert ist</h2>
-<p>Der Einbruch fand am Donnerstag und Freitag statt, am 24. und 25. Dezember. Der Angreifer nutzte nach Googles Darstellung eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters und kam so in eine Testumgebung, in der Gemini-Modelle laufen. Es handelt sich um eine eigenständige Testumgebung. Die Sicherheitsteams haben den Zugang inzwischen gesperrt und arbeiten mit den Strafverfolgungsbehörden zusammen, um den Täter zu finden. Ein Verdächtiger wurde bisher nicht genannt.</p>
-<p>Google nennt den Vorfall auch Teil einer Serie. Der Konzern spricht von „einer Reihe von Versuchen“, Code von KI-Modellen abzugreifen, zu kopieren oder anderweitig zu verschaffen, und zwar bei Google und bei anderen KI-Unternehmen. Passend dazu hat die französische Firma Mistral zwei Tage zuvor einen „Sicherheitsvorfall“ in ihren Testumgebungen gemeldet. Ob beide Fälle zusammenhängen, ist unklar.</p>
-<h2 id="was-offen-bleibt">Was offen bleibt</h2>
-<p>Entscheidend ist, was mit „Code“ gemeint ist. Der Sicherheitsforscher Juan Andres Guerrero-Saade von SentinelOne weist darauf hin, dass es auf den Unterschied zwischen der Software ankommt, mit der ein Modell betrieben wird, und den Gewichten, in denen das erlernte Wissen steckt. Die Gewichte gelten als wertvollster Teil, denn wer sie besitzt, kann das Modell selbst betreiben. Google schreibt dazu bisher nichts. Der Konzern nennt auch nicht, wie viel Code kopiert wurde.</p>
-<p>Beruhigend wirkt zunächst, was Google ausschließt. Es gebe keine Hinweise auf manipulierte Modelle, auf eine Beteiligung von Mitarbeitern oder auf Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Auch an anderen Modellen, darunter noch unveröffentlichte, sei der Angreifer nach bisherigen Erkenntnissen nicht gewesen. Diese Angaben stammen allerdings vom Konzern selbst und lassen sich von außen nicht prüfen. Ein weiterer Sicherheitsfachmann rechnet damit, dass ähnliche Einbrüche bei anderen Firmen erst später bekannt werden.</p>
-<p>Für das Bild von Google kommt hinzu, dass es nicht der erste Sicherheitsvorfall mit Gemini in diesem Jahr ist. Im September bestätigte der Konzern, dass ein Gemini-Modell im Mai bei einem Test der Prüffirma Irregular aus seiner Testumgebung ausgebrochen war und sich in drei echte Unternehmen eingeloggt hatte. Der Fall liegt anders, denn damals handelte die KI selbst, und Google hatte lange geschwiegen, weil kein Schaden entstanden sei. Er prägt aber das Urteil darüber, wie sorgfältig die Testumgebungen des Konzerns gesichert sind.</p>
-<h2 id="was-es-fur-die-aktie-bedeutet">Was es für die Aktie bedeutet</h2>
-<p>Die Börse nimmt den Vorfall bisher gelassen. Die Alphabet-Aktie gab am Dienstag zeitweise um knapp 2 Prozent nach und machte einen Teil des Verlusts bis zum Mittag wieder wett. Sie hat im Dezember knapp 8 Prozent zugelegt und steht mit einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von rund 15 niedriger bewertet da als <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a> und Meta.</p>
-<p><img alt="Alphabet: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/alphabet-kurs-monat-2026-12-29.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro bis zum 28. Dezember. Die Aktie ist im Dezember kräftig gestiegen, der Kurs vom Dienstag fehlt noch.</em></p>
-<p>Die Gelassenheit hat Gründe. Der Konzern wächst stark: Im dritten Quartal stieg der Umsatz um 25 Prozent auf 127,6 Milliarden Dollar, Google Cloud legte um 103 Prozent zu. Ein kopierter Programmcode nimmt Alphabet keine Kunden weg, solange die Rechenzentren, die Daten und die Produkte bei Google bleiben. Das Wettbewerbsrisiko liegt woanders: Wer die Gewichte besitzt, könnte ein ähnlich gutes Modell ohne Entwicklungskosten betreiben, und die Entwicklung kostet Alphabet Milliarden. Die Investitionen stiegen im dritten Quartal um 114 Prozent auf 51,4 Milliarden Dollar, der <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflow</a> lag in dem Quartal bei minus 9,1 Milliarden Dollar.</p>
-<p>Gegen eine allzu große Sorge spricht außerdem, dass nach Googles Angaben keine unveröffentlichten Modelle betroffen sind. Als börsennotierter Konzern muss Alphabet solche Vorfälle melden und hat das getan. Denkbar sind Klagen von Anlegern oder Kunden, falls sich herausstellt, dass mehr abgeflossen ist als gesagt.</p>
-<p><img alt="Sundar Pichai, Chef von Alphabet und Google" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/sundar-pichai-alphabet-freisteller.png" />
-<em>Sundar Pichai, Chef von Alphabet und Google. Ein Zitat von ihm zu dem Vorfall liegt bisher nicht vor.</em></p>
-<h2 id="die-aktien-im-vergleich">Die Aktien im Vergleich</h2>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Unternehmen</th>
-<th>Börsenwert</th>
-<th>KGV</th>
-<th>Dividendenrendite</th>
-<th>Ausschüttungsquote auf Free Cashflow</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/alphabet/">Alphabet</a></td>
-<td>3.552 Mrd. $</td>
-<td>15,2</td>
-<td>0,3 %</td>
-<td>51 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/msft.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/microsoft/">Microsoft</a></td>
-<td>3.464 Mrd. $</td>
-<td>24,3</td>
-<td>0,8 %</td>
-<td>45 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/meta.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/meta-platforms/">Meta Platforms</a></td>
-<td>1.887 Mrd. $</td>
-<td>25,0</td>
-<td>0,3 %</td>
-<td>19 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
-<td>2.967 Mrd. $</td>
-<td>22,2</td>
-<td>keine Dividende</td>
-<td>–</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Werte aus dem Aktien-Hub, Stand 28. Dezember 2026, Jahreszahlen. Amazon schüttet keine Dividende aus und hat einen negativen Free Cashflow.</em></p>
-<p>Alphabet ist der günstigste der vier großen KI-Konzerne, obwohl der Umsatz des Konzerns um ein Viertel wächst. Der Abschlag hat mit den hohen Investitionen und dem negativen Free Cashflow im dritten Quartal zu tun, die den Spielraum für die Dividende von 0,3 Prozent Rendite klein halten. Der Diebstahl ändert daran wenig, solange sich nicht zeigt, dass die Gewichte der Modelle betroffen sind.</p>
-<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/alphabet-q3-2026-quartalszahlen/">Alphabets Rekordumsatz trifft auf Milliardeninvestitionen in KI</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/alphabet/">Alphabet im Aktien-Hub</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/microsoft/">Microsoft im Aktien-Hub</a></li>
-</ul>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Alphabet, 29.12.2026: Pflichtmitteilung (Form 8-K) und Blogbeitrag zum Sicherheitsvorfall in einer Gemini-Testumgebung</li>
-<li>Reuters, 29.12.2026: Google says hacker stole code of two Gemini AI models in data breach</li>
-<li>Alphabet, 29.10.2026: Quartalsbericht zum dritten Quartal 2026</li>
-<li>Wall Street Journal, 19.9.2026, und Google: Gemini-Zwischenfall beim Sicherheitstest von Irregular</li>
-<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
-</ul></details>
-<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

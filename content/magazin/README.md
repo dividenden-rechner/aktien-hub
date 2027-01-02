@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (1007)
+### Online (1008)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 02.01.2027 16:00 | Nach zwei Jahren Rückgang wieder Rekord: Tesla verkauft im Schlussquartal mehr Autos als je zuvor | [manuell_2027-01-02/0001_1600-tesla-q4-2026-auslieferungen-rekord.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2027-01-02/0001_1600-tesla-q4-2026-auslieferungen-rekord.md) |
 | 02.01.2027 10:29 | US-Gasexport nach Mexiko 2026 rekordhoch: 7,6 Mrd Kubikfuß/Tag | [79729897_2027-01-02/8970_1029-us-gasexport-mexiko-2026-rekord.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79729897_2027-01-02/8970_1029-us-gasexport-mexiko-2026-rekord.md) |
 | 02.01.2027 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
 | 02.01.2027 09:00 | Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9236_1127-umsatzsprung-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9236_1127-umsatzsprung-usa.md) |
