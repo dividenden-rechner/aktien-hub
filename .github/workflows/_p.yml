@@ -1,0 +1,11 @@
+name: WD Probe
+on: {push: {branches: [wd-probe]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/_probe.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
