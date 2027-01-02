@@ -53,7 +53,6 @@
     var b = document.createElement("button"); b.type = "button"; b.textContent = z[0]; b.setAttribute("aria-pressed", z[1] === an);
     b.onclick = function () { an = z[1]; Array.prototype.forEach.call(tb.children, function (c) { c.setAttribute("aria-pressed", c === b); }); oel(an); }; tb.appendChild(b);
   });
-  var we = document.getElementById("oel-we"); if (we && Date.now() >= Date.parse(we.getAttribute("data-bis"))) we.hidden = true;
   oel(an); gas();
   var br = window.innerWidth; window.addEventListener("resize", function () { if (Math.abs(window.innerWidth - br) > 40) { br = window.innerWidth; oel(an); gas(); } });
 })();

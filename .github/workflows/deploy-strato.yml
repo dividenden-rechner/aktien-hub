@@ -19,7 +19,6 @@ on:
       - "Asien-Morgenbriefing"
       - "EIA Energiemarkt (Daten und Meldungen)"
       - "Rohstoffpreise"
-      - "Wochenendkurs Öl"
       - "Wirtschaftsdaten"
       - "EZB-Wechselkurse"
     types: [completed]

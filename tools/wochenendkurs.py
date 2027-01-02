@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Ölpreise aus dem außerbörslichen Handel, solange die Terminbörsen geschlossen sind (Wochenende, einzelne Feiertage).
 Schreibt data/wochenendkurs.json; bei offener Börse oder unplausiblen Werten ist die Datei leer ({}).
-Die Werte werden nie in die Kursreihen gemischt, die Energieseite zeigt sie als eigene Zeile."""
+Die Werte werden nie in die Kursreihen gemischt. Sie sind nur der Rückfall im HTML: Den laufenden Kurs holt assets/live-kurse.js
+beim Öffnen der Seite über den Zwischenserver (worker/fmp-proxy.js, Pfad /live), auch unter der Woche."""
 import datetime, json, os, sys, urllib.request
 from zoneinfo import ZoneInfo
 
@@ -34,6 +35,14 @@ def grenze(t, schritt):
     return t
 
 
+def schluss(t):
+    """Ende des letzten vollen Handelstags (17 Uhr New York)."""
+    t = t.replace(minute=0, second=0, microsecond=0)
+    while not (t.astimezone(NY).hour == 17 and offen(t)):
+        t -= datetime.timedelta(hours=1)
+    return t
+
+
 def frage(b):
     r = urllib.request.Request("https://api.hyperliquid.xyz/info", data=json.dumps(b).encode(), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=20) as a:
@@ -41,13 +50,13 @@ def frage(b):
 
 
 def holen(jetzt, schluss_brent):
-    schluss = grenze(jetzt, -1)
+    ende = schluss(jetzt)
     mitte = frage({"type": "allMids", "dex": "xyz"})
     out = {}
     for k, c in COINS.items():
         preis = float(mitte[c])
-        ms = int(schluss.timestamp() * 1000)
-        kerze = frage({"type": "candleSnapshot", "req": {"coin": c, "interval": "1h", "startTime": ms - 4 * 3600000, "endTime": ms}})
+        ms = int(ende.timestamp() * 1000)
+        kerze = frage({"type": "candleSnapshot", "req": {"coin": c, "interval": "1h", "startTime": ms - 4 * 3600000, "endTime": ms - 1}})
         vorher = float(kerze[-1]["c"])      # eigener Kurs bei Börsenschluss
         if k == "brent" and abs(vorher / schluss_brent - 1) > .03:
             raise ValueError(f"Kurs bei Börsenschluss passt nicht: {vorher} statt {schluss_brent}")

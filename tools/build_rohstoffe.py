@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from energie_block import de, spark, CSS
-from build_energiemarkt import HANDY
+from build_energiemarkt import EW_CSS, HANDY, LIVE_JS, live_block
 
 BASE = "https://dividenden-rechner.github.io/aktien-hub/"
 TITEL = "Rohstoffpreise: Gold, Silber, Öl, Kupfer, Kakao und mehr"
@@ -83,13 +83,14 @@ def main():
     kopf = kopf.replace('="../', '="../../'); fuss = fuss.replace('="../', '="../../')
     o = kopf + '<main class="wrap em">\n' + CSS + EXTRA + '\n<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">Rohstoffe</span></nav>\n'
     o += f"<h1>{html.escape(TITEL)}</h1>\n<p>Preise der wichtigsten Rohstoffe in US-Dollar, mit Veränderung zum Vormonat und zum Vorjahr. Antippen öffnet den Verlauf bis zu zehn Jahre zurück.</p>\n"
+    o += EW_CSS.replace("<style>" + HANDY + "</style>", "") + '<div class="ew">' + live_block(["brent", "wti", "erdgas", "gold", "silber"]) + "</div>\n"
     for titel, ids in GRUPPEN:
         rows = "".join(zeile(reihen[i]) for i in ids if i in reihen)
         if rows:
             o += f'<h2>{html.escape(titel)}</h2>\n<table><thead><tr><th>Rohstoff</th><th>Aktuell</th><th>Vormonat</th><th>Vorjahr</th><th>Verlauf</th></tr></thead><tbody>{rows}</tbody></table>\n'
     o += ('<p class="qu">Änderung: Veränderung gegenüber dem Wert vor 30 Tagen (Vormonat) und vor einem Jahr. Verlauf in der Tabelle: letzte 90 Tage. '
           "Preise: Tageskurse der Terminkontrakte mit nächster Fälligkeit an den großen Terminbörsen; beim Wechsel des Kontrakts kann der Verlauf kleine Sprünge zeigen. Fällt ein Preis aus, steht zuletzt der Monatsdurchschnitt des Internationalen Währungsfonds. "
-          f"Datenstand des letzten Laufs: {html.escape(dd.get('stand', ''))}. Weitere Zahlen zu Öl, Gas und Strom finden sich im <a href=\"../energie-markt/\">Energiemarkt</a>.</p>\n<script src=\"../../assets/rohstoffe.js?v=20270102a\" defer></script></main>\n")
+          f"Datenstand des letzten Laufs: {html.escape(dd.get('stand', ''))}. Weitere Zahlen zu Öl, Gas und Strom finden sich im <a href=\"../energie-markt/\">Energiemarkt</a>.</p>\n<script src=\"../../assets/rohstoffe.js?v=20270102a\" defer></script>" + LIVE_JS + "</main>\n")
     os.makedirs("aktien-hub/rohstoffe", exist_ok=True)
     open("aktien-hub/rohstoffe/index.html", "w", encoding="utf-8").write(o + fuss)
     print("Seite geschrieben: aktien-hub/rohstoffe/index.html")
