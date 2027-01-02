@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum Japan: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/woman-standing-walking-beside-red-buil
 image_artist_url: https://unsplash.com/@guusbaggermans?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus Japan mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -44,7 +44,7 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 ### 1. Mitsubishi Heavy Industries
 
-Mitsubishi Heavy Industries baut Kraftwerke, Schiffe, Flugzeugteile und Raketen und ist Japans größter Rüstungslieferant. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,2 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % und die Dividende wuchs um 27,2 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 14,1 %, der Gewinn stieg um 35,3 %. Im Aktien-Hub stehen KGV 35,2, Rendite 0,7 %, Börsenwert 67,8 Mrd. €.
+Mitsubishi Heavy Industries baut Kraftwerke, Schiffe, Flugzeugteile und Raketen und ist Japans größter Rüstungslieferant. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,2 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 14,1 %, der Gewinn stieg um 35,3 %. Im Aktien-Hub stehen KGV 35,2, Rendite 0,7 %, Börsenwert 67,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/mitsubishi-heavy-industries/" title="Kennzahlen und Charts zu Mitsubishi Heavy Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mitsubishi-heavy-industries/" title="Dividendenhistorie von Mitsubishi Heavy Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/mitsubishi-heavy-industries-halbjahr-fy2026-gasturbinen/" title="Mitsubishi Heavy: Gasturbinen und Kernkraft treiben den Halbjahresgewinn um 45 %, Prognose und Rückkauf folgen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -60,7 +60,7 @@ SCREEN Holdings baut Reinigungs- und Beschichtungsanlagen für die Chipfertigung
 
 ### 4. Advantest
 
-Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Das Gewinnwachstum von 40,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 29,3 % und die Dividende wuchs um 23,5 % jährlich.
+Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Das Gewinnwachstum von 40,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 29,3 % und die Dividende wuchs um 14,9 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/advantest/" title="Kennzahlen und Charts zu Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/advantest/" title="Dividendenhistorie von Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -96,7 +96,7 @@ Yokohama Rubber stellt Autoreifen unter der Marke Yokohama und Spezialreifen fü
 
 ### 10. Canon
 
-Canon ist ein börsennotierter Konzern aus Japan. Jährlich 31,9 % mehr Gewinn über fünf Jahre bringen Canon auf diesen Platz. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 107,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % und die Dividende wuchs um 14,9 % jährlich. Die Hub-Kennzahlen: KGV 13,6, Rendite 3,2 %, Börsenwert 26,2 Mrd. €.
+Canon ist ein börsennotierter Konzern aus Japan. Jährlich 31,9 % mehr Gewinn über fünf Jahre bringen Canon auf diesen Platz. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 107,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % jährlich. Die Hub-Kennzahlen: KGV 13,6, Rendite 3,2 %, Börsenwert 26,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/canon/" title="Kennzahlen und Charts zu Canon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/canon/" title="Dividendenhistorie von Canon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

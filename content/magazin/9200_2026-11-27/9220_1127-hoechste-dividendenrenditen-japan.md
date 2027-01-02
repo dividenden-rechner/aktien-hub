@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Japan: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/red-tower-in-the-middle-of-city-during
 image_artist_url: https://unsplash.com/@windclems?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Japan mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 

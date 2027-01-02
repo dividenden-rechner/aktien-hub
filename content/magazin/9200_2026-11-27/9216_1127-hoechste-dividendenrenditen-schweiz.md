@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Schweiz: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Schweiz: Die Top 10 aus der Schweiz mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-view-of-city-buildings-during-d
 image_artist_url: https://unsplash.com/@thimo?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus der Schweiz mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 

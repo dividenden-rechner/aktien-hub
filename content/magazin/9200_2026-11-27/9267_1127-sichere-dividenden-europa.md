@@ -1,8 +1,8 @@
 ---
 title: "Sichere Dividenden Europa: Aktien mit viel Luft beim Cashflow"
 description: "Sichere Dividenden Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-photography-of-city-during-dayt
 image_artist_url: https://unsplash.com/@igor_flek?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Eine sichere Dividende erkennt man am Spielraum. Diese Liste zeigt Aktien aus Europa, die nur einen kleinen Teil ihres freien Cashflows ausschütten.
 
@@ -44,7 +44,7 @@ Die Rangfolge richtet sich nach dem Anteil der Ausschüttung am freien Cashflow 
 
 ### 1. Avanza Bank
 
-Avanza ist eine schwedische Online-Bank und Plattform für Aktien, Fonds und Sparpläne. Die Erlöse stammen aus Handelsgebühren und Verwaltungsgebühren. Mit einer Cashflow-Deckung von 6 % bleibt viel Spielraum für Investitionen und Erhöhungen. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 14,3 % pro Jahr. Im Aktien-Hub stehen KGV 23,4, Rendite 3,3 %, Börsenwert 5,4 Mrd. €.
+Avanza ist eine schwedische Online-Bank und Plattform für Aktien, Fonds und Sparpläne. Die Erlöse stammen aus Handelsgebühren und Verwaltungsgebühren. Mit einer Cashflow-Deckung von 6 % bleibt viel Spielraum für Investitionen und Erhöhungen. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 14,3 % und die Dividende wuchs um 19,3 % pro Jahr. Im Aktien-Hub stehen KGV 23,4, Rendite 3,3 %, Börsenwert 5,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/avanza-bank-holding/" title="Kennzahlen und Charts zu Avanza Bank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/avanza-bank-holding/" title="Dividendenhistorie von Avanza Bank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,7 +68,7 @@ Yara ist ein norwegischer Düngemittelhersteller mit Stickstoff- und Mehrnährst
 
 ### 5. Vodafone Group Public LTD CO
 
-Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Mit einer Cashflow-Deckung von 16 % bleibt viel Spielraum für Investitionen und Erhöhungen. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,6 % und die Dividende schrumpfte um 2,6 % jährlich. Der Umsatz lag im letzten Jahr (2025) 2,0 % über dem Vorjahr.
+Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Mit einer Cashflow-Deckung von 16 % bleibt viel Spielraum für Investitionen und Erhöhungen. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,6 % jährlich. Der Umsatz lag im letzten Jahr (2025) 2,0 % über dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/vodafone-group-public/" title="Kennzahlen und Charts zu Vodafone Group Public LTD CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vodafone-group-public/" title="Dividendenhistorie von Vodafone Group Public LTD CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/vodafone-h1-ergebnis-dividende-2027/" title="Vodafone Group rutscht im H1 durch Wertminderungen tief in die roten Zahlen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

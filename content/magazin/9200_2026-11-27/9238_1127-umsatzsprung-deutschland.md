@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Deutschland: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/city-skyline-during-night-time-nN863yJ
 image_artist_url: https://unsplash.com/@rajasen?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Deutschland mit dem größten Umsatzplus im letzten Geschäftsjahr.
 

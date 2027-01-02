@@ -1,8 +1,8 @@
 ---
 title: "Günstige Dividendenaktien Japan: Niedriges KGV und solide Rendite"
 description: "Günstige Dividendenaktien Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/tokyo-tower-at-night-in-tokyo-3-esk8zP
 image_artist_url: https://unsplash.com/@marekokon?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus Japan mit dem niedrigsten KGV bei solider Rendite.
 

@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Großbritannien: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-river-with-a-bridge-and-buildings-ET
 image_artist_url: https://unsplash.com/@jamesfrewin?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Großbritannien mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -68,7 +68,7 @@ Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großb
 
 ### 5. RIT Capital Partners
 
-RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen und Beteiligungen weltweit investiert. Die Erträge hängen von der Wertentwicklung des Portfolios ab. Ein Umsatzplus von 41,6 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,1 %, der Gewinn schrumpfte um 1,8 % und die Dividende wuchs um 4,3 % pro Jahr. RIT Capital Partners steigerte im Geschäftsjahr 2025 den Umsatz um 41,6 % und den Gewinn um 50,6 %. Zur Bewertung: KGV 7,6, Rendite 1,7 %, Börsenwert 4,2 Mrd. €.
+RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen und Beteiligungen weltweit investiert. Die Erträge hängen von der Wertentwicklung des Portfolios ab. Ein Umsatzplus von 41,6 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,1 %, der Gewinn schrumpfte um 1,8 % und die Dividende wuchs um 5,1 % pro Jahr. RIT Capital Partners steigerte im Geschäftsjahr 2025 den Umsatz um 41,6 % und den Gewinn um 50,6 %. Zur Bewertung: KGV 7,6, Rendite 1,7 %, Börsenwert 4,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/rit-capital-partners/" title="Kennzahlen und Charts zu RIT Capital Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/rit-capital-partners/" title="Dividendenhistorie von RIT Capital Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -80,13 +80,13 @@ Barratt Redrow ist Großbritanniens größter Wohnungsbauer und entstand aus der
 
 ### 7. Legal & General
 
-Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 33,2 % mehr Umsatz im Jahresvergleich steht Legal & General weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
+Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 33,2 % mehr Umsatz im Jahresvergleich steht Legal & General weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/legal-und-general/" title="Kennzahlen und Charts zu Legal & General"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/legal-und-general/" title="Dividendenhistorie von Legal & General"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/legal-and-general-schliesst-rueckkaufangebot-fuer-anleihen-ab/" title="Legal and General schließt Rückkaufangebot über 264,8 Millionen GBP ab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 8. Computacenter
 
-Computacenter ist ein britischer IT-Dienstleister, der Hardware, Software und IT-Infrastruktur an Unternehmen und Behörden verkauft und betreut. Ein Umsatzplus von 32,0 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,1 %, der Gewinn wuchs um 0,0 % und die Dividende wuchs um 5,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 32,0 % und beim Gewinn ein Minus von 10,0 %.
+Computacenter ist ein britischer IT-Dienstleister, der Hardware, Software und IT-Infrastruktur an Unternehmen und Behörden verkauft und betreut. Ein Umsatzplus von 32,0 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,1 %, der Gewinn wuchs um 0,0 % und die Dividende schrumpfte um 0,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 32,0 % und beim Gewinn ein Minus von 10,0 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/computacenter/" title="Kennzahlen und Charts zu Computacenter"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/computacenter/" title="Dividendenhistorie von Computacenter"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz l
 
 ### 10. Antofagasta
 
-Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 21,3 % und die Dividende wuchs um 24,7 % pro Jahr. Im Aktien-Hub stehen KGV 27,8, Rendite 1,1 %, Börsenwert 34,8 Mrd. €.
+Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 21,3 % und die Dividende schrumpfte um 31,4 % pro Jahr. Im Aktien-Hub stehen KGV 27,8, Rendite 1,1 %, Börsenwert 34,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/antofagasta/" title="Kennzahlen und Charts zu Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/antofagasta/" title="Dividendenhistorie von Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

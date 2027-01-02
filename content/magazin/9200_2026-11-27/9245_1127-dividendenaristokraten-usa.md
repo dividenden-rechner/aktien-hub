@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaristokraten USA: Die Top 10 mit den längsten Erhöhungsserien"
 description: "Dividendenaristokraten USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/landscape-photo-of-new-york-empire-sta
 image_artist_url: https://unsplash.com/@mdisc?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividendenaristokraten gelten als Verlässlichkeitsbeweis. Diese Liste zeigt Aktien aus den USA mit den längsten Serien von Dividendenerhöhungen. Alle Dividend Kings und Dividendenaristokraten stehen in der [vollständigen Liste](/dividende/aristokraten/).
 
@@ -30,12 +30,12 @@ Die Rangfolge richtet sich nach der Zahl der Jahre mit Dividendenerhöhung in Fo
 | 2. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 70 Jahre | 2,5 % | +3,8 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/ph.png" alt="" width="30" height="30" loading="lazy" data-sym="PH" data-ph="P"></span> [Parker-hannifin](/aktien-hub/parker-hannifin/) | 70 Jahre | 0,8 % | +5,3 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/emr.png" alt="" width="30" height="30" loading="lazy" data-sym="EMR" data-ph="E"></span> [Emerson Electric CO.](/aktien-hub/emerson-electric/) | 70 Jahre | 1,4 % | +5,0 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/gpc.png" alt="" width="30" height="30" loading="lazy" data-sym="GPC" data-ph="G"></span> [Genuine Parts CO](/aktien-hub/genuine-parts/) | 70 Jahre | 3,5 % | -0,8 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/gpc.png" alt="" width="30" height="30" loading="lazy" data-sym="GPC" data-ph="G"></span> [Genuine Parts CO](/aktien-hub/genuine-parts/) | 70 Jahre | 3,6 % | -0,8 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/cinf.png" alt="" width="30" height="30" loading="lazy" data-sym="CINF" data-ph="C"></span> [Cincinnati Financial](/aktien-hub/cincinnati-financial/) | 66 Jahre | 2,1 % | -2,1 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 64 Jahre | 2,1 % | -2,6 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 64 Jahre | 2,2 % | +0,5 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/cl.png" alt="" width="30" height="30" loading="lazy" data-sym="CL" data-ph="C"></span> [Colgate-palmolive](/aktien-hub/colgate-palmolive/) | 64 Jahre | 2,2 % | -0,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/ndsn.png" alt="" width="30" height="30" loading="lazy" data-sym="NDSN" data-ph="N"></span> [Nordson](/aktien-hub/nordson/) | 63 Jahre | 1,1 % | +2,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/ndsn.png" alt="" width="30" height="30" loading="lazy" data-sym="NDSN" data-ph="N"></span> [Nordson](/aktien-hub/nordson/) | 63 Jahre | 1,0 % | +2,9 % |
 
 
 \* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
@@ -68,7 +68,7 @@ Emerson Electric CO. (USA) gehört zur Branche Elektro- und Energietechnik. Emer
 
 ### 5. Genuine Parts CO
 
-Genuine Parts CO (USA) gehört zur Branche Technischer Großhandel. Seit 70 Jahren ohne Unterbrechung steigt die Dividende. Im Geschäftsjahr 2025 lag der Umsatz 3,5 % über und der Gewinn 92,7 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 % und die Dividende wuchs um 5,4 % jährlich. Die Hub-Kennzahlen: Rendite 3,5 %, Börsenwert 15,6 Mrd. €.
+Genuine Parts CO (USA) gehört zur Branche Technischer Großhandel. Seit 70 Jahren ohne Unterbrechung steigt die Dividende. Im Geschäftsjahr 2025 lag der Umsatz 3,5 % über und der Gewinn 92,7 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 % und die Dividende wuchs um 5,4 % jährlich. Die Hub-Kennzahlen: Rendite 3,6 %, Börsenwert 15,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/genuine-parts/" title="Kennzahlen und Charts zu Genuine Parts CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/genuine-parts/" title="Dividendenhistorie von Genuine Parts CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/genuine-parts-motion-investorentag-abspaltung/" title="Genuine Parts Company: Motion veranstaltet ersten Investorentag vor Abspaltung"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -98,7 +98,7 @@ Colgate-palmolive (USA) gehört zur Branche Haushalt und Körperpflege. Die Erh�
 
 ### 10. Nordson
 
-Nordson (USA) gehört zur Branche Maschinenbau. Nordson hat die Dividende 63 Jahre in Folge erhöht. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,4 %, der Gewinn wuchs um 5,1 % und die Dividende wuchs um 15,0 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 10,2 %, der Gewinn stieg um 20,5 %. Zur Bewertung: KGV 30,9, Rendite 1,1 %, Börsenwert 17,0 Mrd. €.
+Nordson (USA) gehört zur Branche Maschinenbau. Nordson hat die Dividende 63 Jahre in Folge erhöht. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,4 %, der Gewinn wuchs um 5,1 % und die Dividende wuchs um 15,0 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 10,2 %, der Gewinn stieg um 20,5 %. Zur Bewertung: KGV 30,9, Rendite 1,0 %, Börsenwert 17,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/nordson/" title="Kennzahlen und Charts zu Nordson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/nordson/" title="Dividendenhistorie von Nordson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/nordson-q4-geschaeftsjahr-2026/" title="Nordson Corporation meldet Rekordergebnisse für das vierte Quartal und das Geschäftsjahr 2026"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

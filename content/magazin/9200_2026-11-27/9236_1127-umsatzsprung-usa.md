@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/birds-eye-view-of-new-york-usa-during-
 image_artist_url: https://unsplash.com/@_dorian_?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus den USA mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -31,7 +31,7 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 63,9 % | 1,4 % | -6,9 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/KEY.png" alt="" width="30" height="30" loading="lazy" data-sym="KEY" data-ph="K"></span> [KeyCorp](/aktien-hub/keycorp/) | 62,7 % | 4,6 % | -9,5 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 55,0 % | 4,3 % | +10,2 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,2 % | +2,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,3 % | +2,5 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/ip.png" alt="" width="30" height="30" loading="lazy" data-sym="IP" data-ph="I"></span> [International Paper](/aktien-hub/international-paper/) | 49,3 % | 6,0 % | -8,2 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/lly.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 44,7 % | 0,5 % | -0,8 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/mrvl.png" alt="" width="30" height="30" loading="lazy" data-sym="MRVL" data-ph="M"></span> [Marvell Technology](/aktien-hub/marvell-technology/) | 42,1 % | 0,1 % | +13,0 % |
@@ -56,7 +56,7 @@ Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentr
 
 ### 3. EQT
 
-EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-Becken. Ein Umsatzplus von 63,9 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 23,1 % und die Dividende wuchs um 39,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 63,9 %.
+EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-Becken. Ein Umsatzplus von 63,9 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 23,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 63,9 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/eqt/" title="Kennzahlen und Charts zu EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/eqt/" title="Dividendenhistorie von EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

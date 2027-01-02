@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Europa: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/modern-retail-store-interior-with-disp
 image_artist_url: https://unsplash.com/@zooeyli?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Europa, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -56,7 +56,7 @@ London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem 
 
 ### 3. International Consolidated Airlines
 
-IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Der Umsatz wuchs über fünf Jahre im Schnitt um 33,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,5 % und beim Gewinn ein Plus von 22,3 %. Zur Bewertung: KGV 7,9, Rendite 1,8 %, Börsenwert 26,6 Mrd. €.
+IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Der Umsatz wuchs über fünf Jahre im Schnitt um 33,6 % pro Jahr. Im Fünfjahresschnitt gilt: die Dividende wuchs um 45,5 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,5 % und beim Gewinn ein Plus von 22,3 %. Im Aktien-Hub stehen KGV 7,9, Rendite 1,8 %, Börsenwert 26,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/international-consolidated-airlines-group-s-a/" title="Kennzahlen und Charts zu International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/international-consolidated-airlines-group-s-a/" title="Dividendenhistorie von International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -80,7 +80,7 @@ EQT AB ist ein schwedischer Finanzinvestor, der Beteiligungen an Unternehmen und
 
 ### 7. Københavns Lufthavne
 
-Københavns Lufthavne betreibt den Flughafen Kopenhagen. Die Erlöse stammen aus Landegebühren, Passagiergebühren, Einzelhandel und Parkplätzen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 28,5 % zu. Københavns Lufthavne steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 19,6 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,7 % jährlich.
+Københavns Lufthavne betreibt den Flughafen Kopenhagen. Die Erlöse stammen aus Landegebühren, Passagiergebühren, Einzelhandel und Parkplätzen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 28,5 % zu. Københavns Lufthavne steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 19,6 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,7 % und die Dividende wuchs um 47,9 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/kbenhavns-lufthavne/" title="Kennzahlen und Charts zu Københavns Lufthavne"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/kbenhavns-lufthavne/" title="Dividendenhistorie von Københavns Lufthavne"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,13 +92,13 @@ Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient �
 
 ### 9. Acciona
 
-Acciona baut Infrastruktur und betreibt erneuerbare Energien und Wasseranlagen in Spanien und weltweit. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 25,6 % zu. Acciona steigerte im Geschäftsjahr 2025 den Umsatz um 5,5 % und den Gewinn um 90,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 15,7 % und die Dividende wuchs um 18,7 % pro Jahr.
+Acciona baut Infrastruktur und betreibt erneuerbare Energien und Wasseranlagen in Spanien und weltweit. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 25,6 % zu. Acciona steigerte im Geschäftsjahr 2025 den Umsatz um 5,5 % und den Gewinn um 90,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 15,7 % und die Dividende wuchs um 3,6 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/acciona/" title="Kennzahlen und Charts zu Acciona"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/acciona/" title="Dividendenhistorie von Acciona"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Amadeus IT Group Sociedad Anonima
 
-Amadeus entwickelt die Buchungssysteme, über die Reisebüros, Airlines und Hotels Flüge und Zimmer verkaufen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 24,6 % zu. Amadeus IT Group Sociedad Anonima steigerte im Geschäftsjahr 2025 den Umsatz um 6,1 % und den Gewinn um 6,6 %. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 4,3 % pro Jahr. Im Aktien-Hub stehen KGV 20,4, Rendite 2,2 %, Börsenwert 27,3 Mrd. €.
+Amadeus entwickelt die Buchungssysteme, über die Reisebüros, Airlines und Hotels Flüge und Zimmer verkaufen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 24,6 % zu. Amadeus IT Group Sociedad Anonima steigerte im Geschäftsjahr 2025 den Umsatz um 6,1 % und den Gewinn um 6,6 %. Die Hub-Kennzahlen: KGV 20,4, Rendite 2,2 %, Börsenwert 27,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/amadeus-it-group-sociedad-anonima/" title="Kennzahlen und Charts zu Amadeus IT Group Sociedad Anonima"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/amadeus-it-group-sociedad-anonima/" title="Dividendenhistorie von Amadeus IT Group Sociedad Anonima"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

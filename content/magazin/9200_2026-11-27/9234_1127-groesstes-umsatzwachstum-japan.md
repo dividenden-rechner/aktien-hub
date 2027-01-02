@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Japan: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/three-women-walk-with-shopping-bags-in
 image_artist_url: https://unsplash.com/@silverkblack?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Japan, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -44,7 +44,7 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 ### 1. Japan Airlines
 
-Japan Airlines ist die Fluggesellschaft mit Heimatflughäfen Tokio-Haneda und Narita und fliegt im Inland und nach Übersee. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,1 % zu. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 2,7 % pro Jahr. Japan Airlines steigerte im Geschäftsjahr 2026 den Umsatz um 9,1 % und den Gewinn um 28,6 %. Im Aktien-Hub stehen KGV 12,3, Rendite 2,5 %, Börsenwert 9,9 Mrd. €.
+Japan Airlines ist die Fluggesellschaft mit Heimatflughäfen Tokio-Haneda und Narita und fliegt im Inland und nach Übersee. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,1 % zu. Japan Airlines steigerte im Geschäftsjahr 2026 den Umsatz um 9,1 % und den Gewinn um 28,6 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/japan-airlines/" title="Kennzahlen und Charts zu Japan Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/japan-airlines/" title="Dividendenhistorie von Japan Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -56,7 +56,7 @@ Oriental Land (Japan) gehört zur Branche Hotels und Freizeit. Mit 32,8 % Umsatz
 
 ### 3. Advantest
 
-Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 29,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Advantest zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 stieg der Umsatz um 44,7 %, der Gewinn stieg um 132,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 40,0 % und die Dividende wuchs um 23,5 % jährlich.
+Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 29,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Advantest zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 stieg der Umsatz um 44,7 %, der Gewinn stieg um 132,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 40,0 % und die Dividende wuchs um 14,9 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/advantest/" title="Kennzahlen und Charts zu Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/advantest/" title="Dividendenhistorie von Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

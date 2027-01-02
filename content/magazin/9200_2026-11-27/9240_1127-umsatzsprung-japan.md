@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Japan: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:A_Bealls,_Inc._retail_stor
 image_artist_url: 
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Japan mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -44,13 +44,13 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 ### 1. Advantest
 
-Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 44,7 % mehr Umsatz im Jahresvergleich steht Advantest weit oben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 29,3 %, der Gewinn wuchs um 40,0 % und die Dividende wuchs um 23,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Zur Bewertung: KGV 52,9, Rendite 0,2 %, Börsenwert 114,9 Mrd. €.
+Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 44,7 % mehr Umsatz im Jahresvergleich steht Advantest weit oben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 29,3 %, der Gewinn wuchs um 40,0 % und die Dividende wuchs um 14,9 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Zur Bewertung: KGV 52,9, Rendite 0,2 %, Börsenwert 114,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/advantest/" title="Kennzahlen und Charts zu Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/advantest/" title="Dividendenhistorie von Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 2. SBI Shinsei Bank
 
-SBI Shinsei Bank ist eine japanische Bank, die zur SBI-Gruppe gehört und Privat- und Firmenkunden betreut. Ein Umsatzplus von 26,1 % machte das Geschäftsjahr 2026 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,6 %, der Gewinn wuchs um 20,2 % und die Dividende wuchs um 33,2 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 26,1 %, der Gewinn stieg um 34,2 %.
+SBI Shinsei Bank ist eine japanische Bank, die zur SBI-Gruppe gehört und Privat- und Firmenkunden betreut. Ein Umsatzplus von 26,1 % machte das Geschäftsjahr 2026 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,6 %, der Gewinn wuchs um 20,2 % und die Dividende wuchs um 28,5 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 26,1 %, der Gewinn stieg um 34,2 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/sbi-shinsei-bank/" title="Kennzahlen und Charts zu SBI Shinsei Bank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sbi-shinsei-bank/" title="Dividendenhistorie von SBI Shinsei Bank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

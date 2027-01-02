@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum weltweit: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/modern-skyscrapers-rise-above-a-histor
 image_artist_url: https://unsplash.com/@danishprakash?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus den USA, Europa und Japan, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -26,16 +26,16 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 | Firma | Umsatz 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/FANG.png" alt="" width="30" height="30" loading="lazy" data-sym="FANG" data-ph="D"></span> [Diamondback Energy](/aktien-hub/diamondback-energy/) | 39,8 % | 2,3 % | -3,2 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/FANG.png" alt="" width="30" height="30" loading="lazy" data-sym="FANG" data-ph="D"></span> [Diamondback Energy](/aktien-hub/diamondback-energy/) | 39,8 % | 2,7 % | -3,2 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,2 % | +5,0 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/mu.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 36,9 % | 0,1 % | +5,9 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/LVS.png" alt="" width="30" height="30" loading="lazy" data-sym="LVS" data-ph="L"></span> [LAS Vegas Sands](/aktien-hub/las-vegas-sands/) | 34,7 % | 3,1 % | -3,6 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/LVS.png" alt="" width="30" height="30" loading="lazy" data-sym="LVS" data-ph="L"></span> [LAS Vegas Sands](/aktien-hub/las-vegas-sands/) | 34,7 % | 3,3 % | -3,6 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/IAG.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="IAG.MC" data-ph="I"></span> [International Consolidated Airlines](/aktien-hub/international-consolidated-airlines-group-s-a/) | 33,6 % | 1,8 % | +3,6 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/hub/4661.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4661.T" data-ph="O"></span> [Oriental Land](/aktien-hub/oriental-land/) | 32,8 % | 0,4 % | -5,6 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 31,5 % | 4,3 % | +10,2 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/avgo.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 31,2 % | 0,7 % | +26,2 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 30,4 % | 6,9 % | -0,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/DAL.png" alt="" width="30" height="30" loading="lazy" data-sym="DAL" data-ph="D"></span> [Delta AIR Lines](/aktien-hub/delta-air-lines/) | 30,0 % | 0,8 % | +2,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/dal.png" alt="" width="30" height="30" loading="lazy" data-sym="DAL" data-ph="D"></span> [Delta AIR Lines](/aktien-hub/delta-air-lines/) | 30,0 % | 1,0 % | +2,1 % |
 
 
 \* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
@@ -62,13 +62,13 @@ Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentr
 
 ### 4. LAS Vegas Sands
 
-Las Vegas Sands betreibt Casino-Resorts in Macau und Singapur, nach dem Verkauf der Häuser in Las Vegas. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 34,7 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 15,2 %, der Gewinn stieg um 12,5 %. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 19,7 % pro Jahr. Im Aktien-Hub stehen KGV 15,0, Rendite 3,1 %, Börsenwert 24,1 Mrd. €.
+Las Vegas Sands betreibt Casino-Resorts in Macau und Singapur, nach dem Verkauf der Häuser in Las Vegas. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 34,7 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 15,2 %, der Gewinn stieg um 12,5 %. Im Aktien-Hub stehen KGV 15,0, Rendite 3,3 %, Börsenwert 24,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/las-vegas-sands/" title="Kennzahlen und Charts zu LAS Vegas Sands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/las-vegas-sands/" title="Dividendenhistorie von LAS Vegas Sands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. International Consolidated Airlines
 
-IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,6 % zu. International Consolidated Airlines steigerte im Geschäftsjahr 2025 den Umsatz um 3,5 % und den Gewinn um 22,3 %. Zur Bewertung: KGV 7,9, Rendite 1,8 %, Börsenwert 26,6 Mrd. €.
+IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,6 % zu. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 45,5 % pro Jahr. International Consolidated Airlines steigerte im Geschäftsjahr 2025 den Umsatz um 3,5 % und den Gewinn um 22,3 %. Im Aktien-Hub stehen KGV 7,9, Rendite 1,8 %, Börsenwert 26,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/international-consolidated-airlines-group-s-a/" title="Kennzahlen und Charts zu International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/international-consolidated-airlines-group-s-a/" title="Dividendenhistorie von International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,13 +92,13 @@ Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu d
 
 ### 9. Host Hotels & Resorts
 
-Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 30,4 % Umsatzwachstum pro Jahr über fünf Jahre gehört Host Hotels & Resorts zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 36,6 % pro Jahr. Host Hotels & Resorts steigerte im Geschäftsjahr 2025 den Umsatz um 7,6 % und den Gewinn um 9,8 %. Die Hub-Kennzahlen: KGV 17,6, Rendite 6,9 %, Börsenwert 15,8 Mrd. €.
+Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 30,4 % Umsatzwachstum pro Jahr über fünf Jahre gehört Host Hotels & Resorts zu den dynamischsten Firmen der Liste. Host Hotels & Resorts steigerte im Geschäftsjahr 2025 den Umsatz um 7,6 % und den Gewinn um 9,8 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/host-hotels-und-resorts/" title="Kennzahlen und Charts zu Host Hotels & Resorts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/host-hotels-und-resorts/" title="Dividendenhistorie von Host Hotels & Resorts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/host-hotels-resorts-q3-2026-zahlen-prognose/" title="Host Hotels & Resorts hebt nach RevPAR-Wachstum von 8,8 % Jahresprognose an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 10. Delta AIR Lines
 
-Delta Air Lines ist eine der größten US-Fluggesellschaften mit Drehkreuzen in Atlanta und New York. Mit 30,0 % Umsatzwachstum pro Jahr über fünf Jahre gehört Delta AIR Lines zu den dynamischsten Firmen der Liste. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 11,0 % pro Jahr. Delta AIR Lines steigerte im Geschäftsjahr 2025 den Umsatz um 2,8 % und den Gewinn um 44,8 %.
+Delta Air Lines ist eine der größten US-Fluggesellschaften mit Drehkreuzen in Atlanta und New York. Mit 30,0 % Umsatzwachstum pro Jahr über fünf Jahre gehört Delta AIR Lines zu den dynamischsten Firmen der Liste. Delta AIR Lines steigerte im Geschäftsjahr 2025 den Umsatz um 2,8 % und den Gewinn um 44,8 %. Die Hub-Kennzahlen: KGV 16,8, Rendite 1,0 %, Börsenwert 51,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/delta-air-lines/" title="Kennzahlen und Charts zu Delta AIR Lines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/delta-air-lines/" title="Dividendenhistorie von Delta AIR Lines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

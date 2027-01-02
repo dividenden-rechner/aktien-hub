@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler weltweit: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-view-of-city-buildings-during-d
 image_artist_url: https://unsplash.com/@stefankst?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus den USA, Europa und Japan, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -27,7 +27,7 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 | Firma | Ausschüttung | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/msft.png" alt="" width="30" height="30" loading="lazy" data-sym="MSFT" data-ph="M"></span> [Microsoft](/aktien-hub/microsoft/) | 27,0 Mrd. $ | 0,8 % | -2,7 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 16,6 Mrd. $ | 2,0 % | -1,3 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 16,6 Mrd. $ | 2,1 % | -1,3 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/aapl.png" alt="" width="30" height="30" loading="lazy" data-sym="AAPL" data-ph="A"></span> [Apple](/aktien-hub/apple/) | 15,7 Mrd. $ | 0,3 % | -0,5 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 13,9 Mrd. $ | 3,3 % | +2,7 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hsbc.png" alt="" width="30" height="30" loading="lazy" data-sym="HSBC" data-ph="H"></span> [Hsbc](/aktien-hub/hsbc-holdings/) | 13,5 Mrd. $ | 4,9 % | -2,6 % |
@@ -50,7 +50,7 @@ Microsoft verkauft Software wie Windows und Office, die Cloud Azure und betreibt
 
 ### 2. Jpmorgan Chase & CO
 
-JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Die Ausschüttung summiert sich auf rund 16,6 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,8 % über und der Gewinn 2,4 % unter dem Vorjahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 13,1, Rendite 2,0 %, Börsenwert 818,2 Mrd. €.
+JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Die Ausschüttung summiert sich auf rund 16,6 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,8 % über und der Gewinn 2,4 % unter dem Vorjahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 13,1, Rendite 2,1 %, Börsenwert 818,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/jpmorgan-chase-und/" title="Kennzahlen und Charts zu Jpmorgan Chase & CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/jpmorgan-chase-und/" title="Dividendenhistorie von Jpmorgan Chase & CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,7 +68,7 @@ Chevron ist einer der größten US-Ölkonzerne mit Förderung, Raffinerien und C
 
 ### 5. Hsbc
 
-Hsbc (Großbritannien) gehört zur Branche Banken. Zuletzt flossen rund 13,5 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 34,6 % und die Dividende wuchs um 50,4 % pro Jahr.
+Hsbc (Großbritannien) gehört zur Branche Banken. Zuletzt flossen rund 13,5 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 34,6 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/hsbc-holdings/" title="Kennzahlen und Charts zu Hsbc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/hsbc-holdings/" title="Dividendenhistorie von Hsbc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/hsbc-holdings-plc-aktienrueckkauf-dezember-2026/" title="HSBC Holdings setzt Aktienrückkauf mit weiteren Millioneninvestitionen fort"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

@@ -1,8 +1,8 @@
 ---
 title: "REITs mit hoher Rendite weltweit: Die Top 10 mit Payout auf FFO"
 description: "REITs mit hoher Rendite weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "REITs und BDCs"
 region: "weltweit"
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 REITs zahlen hohe Renditen, deren Deckung misst man am FFO statt am Gewinn oder Cashflow. Diese Liste zeigt REITs aus den USA, Europa und Japan mit hoher Rendite und dem Anteil der Ausschüttung am FFO.
 
@@ -21,16 +21,16 @@ Die Rangfolge richtet sich nach der Dividendenrendite, bei REITs mit Ausschüttu
 
 | Firma | Rendite | Payout FFO † | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 7,5 % | 67 % | +0,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 7,6 % | 67 % | +0,4 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 6,9 % | 40 % | -0,0 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/DOC.png" alt="" width="30" height="30" loading="lazy" data-sym="DOC" data-ph="H"></span> [Healthpeak Properties](/aktien-hub/healthpeak-properties/) | 5,8 % | 75 % | +2,7 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/o.png" alt="" width="30" height="30" loading="lazy" data-sym="O" data-ph="R"></span> [Realty Income](/aktien-hub/realty-income/) | 5,4 % | 82 % | +2,6 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/maa.png" alt="" width="30" height="30" loading="lazy" data-sym="MAA" data-ph="M"></span> [Mid-america Apartment Communities](/aktien-hub/mid-america-apartment-communities/) | 5,0 % | 66 % | +8,0 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/udr.png" alt="" width="30" height="30" loading="lazy" data-sym="UDR" data-ph="U"></span> [UDR](/aktien-hub/udr/) | 4,6 % | 54 % | +6,5 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/invh.png" alt="" width="30" height="30" loading="lazy" data-sym="INVH" data-ph="I"></span> [Invitation Homes](/aktien-hub/invitation-homes/) | 4,4 % | 53 % | +0,8 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/wy.png" alt="" width="30" height="30" loading="lazy" data-sym="WY" data-ph="W"></span> [Weyerhaeuser](/aktien-hub/weyerhaeuser/) | 4,3 % | 73 % | -3,9 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/cpt.png" alt="" width="30" height="30" loading="lazy" data-sym="CPT" data-ph="C"></span> [Camden Property Trust](/aktien-hub/camden-property-trust/) | 4,3 % | 46 % | +3,9 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/VMRK.png" alt="" width="30" height="30" loading="lazy" data-sym="VMRK" data-ph="V"></span> [Vivmark Residential](/aktien-hub/vivmark-residential/) | 4,2 % | 49 % | +5,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/kim.png" alt="" width="30" height="30" loading="lazy" data-sym="KIM" data-ph="K"></span> [Kimco Realty](/aktien-hub/kimco-realty/) | 4,5 % | 59 % | +0,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/invh.png" alt="" width="30" height="30" loading="lazy" data-sym="INVH" data-ph="I"></span> [Invitation Homes](/aktien-hub/invitation-homes/) | 4,4 % | 53 % | +0,8 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/wy.png" alt="" width="30" height="30" loading="lazy" data-sym="WY" data-ph="W"></span> [Weyerhaeuser](/aktien-hub/weyerhaeuser/) | 4,3 % | 73 % | -3,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/cpt.png" alt="" width="30" height="30" loading="lazy" data-sym="CPT" data-ph="C"></span> [Camden Property Trust](/aktien-hub/camden-property-trust/) | 4,3 % | 46 % | +3,9 % |
 
 
 \* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
@@ -47,7 +47,7 @@ VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und ve
 
 ### 2. Host Hotels & Resorts
 
-Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Die Rendite von 6,9 % steht hier einer Ausschüttung von 40 % des FFO gegenüber. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 30,4 % und die Dividende wuchs um 36,6 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,6 % und beim Gewinn ein Plus von 9,8 %. Im Aktien-Hub stehen KGV 17,6, Rendite 6,9 %, Börsenwert 15,8 Mrd. €.
+Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Die Rendite von 6,9 % steht hier einer Ausschüttung von 40 % des FFO gegenüber. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 30,4 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,6 % und beim Gewinn ein Plus von 9,8 %. Im Aktien-Hub stehen KGV 17,6, Rendite 6,9 %, Börsenwert 15,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/host-hotels-und-resorts/" title="Kennzahlen und Charts zu Host Hotels & Resorts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/host-hotels-und-resorts/" title="Dividendenhistorie von Host Hotels & Resorts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/host-hotels-resorts-q3-2026-zahlen-prognose/" title="Host Hotels & Resorts hebt nach RevPAR-Wachstum von 8,8 % Jahresprognose an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -75,29 +75,29 @@ UDR besitzt Mehrfamilienhäuser in den USA, vor allem an den Küsten und in Gro�
 
 <div class="mehr"><a class="mk" href="/aktien-hub/udr/" title="Kennzahlen und Charts zu UDR"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/udr/" title="Dividendenhistorie von UDR"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/udr-q3-2026-ergebnisse-prognose/" title="UDR steigert Q3-Nettogewinn auf 0,67 US-Dollar je Aktie und hebt Prognose an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 7. Invitation Homes
+### 7. Kimco Realty
+
+Kimco Realty (USA) gehört zur Branche Einzelhandelsimmobilien. Gemessen am FFO, nicht am Gewinn, zahlt Kimco Realty laut dieser Liste 59 % aus. Kimco Realty steigerte im Geschäftsjahr 2025 den Umsatz um 5,1 % und den Gewinn um 42,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,1 % und der Gewinn schrumpfte um 10,2 % jährlich. Die Hub-Kennzahlen: KGV 28,6, Rendite 4,5 %, Börsenwert 15,8 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/kimco-realty/" title="Kennzahlen und Charts zu Kimco Realty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/kimco-realty/" title="Dividendenhistorie von Kimco Realty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/kimco-realty-q3-2026-dividende-und-zahlen/" title="Kimco Realty steigert Quartalsgewinn und erhöht Dividende auf 0,28 US-Dollar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
+
+### 8. Invitation Homes
 
 Invitation Homes (USA) gehört zur Branche Wohnimmobilien. Gemessen am FFO, nicht am Gewinn, zahlt Invitation Homes laut dieser Liste 53 % aus. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,2 % und beim Gewinn ein Plus von 29,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,4 %, der Gewinn wuchs um 24,5 % und die Dividende wuchs um 14,3 % pro Jahr. Zur Bewertung: KGV 23,8, Rendite 4,4 %, Börsenwert 15,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/invitation-homes/" title="Kennzahlen und Charts zu Invitation Homes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/invitation-homes/" title="Dividendenhistorie von Invitation Homes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/invitation-homes-colin-connolly-verwaltungsrat/" title="Invitation Homes beruft M. Colin Connolly in den Verwaltungsrat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 8. Weyerhaeuser
+### 9. Weyerhaeuser
 
-Weyerhaeuser (USA) gehört zur Branche Papier, Holz und Verpackung. Bei REITs zählt der FFO: 73 % Payout auf FFO stehen auf dieser Liste für Weyerhaeuser. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,7 %, der Gewinn schrumpfte um 16,5 % und die Dividende wuchs um 10,5 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 18,2 % unter dem Vorjahr. Zur Bewertung: KGV 30,4, Rendite 4,3 %, Börsenwert 13,3 Mrd. €.
+Weyerhaeuser (USA) gehört zur Branche Papier, Holz und Verpackung. Bei REITs zählt der FFO: 73 % Payout auf FFO stehen auf dieser Liste für Weyerhaeuser. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,7 % und der Gewinn schrumpfte um 16,5 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 18,2 % unter dem Vorjahr. Zur Bewertung: KGV 30,4, Rendite 4,3 %, Börsenwert 13,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/weyerhaeuser/" title="Kennzahlen und Charts zu Weyerhaeuser"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/weyerhaeuser/" title="Dividendenhistorie von Weyerhaeuser"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/weyerhaeuser-strategie-wachstum-2030/" title="Weyerhaeuser strebt bis 2030 milliardenschweres Gewinnwachstum an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 9. Camden Property Trust
+### 10. Camden Property Trust
 
 Camden Property Trust (USA) gehört zur Branche Wohnimmobilien. Die Rendite von 4,3 % steht hier einer Ausschüttung von 46 % des FFO gegenüber. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 81,7 % und beim Gewinn ein Plus von 135,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,7 %, der Gewinn wuchs um 25,4 % und die Dividende wuchs um 4,8 % pro Jahr. Zur Bewertung: KGV 9,2, Rendite 4,3 %, Börsenwert 10,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/camden-property-trust/" title="Kennzahlen und Charts zu Camden Property Trust"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/camden-property-trust/" title="Dividendenhistorie von Camden Property Trust"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/camden-property-trust-q3-2026-zahlen/" title="Camden Property Trust erzielt im dritten Quartal Nettogewinn von 8,71 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
-
-### 10. Vivmark Residential
-
-Vivmark Residential (USA) gehört zur Branche Wohnimmobilien. Gemessen am FFO, nicht am Gewinn, zahlt Vivmark Residential laut dieser Liste 49 % aus. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 4,2 % und die Dividende wuchs um 6,6 % pro Jahr.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/vivmark-residential/" title="Kennzahlen und Charts zu Vivmark Residential"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vivmark-residential/" title="Dividendenhistorie von Vivmark Residential"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/vivmark-residential-q3-2026-zahlen/" title="Vivmark Residential steigert bereinigten Gewinn auf 1,03 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ## Häufige Fragen
 

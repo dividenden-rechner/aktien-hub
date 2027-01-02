@@ -1,8 +1,8 @@
 ---
 title: "Dividendenrendite über 10 % in Europa: Welche Aktien es gibt"
 description: "Dividendenrendite über 10 % in Europa: Die Top 6 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-person-stacking-coins-on-top-of-a-ta
 image_artist_url: https://unsplash.com/@towfiqu999999?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien aus Europa, die diese Marke erreichen.
 
@@ -64,7 +64,7 @@ Höegh Autoliners betreibt Spezialschiffe für den Transport von Autos, Lastwage
 
 ### 5. Verallia
 
-Verallia ist der größte europäische Hersteller von Glasflaschen für Wein, Spirituosen und Lebensmittel. 11,5 % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 2,4 % und die Dividende wuchs um 31,5 % pro Jahr. Im Geschäftsjahr 2024 lag der Umsatz 11,5 % unter und der Gewinn 49,9 % unter dem Vorjahr.
+Verallia ist der größte europäische Hersteller von Glasflaschen für Wein, Spirituosen und Lebensmittel. 11,5 % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2024 lag der Umsatz 11,5 % unter und der Gewinn 49,9 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/verallia/" title="Kennzahlen und Charts zu Verallia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/verallia/" title="Dividendenhistorie von Verallia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

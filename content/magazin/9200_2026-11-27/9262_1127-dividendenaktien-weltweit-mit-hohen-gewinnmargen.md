@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaktien weltweit mit hohen Gewinnmargen: Die Top 10"
 description: "Dividendenaktien weltweit mit hohen Gewinnmargen: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-city-with-a-body-of-water-in-the-bac
 image_artist_url: https://unsplash.com/@space_launch_system?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Gewinnmargen schaffen Spielraum für Dividenden. Diese Liste zeigt die profitabelsten Dividendenaktien aus den USA, Europa und Japan.
 
@@ -28,14 +28,14 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/SGRO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SGRO.L" data-ph="S"></span> [Segro](/aktien-hub/segro/) | 75,9 % | 3,2 % | +4,5 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/spg.png" alt="" width="30" height="30" loading="lazy" data-sym="SPG" data-ph="S"></span> [Simon Property](/aktien-hub/simon-property-group/) | 72,7 % | 4,1 % | -1,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 69,3 % | 7,5 % | +0,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 69,3 % | 7,6 % | +0,4 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/SPSN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SPSN.SW" data-ph="S"></span> [Swiss Prime Site](/aktien-hub/swiss-prime-site/) | 68,3 % | 2,6 % | +0,1 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/bcs.png" alt="" width="30" height="30" loading="lazy" data-sym="BCS" data-ph="B"></span> [Barclays](/aktien-hub/barclays/) | 64,6 % | 2,1 % | +0,2 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/cme.png" alt="" width="30" height="30" loading="lazy" data-sym="CME" data-ph="C"></span> [CME](/aktien-hub/cme-group/) | 62,5 % | 3,5 % | +5,1 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/SUI.png" alt="" width="30" height="30" loading="lazy" data-sym="SUI" data-ph="S"></span> [SUN Communities](/aktien-hub/sun-communities/) | 61,3 % | 6,5 % | +5,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/SUI.png" alt="" width="30" height="30" loading="lazy" data-sym="SUI" data-ph="S"></span> [SUN Communities](/aktien-hub/sun-communities/) | 61,3 % | 3,7 % | +5,5 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 55,7 % | 7,0 % | +1,8 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/GLPI.png" alt="" width="30" height="30" loading="lazy" data-sym="GLPI" data-ph="G"></span> [Gaming and Leisure Properties](/aktien-hub/gaming-and-leisure-properties/) | 51,7 % | 8,4 % | +0,8 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/OHI.png" alt="" width="30" height="30" loading="lazy" data-sym="OHI" data-ph="O"></span> [Omega Healthcare Investors](/aktien-hub/omega-healthcare-investors/) | 49,6 % | 5,6 % | +4,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/GLPI.png" alt="" width="30" height="30" loading="lazy" data-sym="GLPI" data-ph="G"></span> [Gaming and Leisure Properties](/aktien-hub/gaming-and-leisure-properties/) | 51,7 % | 8,7 % | +0,8 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/OHI.png" alt="" width="30" height="30" loading="lazy" data-sym="OHI" data-ph="O"></span> [Omega Healthcare Investors](/aktien-hub/omega-healthcare-investors/) | 49,6 % | 5,7 % | +4,1 % |
 
 
 \* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
@@ -92,7 +92,7 @@ Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben M
 
 ### 9. Gaming and Leisure Properties
 
-Gaming and Leisure Properties ist ein börsennotierter Konzern aus den USA. Die Nettomarge liegt bei 51,7 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,1 % und beim Gewinn ein Plus von 5,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 10,3 % und die Dividende wuchs um 4,4 % jährlich. Zur Bewertung: KGV 11,5, Rendite 8,4 %, Börsenwert 10,0 Mrd. €.
+Gaming and Leisure Properties ist ein börsennotierter Konzern aus den USA. Die Nettomarge liegt bei 51,7 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,1 % und beim Gewinn ein Plus von 5,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 10,3 % und die Dividende wuchs um 4,4 % jährlich. Zur Bewertung: KGV 11,5, Rendite 8,7 %, Börsenwert 10,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/gaming-and-leisure-properties/" title="Kennzahlen und Charts zu Gaming and Leisure Properties"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/gaming-and-leisure-properties/" title="Dividendenhistorie von Gaming and Leisure Properties"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

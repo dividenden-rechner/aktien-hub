@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler Europa: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-view-of-city-during-daytime-Gfp
 image_artist_url: https://unsplash.com/@jphil?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus Europa, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -44,7 +44,7 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 ### 1. Hsbc
 
-Hsbc (Großbritannien) gehört zur Branche Banken. Hsbc schüttete zuletzt etwa 13,5 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 34,6 % und die Dividende wuchs um 50,4 % pro Jahr.
+Hsbc (Großbritannien) gehört zur Branche Banken. Hsbc schüttete zuletzt etwa 13,5 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 34,6 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/hsbc-holdings/" title="Kennzahlen und Charts zu Hsbc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/hsbc-holdings/" title="Dividendenhistorie von Hsbc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/hsbc-holdings-plc-aktienrueckkauf-dezember-2026/" title="HSBC Holdings setzt Aktienrückkauf mit weiteren Millioneninvestitionen fort"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -68,7 +68,7 @@ Roche ist ein börsennotierter Konzern aus der Schweiz. Zuletzt flossen rund 8,9
 
 ### 5. Shell
 
-Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Ausschüttung summiert sich auf rund 8,5 Mrd. US-Dollar im Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % und die Dividende wuchs um 8,4 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 6,1 % unter und der Gewinn 10,8 % über dem Vorjahr.
+Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Ausschüttung summiert sich auf rund 8,5 Mrd. US-Dollar im Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 6,1 % unter und der Gewinn 10,8 % über dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/shell/" title="Kennzahlen und Charts zu Shell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/shell/" title="Dividendenhistorie von Shell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/shell-aktienrueckkauf-november-2026/" title="Shell treibt Aktienrückkaufprogramm im November 2026 voran"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

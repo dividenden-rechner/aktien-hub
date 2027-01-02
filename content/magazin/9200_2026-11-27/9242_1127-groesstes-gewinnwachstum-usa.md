@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum USA: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/close-up-photo-of-monitor-displaying-g
 image_artist_url: https://unsplash.com/@bash__profile?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus den USA mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -29,12 +29,12 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 | 1. <span class="arlogo"><img src="../../assets/logos/eme.png" alt="" width="30" height="30" loading="lazy" data-sym="EME" data-ph="E"></span> [EMCOR](/aktien-hub/emcor-group/) | 57,1 % | 0,2 % | +8,5 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/avgo.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 47,8 % | 0,7 % | +26,2 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 46,8 % | 0,2 % | +6,0 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/wfc.png" alt="" width="30" height="30" loading="lazy" data-sym="WFC" data-ph="W"></span> [Wells Fargo &](/aktien-hub/wells-fargo-und/) | 44,6 % | 2,4 % | -1,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/wfc.png" alt="" width="30" height="30" loading="lazy" data-sym="WFC" data-ph="W"></span> [Wells Fargo &](/aktien-hub/wells-fargo-und/) | 44,6 % | 2,5 % | -1,5 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 43,3 % | 5,4 % | +5,9 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/udr.png" alt="" width="30" height="30" loading="lazy" data-sym="UDR" data-ph="U"></span> [UDR](/aktien-hub/udr/) | 42,5 % | 4,6 % | +6,5 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hwm.png" alt="" width="30" height="30" loading="lazy" data-sym="HWM" data-ph="H"></span> [Howmet Aerospace](/aktien-hub/howmet-aerospace/) | 42,0 % | 0,1 % | +16,7 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 40,8 % | 4,3 % | +10,2 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/AMH.png" alt="" width="30" height="30" loading="lazy" data-sym="AMH" data-ph="A"></span> [American Homes 4 Rent](/aktien-hub/american-homes-4-rent/) | 38,8 % | 3,9 % | +4,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/AMH.png" alt="" width="30" height="30" loading="lazy" data-sym="AMH" data-ph="A"></span> [American Homes 4 Rent](/aktien-hub/american-homes-4-rent/) | 38,8 % | 4,0 % | +4,7 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/IBKR.png" alt="" width="30" height="30" loading="lazy" data-sym="IBKR" data-ph="I"></span> [Interactive Brokers](/aktien-hub/interactive-brokers-group/) | 38,2 % | 0,4 % | +4,2 % |
 
 
@@ -92,7 +92,7 @@ ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in
 
 ### 9. American Homes 4 Rent
 
-American Homes 4 Rent ist ein börsennotierter Konzern aus den USA. Das Gewinnwachstum von 38,8 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 43,1 % pro Jahr.
+American Homes 4 Rent ist ein börsennotierter Konzern aus den USA. Das Gewinnwachstum von 38,8 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 18,6 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/american-homes-4-rent/" title="Kennzahlen und Charts zu American Homes 4 Rent"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/american-homes-4-rent/" title="Dividendenhistorie von American Homes 4 Rent"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

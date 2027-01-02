@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Frankreich: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-low-angle-view-of-a-building-zKl-kyG
 image_artist_url: https://unsplash.com/@street_photography_art_london?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Frankreich mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -44,7 +44,7 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 ### 1. LA Francaise DES Jeux
 
-La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 8,8 % Rendite gehört LA Francaise DES Jeux zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 67 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,9 %, der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 19,2 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 20,0 % über und der Gewinn 55,9 % unter dem Vorjahr.
+La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 8,8 % Rendite gehört LA Francaise DES Jeux zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 67 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,9 %, der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 14,1 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 20,0 % über und der Gewinn 55,9 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/la-francaise-des-jeux/" title="Kennzahlen und Charts zu LA Francaise DES Jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/la-francaise-des-jeux/" title="Dividendenhistorie von LA Francaise DES Jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,19 +68,19 @@ Crédit Agricole ist die größte französische Bankengruppe mit genossenschaftl
 
 ### 5. Teleperformance
 
-Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist der größte Anbieter weltweit. Anleger erhalten aktuell 7,0 % Dividendenrendite; der freie Cashflow reicht für 18 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,2 %, der Gewinn wuchs um 8,9 % und die Dividende wuchs um 13,7 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,7 % unter und der Gewinn 5,0 % unter dem Vorjahr.
+Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist der größte Anbieter weltweit. Anleger erhalten aktuell 7,0 % Dividendenrendite; der freie Cashflow reicht für 18 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,2 %, der Gewinn wuchs um 8,9 % und die Dividende wuchs um 5,3 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,7 % unter und der Gewinn 5,0 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/teleperformance/" title="Kennzahlen und Charts zu Teleperformance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/teleperformance/" title="Dividendenhistorie von Teleperformance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Arkema
 
-Arkema ist ein französischer Spezialchemiekonzern, der Materialien, Klebstoffe und Beschichtungen herstellt. Die Dividendenrendite beträgt 6,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,8 %, der Gewinn schrumpfte um 28,3 % und die Dividende wuchs um 7,7 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 5,0 % und beim Gewinn ein Minus von 82,2 %.
+Arkema ist ein französischer Spezialchemiekonzern, der Materialien, Klebstoffe und Beschichtungen herstellt. Die Dividendenrendite beträgt 6,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,8 %, der Gewinn schrumpfte um 28,3 % und die Dividende wuchs um 1,9 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 5,0 % und beim Gewinn ein Minus von 82,2 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/arkema/" title="Kennzahlen und Charts zu Arkema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/arkema/" title="Dividendenhistorie von Arkema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Rubis
 
-Rubis vertreibt Flüssiggas, Heizöl und Kraftstoffe in Europa, Afrika und der Karibik. Die Dividendenrendite beträgt 5,4 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 2,0 % und die Dividende wuchs um 20,2 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 1,6 % unter und der Gewinn 9,8 % unter dem Vorjahr.
+Rubis vertreibt Flüssiggas, Heizöl und Kraftstoffe in Europa, Afrika und der Karibik. Die Dividendenrendite beträgt 5,4 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 2,0 % und die Dividende wuchs um 2,8 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 1,6 % unter und der Gewinn 9,8 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/rubis/" title="Kennzahlen und Charts zu Rubis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/rubis/" title="Dividendenhistorie von Rubis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

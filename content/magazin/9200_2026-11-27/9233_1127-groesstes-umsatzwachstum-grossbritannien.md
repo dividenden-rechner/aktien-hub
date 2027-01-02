@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Großbritannien: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-view-of-building-LqZJf4ukqz0?ut
 image_artist_url: https://unsplash.com/@robertbye?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Großbritannien, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -68,7 +68,7 @@ LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandel
 
 ### 5. Shaftesbury Capital
 
-Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und Gastronomieflächen im Londoner West End. Die Einnahmen stammen aus Mieten. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 26,4 % zu. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 46,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,2 % und beim Gewinn ein Plus von 34,9 %. Zur Bewertung: KGV 8,3, Rendite 2,4 %, Börsenwert 3,4 Mrd. €.
+Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und Gastronomieflächen im Londoner West End. Die Einnahmen stammen aus Mieten. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 26,4 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,2 % und beim Gewinn ein Plus von 34,9 %. Im Aktien-Hub stehen KGV 8,3, Rendite 2,4 %, Börsenwert 3,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/shaftesbury-capital/" title="Kennzahlen und Charts zu Shaftesbury Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/shaftesbury-capital/" title="Dividendenhistorie von Shaftesbury Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ AJ Bell ist ein börsennotierter Konzern aus Großbritannien. Der Umsatz wuchs �
 
 ### 8. Informa
 
-Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsdaten. Die Erlöse stammen aus Messeteilnahmen, Abonnements und Veranstaltungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 19,5 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 42,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,7 %, der Gewinn sank um 96,3 %. Die Hub-Kennzahlen: Rendite 2,1 %, Börsenwert 15,3 Mrd. €.
+Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsdaten. Die Erlöse stammen aus Messeteilnahmen, Abonnements und Veranstaltungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 19,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,7 %, der Gewinn sank um 96,3 %. Die Hub-Kennzahlen: Rendite 2,1 %, Börsenwert 15,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/informa/" title="Kennzahlen und Charts zu Informa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/informa/" title="Dividendenhistorie von Informa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

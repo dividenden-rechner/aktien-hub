@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaktien USA mit hohen Gewinnmargen: Die Top 10"
 description: "Dividendenaktien USA mit hohen Gewinnmargen: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-city-skyline-at-night-EZ_SHxykcgw?ut
 image_artist_url: https://unsplash.com/@diane_soko?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Gewinnmargen schaffen Spielraum für Dividenden. Diese Liste zeigt die profitabelsten Dividendenaktien aus den USA.
 
@@ -27,13 +27,13 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 | Firma | Nettomarge | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/spg.png" alt="" width="30" height="30" loading="lazy" data-sym="SPG" data-ph="S"></span> [Simon Property](/aktien-hub/simon-property-group/) | 72,7 % | 4,1 % | -1,2 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 69,3 % | 7,5 % | +0,4 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 69,3 % | 7,6 % | +0,4 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/cme.png" alt="" width="30" height="30" loading="lazy" data-sym="CME" data-ph="C"></span> [CME](/aktien-hub/cme-group/) | 62,5 % | 3,5 % | +5,1 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/SUI.png" alt="" width="30" height="30" loading="lazy" data-sym="SUI" data-ph="S"></span> [SUN Communities](/aktien-hub/sun-communities/) | 61,3 % | 6,5 % | +5,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/GLPI.png" alt="" width="30" height="30" loading="lazy" data-sym="GLPI" data-ph="G"></span> [Gaming and Leisure Properties](/aktien-hub/gaming-and-leisure-properties/) | 51,7 % | 8,4 % | +0,8 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/OHI.png" alt="" width="30" height="30" loading="lazy" data-sym="OHI" data-ph="O"></span> [Omega Healthcare Investors](/aktien-hub/omega-healthcare-investors/) | 49,6 % | 5,6 % | +4,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/SUI.png" alt="" width="30" height="30" loading="lazy" data-sym="SUI" data-ph="S"></span> [SUN Communities](/aktien-hub/sun-communities/) | 61,3 % | 3,7 % | +5,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GLPI.png" alt="" width="30" height="30" loading="lazy" data-sym="GLPI" data-ph="G"></span> [Gaming and Leisure Properties](/aktien-hub/gaming-and-leisure-properties/) | 51,7 % | 8,7 % | +0,8 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/OHI.png" alt="" width="30" height="30" loading="lazy" data-sym="OHI" data-ph="O"></span> [Omega Healthcare Investors](/aktien-hub/omega-healthcare-investors/) | 49,6 % | 5,7 % | +4,1 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/pld.png" alt="" width="30" height="30" loading="lazy" data-sym="PLD" data-ph="P"></span> [Prologis](/aktien-hub/prologis/) | 37,9 % | 3,2 % | +6,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/sbac.png" alt="" width="30" height="30" loading="lazy" data-sym="SBAC" data-ph="S"></span> [SBA Communications](/aktien-hub/sba-communications/) | 37,4 % | 2,4 % | +9,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/sbac.png" alt="" width="30" height="30" loading="lazy" data-sym="SBAC" data-ph="S"></span> [SBA Communications](/aktien-hub/sba-communications/) | 37,4 % | 2,3 % | +9,3 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/psa.png" alt="" width="30" height="30" loading="lazy" data-sym="PSA" data-ph="P"></span> [Public Storage](/aktien-hub/public-storage/) | 37,0 % | 3,7 % | -1,6 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/ess.png" alt="" width="30" height="30" loading="lazy" data-sym="ESS" data-ph="E"></span> [Essex Property Trust](/aktien-hub/essex-property-trust/) | 35,5 % | 3,7 % | +3,7 % |
 
@@ -68,7 +68,7 @@ SUN Communities ist ein börsennotierter Konzern aus den USA. Von jedem Euro Ums
 
 ### 5. Gaming and Leisure Properties
 
-Gaming and Leisure Properties ist ein börsennotierter Konzern aus den USA. Mit 51,7 % Nettomarge arbeitet Gaming and Leisure Properties sehr profitabel. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 10,3 % und die Dividende wuchs um 4,4 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 4,1 %, der Gewinn stieg um 5,2 %. Die Hub-Kennzahlen: KGV 11,5, Rendite 8,4 %, Börsenwert 10,0 Mrd. €.
+Gaming and Leisure Properties ist ein börsennotierter Konzern aus den USA. Mit 51,7 % Nettomarge arbeitet Gaming and Leisure Properties sehr profitabel. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 10,3 % und die Dividende wuchs um 4,4 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 4,1 %, der Gewinn stieg um 5,2 %. Die Hub-Kennzahlen: KGV 11,5, Rendite 8,7 %, Börsenwert 10,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/gaming-and-leisure-properties/" title="Kennzahlen und Charts zu Gaming and Leisure Properties"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/gaming-and-leisure-properties/" title="Dividendenhistorie von Gaming and Leisure Properties"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ Prologis (USA) gehört zur Branche Logistikimmobilien und Lager. Die Nettomarge 
 
 ### 8. SBA Communications
 
-SBA Communications besitzt und vermietet Funkmasten an Mobilfunkfirmen in den USA und Lateinamerika. Von jedem Euro Umsatz bleiben 37,4 Cent als Gewinn hängen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und die Dividende wuchs um 19,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 40,6 %. Im Aktien-Hub stehen KGV 20,2, Rendite 2,4 %, Börsenwert 19,0 Mrd. €.
+SBA Communications besitzt und vermietet Funkmasten an Mobilfunkfirmen in den USA und Lateinamerika. Von jedem Euro Umsatz bleiben 37,4 Cent als Gewinn hängen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und die Dividende wuchs um 19,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 40,6 %. Im Aktien-Hub stehen KGV 20,2, Rendite 2,3 %, Börsenwert 19,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/sba-communications/" title="Kennzahlen und Charts zu SBA Communications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sba-communications/" title="Dividendenhistorie von SBA Communications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/sba-communications-palmer-verwaltungsrat/" title="SBA Communications beruft Nicki Palmer in den Verwaltungsrat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

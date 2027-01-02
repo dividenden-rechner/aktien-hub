@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/modern-glass-skyscraper-with-stepped-f
 image_artist_url: https://unsplash.com/@parrish?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus den USA, Europa und Japan mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -31,10 +31,10 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 63,9 % | 1,4 % | -6,9 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/KEY.png" alt="" width="30" height="30" loading="lazy" data-sym="KEY" data-ph="K"></span> [KeyCorp](/aktien-hub/keycorp/) | 62,7 % | 4,6 % | -9,5 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 55,0 % | 4,3 % | +10,2 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,2 % | +2,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,3 % | +2,5 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/ip.png" alt="" width="30" height="30" loading="lazy" data-sym="IP" data-ph="I"></span> [International Paper](/aktien-hub/international-paper/) | 49,3 % | 6,0 % | -8,2 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/hub/DSV.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DSV.CO" data-ph="D"></span> [DSV](/aktien-hub/dsv/) | 48,0 % | 0,5 % | -0,7 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/sw.png" alt="" width="30" height="30" loading="lazy" data-sym="SW" data-ph="S"></span> [Smurfit Westrock](/aktien-hub/smurfit-westrock/) | 47,7 % | 4,5 % | -1,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/sw.png" alt="" width="30" height="30" loading="lazy" data-sym="SW" data-ph="S"></span> [Smurfit Westrock](/aktien-hub/smurfit-westrock/) | 47,7 % | 4,6 % | -1,6 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/lly.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 44,7 % | 0,5 % | -0,8 % |
 
 
@@ -56,7 +56,7 @@ Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentr
 
 ### 3. EQT
 
-EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-Becken. Ein Umsatzplus von 63,9 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Der Umsatz lag im letzten Jahr (2025) 63,9 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 23,1 % und die Dividende wuchs um 39,7 % pro Jahr.
+EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-Becken. Ein Umsatzplus von 63,9 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Der Umsatz lag im letzten Jahr (2025) 63,9 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 23,1 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/eqt/" title="Kennzahlen und Charts zu EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/eqt/" title="Dividendenhistorie von EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -74,7 +74,7 @@ ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in
 
 ### 6. Amphenol
 
-Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Der Umsatz legte im letzten Geschäftsjahr um 51,7 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 51,7 %, der Gewinn stieg um 76,2 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 18,3, Rendite 1,2 %, Börsenwert 94,6 Mrd. €.
+Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Der Umsatz legte im letzten Geschäftsjahr um 51,7 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 51,7 %, der Gewinn stieg um 76,2 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 18,3, Rendite 1,3 %, Börsenwert 94,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/amphenol/" title="Kennzahlen und Charts zu Amphenol"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/amphenol/" title="Dividendenhistorie von Amphenol"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/amphenol-q3-2026-dividende-erhoehung/" title="Amphenol steigert Q3-Umsatz 2026 auf 10,2 Mrd. USD und erhöht Dividende um 20 %"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -86,13 +86,13 @@ International Paper stellt Verpackungen aus Wellpappe und Papier her. Der Umsatz
 
 ### 8. DSV
 
-DSV ist ein dänischer Logistikkonzern mit Luft-, See- und Landfracht und gehört nach der Übernahme von Schenker zu den größten der Welt. Der Umsatz legte im letzten Geschäftsjahr um 48,0 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 16,4 %, der Gewinn wuchs um 13,8 % und die Dividende wuchs um 12,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 48,0 % und beim Gewinn ein Minus von 19,9 %. Die Hub-Kennzahlen: KGV 42,0, Rendite 0,5 %, Börsenwert 45,4 Mrd. €.
+DSV ist ein dänischer Logistikkonzern mit Luft-, See- und Landfracht und gehört nach der Übernahme von Schenker zu den größten der Welt. Der Umsatz legte im letzten Geschäftsjahr um 48,0 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 16,4 %, der Gewinn wuchs um 13,8 % und die Dividende wuchs um 6,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 48,0 % und beim Gewinn ein Minus von 19,9 %. Die Hub-Kennzahlen: KGV 42,0, Rendite 0,5 %, Börsenwert 45,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/dsv/" title="Kennzahlen und Charts zu DSV"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/dsv/" title="Dividendenhistorie von DSV"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Smurfit Westrock
 
-Smurfit Westrock ist der größte Verpackungshersteller aus Wellpappe, entstanden aus der Fusion von Smurfit Kappa und WestRock. Mit 47,7 % mehr Umsatz im Jahresvergleich steht Smurfit Westrock weit oben. Im Geschäftsjahr 2025 stieg der Umsatz um 47,7 %, der Gewinn stieg um 119,1 %. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 8,4 % pro Jahr. Zur Bewertung: KGV 44,3, Rendite 4,5 %, Börsenwert 19,6 Mrd. €.
+Smurfit Westrock ist der größte Verpackungshersteller aus Wellpappe, entstanden aus der Fusion von Smurfit Kappa und WestRock. Mit 47,7 % mehr Umsatz im Jahresvergleich steht Smurfit Westrock weit oben. Im Geschäftsjahr 2025 stieg der Umsatz um 47,7 %, der Gewinn stieg um 119,1 %. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 8,4 % pro Jahr. Zur Bewertung: KGV 44,3, Rendite 4,6 %, Börsenwert 19,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/smurfit-westrock/" title="Kennzahlen und Charts zu Smurfit Westrock"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/smurfit-westrock/" title="Dividendenhistorie von Smurfit Westrock"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/smurfit-westrock-q3-2026-dividende/" title="Smurfit Westrock: Q3-Umsatz von 8.161 Mio. USD und Dividende"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

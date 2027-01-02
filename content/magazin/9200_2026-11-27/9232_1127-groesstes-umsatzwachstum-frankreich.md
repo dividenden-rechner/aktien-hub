@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Frankreich: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-group-of-tall-buildings-in-a-city-oW
 image_artist_url: https://unsplash.com/@florian_delee?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Frankreich, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -56,7 +56,7 @@ Hermès fertigt Luxus-Lederwaren wie die Birkin Bag, Seidentücher und Mode. Der
 
 ### 3. Gaztransport ET Technigaz
 
-Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,2 % pro Jahr. Gaztransport ET Technigaz steigerte im Geschäftsjahr 2025 den Umsatz um 25,2 % und den Gewinn um 18,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Im Aktien-Hub stehen KGV 18,8, Rendite 3,7 %, Börsenwert 7,8 Mrd. €.
+Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,2 % pro Jahr. Gaztransport ET Technigaz steigerte im Geschäftsjahr 2025 den Umsatz um 25,2 % und den Gewinn um 18,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 15,8 % und die Dividende wuchs um 5,8 % jährlich. Im Aktien-Hub stehen KGV 18,8, Rendite 3,7 %, Börsenwert 7,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/gaztransport-et-technigaz/" title="Kennzahlen und Charts zu Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/gaztransport-et-technigaz/" title="Dividendenhistorie von Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -74,13 +74,13 @@ EssilorLuxottica (Frankreich) gehört zur Branche Medizintechnik. Mit 14,6 % Ums
 
 ### 6. LA Francaise DES Jeux
 
-La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 13,9 % Umsatzwachstum pro Jahr über fünf Jahre gehört LA Francaise DES Jeux zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 19,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,0 % und beim Gewinn ein Minus von 55,9 %. Die Hub-Kennzahlen: KGV 25,1, Rendite 8,8 %, Börsenwert 4,4 Mrd. €.
+La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 13,9 % Umsatzwachstum pro Jahr über fünf Jahre gehört LA Francaise DES Jeux zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 14,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,0 % und beim Gewinn ein Minus von 55,9 %. Die Hub-Kennzahlen: KGV 25,1, Rendite 8,8 %, Börsenwert 4,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/la-francaise-des-jeux/" title="Kennzahlen und Charts zu LA Francaise DES Jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/la-francaise-des-jeux/" title="Dividendenhistorie von LA Francaise DES Jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Teleperformance
 
-Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist der größte Anbieter weltweit. Mit 12,2 % Umsatzwachstum pro Jahr über fünf Jahre gehört Teleperformance zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 sank der Umsatz um 0,7 %, der Gewinn sank um 5,0 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 8,9 % und die Dividende wuchs um 13,7 % jährlich.
+Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist der größte Anbieter weltweit. Mit 12,2 % Umsatzwachstum pro Jahr über fünf Jahre gehört Teleperformance zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 sank der Umsatz um 0,7 %, der Gewinn sank um 5,0 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 8,9 % und die Dividende wuchs um 5,3 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/teleperformance/" title="Kennzahlen und Charts zu Teleperformance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/teleperformance/" title="Dividendenhistorie von Teleperformance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Vinci baut Autobahnen, Flughäfen und Infrastruktur und betreibt Konzessionen in
 
 ### 10. Elis
 
-Elis vermietet und wäscht Arbeitskleidung, Tischwäsche und Hygieneprodukte für Firmen in Europa und Lateinamerika. Mit 11,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Elis zu den dynamischsten Firmen der Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 36,2 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,9 % und beim Gewinn ein Plus von 8,6 %. Die Hub-Kennzahlen: KGV 18,1, Rendite 1,8 %, Börsenwert 6,6 Mrd. €.
+Elis vermietet und wäscht Arbeitskleidung, Tischwäsche und Hygieneprodukte für Firmen in Europa und Lateinamerika. Mit 11,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Elis zu den dynamischsten Firmen der Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 5,4 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,9 % und beim Gewinn ein Plus von 8,6 %. Die Hub-Kennzahlen: KGV 18,1, Rendite 1,8 %, Börsenwert 6,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/elis/" title="Kennzahlen und Charts zu Elis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/elis/" title="Dividendenhistorie von Elis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

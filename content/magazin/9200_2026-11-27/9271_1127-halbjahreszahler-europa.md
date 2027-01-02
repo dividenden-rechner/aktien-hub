@@ -1,8 +1,8 @@
 ---
 title: "Halbjahreszahler Europa: Dividendenaktien mit zwei Zahlungen im Jahr"
 description: "Halbjahreszahler Europa: Die Top 6 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/buildings-in-front-of-body-of-water-un
 image_artist_url: https://unsplash.com/@purzlbaum?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Halbjährliche Dividenden sind in Europa verbreitet. Diese Liste zeigt Aktien aus Europa, die zweimal im Jahr im Abstand von sechs Monaten zahlen.
 
@@ -46,13 +46,13 @@ AstraZeneca ist ein britisch-schwedischer Pharmakonzern mit Schwerpunkten bei Kr
 
 ### 2. Inditex
 
-Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Inditex zahlt halbjährlich, nämlich im Mai, Nov. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Plus von 6,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,3 %, der Gewinn wuchs um 41,3 % und die Dividende wuchs um 36,9 % pro Jahr. Die Hub-Kennzahlen: KGV 30,0, Rendite 2,8 %, Börsenwert 186,5 Mrd. €.
+Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Inditex zahlt halbjährlich, nämlich im Mai, Nov. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Plus von 6,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,3 %, der Gewinn wuchs um 41,3 % und die Dividende wuchs um 30,1 % pro Jahr. Die Hub-Kennzahlen: KGV 30,0, Rendite 2,8 %, Börsenwert 186,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/inditex/" title="Kennzahlen und Charts zu Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/inditex/" title="Dividendenhistorie von Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. Banco Santander
 
-Banco Santander (Spanien) gehört zur Branche Banken. Die Dividende wird zweimal im Jahr gezahlt (Mai, Nov). Im Fünfjahresschnitt gilt: die Dividende wuchs um 0,2 % jährlich. Im Aktien-Hub stehen KGV 12,0, Rendite 2,1 %, Börsenwert 161,5 Mrd. €.
+Banco Santander (Spanien) gehört zur Branche Banken. Die Dividende wird zweimal im Jahr gezahlt (Mai, Nov). Die Hub-Kennzahlen: KGV 12,0, Rendite 2,1 %, Börsenwert 161,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/banco-santander-s-a/" title="Kennzahlen und Charts zu Banco Santander"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-santander-s-a/" title="Dividendenhistorie von Banco Santander"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/banco-santander-dividende-brasil-dezember-2026/" title="Banco Santander Brasil beschließt Bardividende für Stamm- und Vorzugsaktien"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -64,7 +64,7 @@ Anheuser-Busch InBev ist der größte Brauer der Welt mit Marken wie Budweiser, 
 
 ### 5. Enel
 
-Enel ist Italiens größter Stromversorger und betreibt Netze, Kraftwerke und erneuerbare Energien in Europa und Amerika. Enel zahlt halbjährlich, nämlich im Jan, Jul. Im Geschäftsjahr 2024 sank der Umsatz um 20,4 %, der Gewinn stieg um 104,1 %. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 0,1 % jährlich. Zur Bewertung: KGV 15,0, Rendite 4,7 %, Börsenwert 105,4 Mrd. €.
+Enel ist Italiens größter Stromversorger und betreibt Netze, Kraftwerke und erneuerbare Energien in Europa und Amerika. Enel zahlt halbjährlich, nämlich im Jan, Jul. Im Geschäftsjahr 2024 sank der Umsatz um 20,4 %, der Gewinn stieg um 104,1 %. Im Fünfjahresschnitt gilt: die Dividende wuchs um 8,4 % jährlich. Zur Bewertung: KGV 15,0, Rendite 4,7 %, Börsenwert 105,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/enel/" title="Kennzahlen und Charts zu Enel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/enel/" title="Dividendenhistorie von Enel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

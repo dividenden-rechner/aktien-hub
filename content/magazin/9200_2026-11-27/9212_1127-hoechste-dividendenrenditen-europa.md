@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Europa: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-full-moon-rising-over-a-city-with-ta
 image_artist_url: https://unsplash.com/@piensaenpixel?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Europa mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -56,7 +56,7 @@ Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der
 
 ### 3. Handelsbanken
 
-Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,4 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 8,8 % und die Dividende wuchs um 15,5 % pro Jahr.
+Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,4 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 8,8 % und die Dividende wuchs um 36,9 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/handelsbanken/" title="Kennzahlen und Charts zu Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/handelsbanken/" title="Dividendenhistorie von Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,7 +68,7 @@ Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großb
 
 ### 5. Telefónica
 
-Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Die Dividendenrendite beträgt 9,3 %. Der Umsatz lag im letzten Jahr (2025) 1,5 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr.
+Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Die Dividendenrendite beträgt 9,3 %. Der Umsatz lag im letzten Jahr (2025) 1,5 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 4,0 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/telefnica/" title="Kennzahlen und Charts zu Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/telefnica/" title="Dividendenhistorie von Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

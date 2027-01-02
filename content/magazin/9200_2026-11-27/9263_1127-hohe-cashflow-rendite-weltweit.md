@@ -1,8 +1,8 @@
 ---
 title: "Hohe Cashflow-Rendite weltweit: Dividendenaktien mit starkem freien Cashflow"
 description: "Hohe Cashflow-Rendite weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/hong-kong-skyline-across-victoria-harb
 image_artist_url: https://unsplash.com/@mansonyms?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Der freie Cashflow ist die Quelle jeder Dividende. Diese Liste zeigt Aktien aus den USA, Europa und Japan mit der höchsten Cashflow-Rendite.
 
@@ -50,7 +50,7 @@ Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten un
 
 ### 2. Vodafone Group Public LTD CO
 
-Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Der freie Cashflow entspricht 27,7 % des Börsenwerts. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,6 % und die Dividende schrumpfte um 2,6 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 2,0 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 4,5 %, Börsenwert 39,8 Mrd. €.
+Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Der freie Cashflow entspricht 27,7 % des Börsenwerts. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,6 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 2,0 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 4,5 %, Börsenwert 39,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/vodafone-group-public/" title="Kennzahlen und Charts zu Vodafone Group Public LTD CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vodafone-group-public/" title="Dividendenhistorie von Vodafone Group Public LTD CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/vodafone-h1-ergebnis-dividende-2027/" title="Vodafone Group rutscht im H1 durch Wertminderungen tief in die roten Zahlen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -68,7 +68,7 @@ Sumitomo Mitsui Financial Group ist eine der drei großen japanischen Bankengrup
 
 ### 5. Legal & General
 
-Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Die Cashflow-Rendite beträgt 23,8 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,9 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 33,2 %. Zur Bewertung: KGV 32,0, Rendite 6,9 %, Börsenwert 22,7 Mrd. €.
+Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Die Cashflow-Rendite beträgt 23,8 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,7 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 33,2 %. Zur Bewertung: KGV 32,0, Rendite 6,9 %, Börsenwert 22,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/legal-und-general/" title="Kennzahlen und Charts zu Legal & General"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/legal-und-general/" title="Dividendenhistorie von Legal & General"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/legal-and-general-schliesst-rueckkaufangebot-fuer-anleihen-ab/" title="Legal and General schließt Rückkaufangebot über 264,8 Millionen GBP ab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -98,7 +98,7 @@ Bank of Ireland ist eine der führenden Banken der Republik Irland mit Privat- u
 
 ### 10. Principal Financial
 
-Principal Financial Group bietet Altersvorsorge, Vermögensverwaltung und Versicherungen. Die Cashflow-Rendite beträgt 19,8 %. Im Geschäftsjahr 2025 sank der Umsatz um 3,1 %, der Gewinn sank um 24,6 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 13,9 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+Principal Financial Group bietet Altersvorsorge, Vermögensverwaltung und Versicherungen. Die Cashflow-Rendite beträgt 19,8 %. Im Geschäftsjahr 2025 sank der Umsatz um 3,1 %, der Gewinn sank um 24,6 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 6,4 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/principal-financial-group/" title="Kennzahlen und Charts zu Principal Financial"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/principal-financial-group/" title="Dividendenhistorie von Principal Financial"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/principal-financial-group-handelssperre-planverwalter/" title="Principal Financial Group verhängt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

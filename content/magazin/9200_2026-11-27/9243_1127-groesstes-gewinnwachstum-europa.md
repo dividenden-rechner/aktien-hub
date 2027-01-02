@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum Europa: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-group-of-tall-buildings-Q5XGxZoeDZk?
 image_artist_url: https://unsplash.com/@liviamiron?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus Europa mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -44,7 +44,7 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 ### 1. voestalpine
 
-voestalpine stellt Spezialstahl und Weiterverarbeitung für Auto, Bahn und Luftfahrt her. Der Gewinn wuchs über fünf Jahre im Schnitt um 58,8 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 4,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,7 % und die Dividende wuchs um 8,4 % pro Jahr.
+voestalpine stellt Spezialstahl und Weiterverarbeitung für Auto, Bahn und Luftfahrt her. Der Gewinn wuchs über fünf Jahre im Schnitt um 58,8 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 4,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,7 % und die Dividende schrumpfte um 11,1 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/voestalpine/" title="Kennzahlen und Charts zu voestalpine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/voestalpine/" title="Dividendenhistorie von voestalpine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -56,13 +56,13 @@ Balfour Beatty ist ein börsennotierter Konzern aus Großbritannien. Das Gewinnw
 
 ### 3. Unicaja Banco
 
-Unicaja ist eine spanische Regionalbank mit Schwerpunkt Andalusien. Das Geschäft umfasst Privat- und Firmenkredite, Einlagen und Vermögensverwaltung. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,0 % pro Jahr. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 15,8 % pro Jahr.
+Unicaja ist eine spanische Regionalbank mit Schwerpunkt Andalusien. Das Geschäft umfasst Privat- und Firmenkredite, Einlagen und Vermögensverwaltung. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,0 % pro Jahr. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 10,7 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/unicaja-banco/" title="Kennzahlen und Charts zu Unicaja Banco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/unicaja-banco/" title="Dividendenhistorie von Unicaja Banco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Banco Bilbao Vizcaya Argentaria
 
-Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Der Gewinn wuchs über fünf Jahre im Schnitt um 51,8 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 18,1 % pro Jahr. Zur Bewertung: KGV 12,0, Rendite 3,3 %, Börsenwert 126,0 Mrd. €.
+Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Der Gewinn wuchs über fünf Jahre im Schnitt um 51,8 % pro Jahr. Im Aktien-Hub stehen KGV 12,0, Rendite 3,3 %, Börsenwert 126,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/" title="Kennzahlen und Charts zu Banco Bilbao Vizcaya Argentaria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-bilbao-vizcaya-argentaria-s-a/" title="Dividendenhistorie von Banco Bilbao Vizcaya Argentaria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/bbva-kapitalherabsetzung-dezember-2026/" title="Banco Bilbao Vizcaya Argentaria, S.A. zieht 40,2 Millionen eigene Aktien ein"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -98,7 +98,7 @@ Qiagen stellt Testsysteme für Labore und Diagnostik her, etwa für Krebs und In
 
 ### 10. SAAB
 
-Saab baut Kampfflugzeuge wie den Gripen, U-Boote und Radarsysteme. Der Gewinn wuchs über fünf Jahre im Schnitt um 42,5 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,4 % und die Dividende schrumpfte um 15,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 24,1 % und beim Gewinn ein Plus von 51,4 %. Die Hub-Kennzahlen: KGV 65,4, Rendite 0,3 %, Börsenwert 36,8 Mrd. €.
+Saab baut Kampfflugzeuge wie den Gripen, U-Boote und Radarsysteme. Der Gewinn wuchs über fünf Jahre im Schnitt um 42,5 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,4 % und die Dividende schrumpfte um 23,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 24,1 % und beim Gewinn ein Plus von 51,4 %. Die Hub-Kennzahlen: KGV 65,4, Rendite 0,3 %, Börsenwert 36,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/saab-aktiebolag/" title="Kennzahlen und Charts zu SAAB"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/saab-aktiebolag/" title="Dividendenhistorie von SAAB"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

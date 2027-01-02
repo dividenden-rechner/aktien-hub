@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Italien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Italien: Die Top 10 aus Italien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/milan-skyline-view-from-rooftop-2dbAy4
 image_artist_url: https://unsplash.com/@tomashirsch?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Italien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -62,7 +62,7 @@ A2A ist ein italienischer Versorger aus Mailand mit Strom, Gas, Fernwärme, Mül
 
 ### 4. Italgas
 
-Italgas ist der größte Gasnetzbetreiber Italiens. Die Erlöse stammen aus regulierten Netzentgelten für Gasverteilung. Anleger erhalten aktuell 4,7 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 11,8 % und die Dividende wuchs um 7,5 % pro Jahr.
+Italgas ist der größte Gasnetzbetreiber Italiens. Die Erlöse stammen aus regulierten Netzentgelten für Gasverteilung. Anleger erhalten aktuell 4,7 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 11,8 % und die Dividende wuchs um 10,9 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/italgas-s-p-a/" title="Kennzahlen und Charts zu Italgas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/italgas-s-p-a/" title="Dividendenhistorie von Italgas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -74,7 +74,7 @@ Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals
 
 ### 6. Enav
 
-ENAV ist der italienische Flugsicherungsdienstleister. Das Unternehmen steuert den Luftverkehr in Italien und erhält dafür Gebühren von Fluggesellschaften. Die Dividendenrendite beträgt 4,5 %, und der freie Cashflow deckt die Ausschüttung zu 57 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 %, der Gewinn wuchs um 11,4 % und die Dividende wuchs um 6,4 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,7 %, der Gewinn sank um 26,0 %.
+ENAV ist der italienische Flugsicherungsdienstleister. Das Unternehmen steuert den Luftverkehr in Italien und erhält dafür Gebühren von Fluggesellschaften. Die Dividendenrendite beträgt 4,5 %, und der freie Cashflow deckt die Ausschüttung zu 57 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 %, der Gewinn wuchs um 11,4 % und die Dividende wuchs um 5,1 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,7 %, der Gewinn sank um 26,0 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/enav-s-p-a/" title="Kennzahlen und Charts zu Enav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/enav-s-p-a/" title="Dividendenhistorie von Enav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Acea (Italien) gehört zur Branche Stromversorger. Die Dividendenrendite beträg
 
 ### 10. Moncler
 
-Moncler (Italien) gehört zur Branche Luxus und Mode. Anleger erhalten aktuell 3,6 % Dividendenrendite; der freie Cashflow reicht für 48 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 16,8 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 30,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,7 % und beim Gewinn ein Minus von 2,0 %.
+Moncler (Italien) gehört zur Branche Luxus und Mode. Anleger erhalten aktuell 3,6 % Dividendenrendite; der freie Cashflow reicht für 48 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 16,8 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 29,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,7 % und beim Gewinn ein Minus von 2,0 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/moncler-s-p-a/" title="Kennzahlen und Charts zu Moncler"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/moncler-s-p-a/" title="Dividendenhistorie von Moncler"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

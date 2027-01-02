@@ -1,8 +1,8 @@
 ---
 title: "Beste Gesundheitsaktien: Die Top 10 für 2027"
 description: "Beste Gesundheitsaktien: Die Top 6 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-person-in-a-lab-coat-and-gloves-work
 image_artist_url: https://unsplash.com/@miinrad?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.
 
@@ -70,7 +70,7 @@ Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit d
 
 ### 6. Abbott Laboratories
 
-Abbott Laboratories (USA) gehört zur Branche Medizintechnik. Abbott Laboratories wird hier nach Rendite, Cashflow und Wachstum eingeordnet. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 %, der Gewinn wuchs um 7,7 % und die Dividende wuchs um 6,4 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 5,7 %, der Gewinn sank um 51,3 %. Die Dividende wurde 54 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 0,5-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 12 %, von jedem Euro Umsatz bleiben 15 Cent als Gewinn.
+Abbott Laboratories (USA) gehört zur Branche Medizintechnik. Abbott Laboratories wird hier nach Rendite, Cashflow und Wachstum eingeordnet. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 %, der Gewinn wuchs um 7,7 % und die Dividende wuchs um 7,7 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 5,7 %, der Gewinn sank um 51,3 %. Die Dividende wurde 54 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 0,5-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 12 %, von jedem Euro Umsatz bleiben 15 Cent als Gewinn.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/abbott/" title="Kennzahlen und Charts zu Abbott Laboratories"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/abbott/" title="Dividendenhistorie von Abbott Laboratories"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/abbott-sonicforce-tectonic-studie-2026/" title="Abbott: 97 % Verfahrenserfolg in Zulassungsstudie für SonicForce-System"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

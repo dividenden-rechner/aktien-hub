@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Deutschland: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_
 image_artist_url: 
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Deutschland, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 

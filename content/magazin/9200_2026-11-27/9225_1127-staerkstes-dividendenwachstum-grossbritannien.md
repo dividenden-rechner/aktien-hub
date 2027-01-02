@@ -1,8 +1,8 @@
 ---
 title: "Stärkstes Dividendenwachstum Großbritannien: Die Top 10 der letzten fünf Jahre"
 description: "Stärkstes Dividendenwachstum Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-building-with-columns-and-a-flag-AOj
 image_artist_url: https://unsplash.com/@alicja_photos?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus Großbritannien, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.
 
@@ -27,15 +27,15 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 | Firma | Wachstum 5 J. | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 38,3 % | 7,9 % | -9,0 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,5 % | +1,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,4 % | -1,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,4 % | +1,7 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/JD.L.png" alt="" width="30" height="30" loading="lazy" data-sym="JD.L" data-ph="J"></span> [JD Sports Fashion](/aktien-hub/jd-sports-fashion/) | 28,6 % | 1,3 % | -7,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/WTB.L.png" alt="" width="30" height="30" loading="lazy" data-sym="WTB.L" data-ph="W"></span> [Whitbread](/aktien-hub/whitbread/) | 28,5 % | 3,5 % | -0,5 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/BT-A.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BT-A.L" data-ph="B"></span> [BT](/aktien-hub/bt-group/) | 27,2 % | 2,7 % | +3,9 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 24,7 % | 1,1 % | +3,7 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/HBR.L.png" alt="" width="30" height="30" loading="lazy" data-sym="HBR.L" data-ph="H"></span> [Harbour Energy](/aktien-hub/harbour-energy/) | 24,0 % | 7,6 % | +4,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/GB0001367019.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0001367019" data-ph="B"></span> [British Land Company Public Limited Company(the)](/aktien-hub/british-land/) | 22,8 % | 5,1 % | +0,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,4 % | -1,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,4 % | +1,7 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/JD.L.png" alt="" width="30" height="30" loading="lazy" data-sym="JD.L" data-ph="J"></span> [JD Sports Fashion](/aktien-hub/jd-sports-fashion/) | 36,9 % | 1,3 % | -7,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB0009465807.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0009465807" data-ph="W"></span> [Weir](/aktien-hub/weir/) | 27,4 % | 1,7 % | +8,3 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/HBR.L.png" alt="" width="30" height="30" loading="lazy" data-sym="HBR.L" data-ph="H"></span> [Harbour Energy](/aktien-hub/harbour-energy/) | 24,0 % | 7,6 % | +4,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/GAW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="GAW.L" data-ph="G"></span> [Games Workshop](/aktien-hub/games-workshop/) | 22,0 % | 3,5 % | -11,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ALLFG.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ALLFG.AS" data-ph="A"></span> [Allfunds](/aktien-hub/allfunds-group/) | 20,6 % | 1,3 % | +1,4 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/GB00B61TVQ02.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B61TVQ02" data-ph="I"></span> [Inchcape](/aktien-hub/inchcape/) | 19,1 % | 3,7 % | +4,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/GB0007973794.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0007973794" data-ph="S"></span> [Serco](/aktien-hub/serco-group/) | 18,4 % | 1,4 % | +8,3 % |
 
 
 \* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
@@ -48,59 +48,59 @@ Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt 
 
 <div class="mehr"><a class="mk" href="/aktien-hub/j-sainsbury/" title="Kennzahlen und Charts zu J Sainsbury"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/j-sainsbury/" title="Dividendenhistorie von J Sainsbury"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 2. NatWest
-
-NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Jahr für Jahr hob NatWest die Dividende zuletzt im Schnitt um 38,2 % an.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 3. Standard Chartered
+### 2. Standard Chartered
 
 Standard Chartered ist eine britische Bank mit Schwerpunkt auf Asien, Afrika und Nahost. Das Geschäft umfasst Firmenkunden, Handel und Privatkunden. Jahr für Jahr hob Standard Chartered die Dividende zuletzt im Schnitt um 38,2 % an. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 47,7 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/standard-chartered/" title="Kennzahlen und Charts zu Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/standard-chartered/" title="Dividendenhistorie von Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 4. Fresnillo
+### 3. Fresnillo
 
 Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 37,8 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/fresnillo/" title="Kennzahlen und Charts zu Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fresnillo/" title="Dividendenhistorie von Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 5. JD Sports Fashion
+### 4. JD Sports Fashion
 
-JD Sports Fashion verkauft Sportschuhe und Sportmode über Läden und Online-Shops in Europa und den USA. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 28,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,1 % und der Gewinn wuchs um 3,4 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 10,5 % über und der Gewinn 11,0 % unter dem Vorjahr.
+JD Sports Fashion verkauft Sportschuhe und Sportmode über Läden und Online-Shops in Europa und den USA. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,9 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,1 % und der Gewinn wuchs um 3,4 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 10,5 % über und der Gewinn 11,0 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/jd-sports-fashion/" title="Kennzahlen und Charts zu JD Sports Fashion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/jd-sports-fashion/" title="Dividendenhistorie von JD Sports Fashion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 6. Whitbread
+### 5. Weir
 
-Whitbread (Großbritannien) gehört zur Branche Hotels und Freizeit. Beim Dividendenwachstum liegt Whitbread mit 28,5 % pro Jahr (Fünfjahresschnitt) vorn. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 0,1 % und beim Gewinn ein Minus von 16,1 %.
+Weir stellt Pumpen und Mahlanlagen für Bergbau und Öl- und Gasindustrie her. Kunden sind Bergbaukonzerne und Förderunternehmen. Jahr für Jahr hob Weir die Dividende zuletzt im Schnitt um 27,4 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,5 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,4 % über und der Gewinn 20,9 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 25,1, Rendite 1,7 %, Börsenwert 7,4 Mrd. €.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/whitbread/" title="Kennzahlen und Charts zu Whitbread"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/whitbread/" title="Dividendenhistorie von Whitbread"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/weir/" title="Kennzahlen und Charts zu Weir"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/weir/" title="Dividendenhistorie von Weir"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 7. BT
-
-BT (Großbritannien) gehört zur Branche Telekommunikation. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 27,2 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 1,6 % und der Gewinn schrumpfte um 6,1 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 3,5 % unter und der Gewinn 2,2 % über dem Vorjahr.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/bt-group/" title="Kennzahlen und Charts zu BT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/bt-group/" title="Dividendenhistorie von BT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/bt-group-erhaelt-genehmigung-fuer-talktalk-uebernahme/" title="BT Group erhält behördliche Genehmigung für TalkTalk-Übernahme"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
-
-### 8. Antofagasta
-
-Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Jahr für Jahr hob Antofagasta die Dividende zuletzt im Schnitt um 24,7 % an. Antofagasta steigerte im Geschäftsjahr 2025 den Umsatz um 30,3 % und den Gewinn um 60,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % jährlich. Im Aktien-Hub stehen KGV 27,8, Rendite 1,1 %, Börsenwert 34,8 Mrd. €.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/antofagasta/" title="Kennzahlen und Charts zu Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/antofagasta/" title="Dividendenhistorie von Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 9. Harbour Energy
+### 6. Harbour Energy
 
 Harbour Energy ist ein börsennotierter Konzern aus Großbritannien. Jahr für Jahr hob Harbour Energy die Dividende zuletzt im Schnitt um 24,0 % an. Der Umsatz lag im letzten Jahr (2025) 63,9 % über dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 32,8 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/harbour-energy/" title="Kennzahlen und Charts zu Harbour Energy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
-### 10. British Land Company Public Limited Company(the)
+### 7. Games Workshop
 
-British Land ist ein britischer Immobilienkonzern mit Einzelhandels-, Büro- und Logistikimmobilien. Die Einnahmen stammen aus Mieten. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 22,8 % pro Jahr gestiegen. British Land Company Public Limited Company(the) steigerte im Geschäftsjahr 2026 den Umsatz um 15,2 % und den Gewinn um 34,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,2 % pro Jahr. Im Aktien-Hub stehen KGV 9,9, Rendite 5,1 %, Börsenwert 5,4 Mrd. €.
+Games Workshop (Großbritannien) gehört zur Branche Sport und Freizeit. Jahr für Jahr hob Games Workshop die Dividende zuletzt im Schnitt um 22,0 % an. Der Umsatz lag im letzten Jahr (2025) 17,5 % über dem Vorjahr.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/british-land/" title="Kennzahlen und Charts zu British Land Company Public Limited Company(the)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/british-land/" title="Dividendenhistorie von British Land Company Public Limited Company(the)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/games-workshop/" title="Kennzahlen und Charts zu Games Workshop"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/games-workshop/" title="Dividendenhistorie von Games Workshop"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 8. Allfunds
+
+Allfunds betreibt eine digitale Plattform, über die Fondsgesellschaften und Vermögensverwalter in Europa Investmentfonds vertreiben und verwalten. Die Erlöse stammen aus Gebühren pro Transaktion und pro verwaltetem Vermögen. Jahr für Jahr hob Allfunds die Dividende zuletzt im Schnitt um 20,6 % an. Im Aktien-Hub stehen Rendite 1,3 %, Börsenwert 6,1 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/allfunds-group/" title="Kennzahlen und Charts zu Allfunds"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/allfunds-group/" title="Dividendenhistorie von Allfunds"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 9. Inchcape
+
+Inchcape ist ein britischer Automobilhändler und Dienstleister, der Fahrzeugmarken in mehreren Ländern vertreibt und wartet. Jahr für Jahr hob Inchcape die Dividende zuletzt im Schnitt um 19,1 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,8 % und beim Gewinn ein Minus von 35,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,9 % pro Jahr. Zur Bewertung: KGV 10,0, Rendite 3,7 %, Börsenwert 3,3 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/inchcape/" title="Kennzahlen und Charts zu Inchcape"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/inchcape/" title="Dividendenhistorie von Inchcape"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 10. Serco
+
+Serco ist ein britischer Dienstleister für öffentliche Verwaltung, Verkehr und Verteidigung. Die Erlöse stammen aus langfristigen Verträgen mit Regierungen. Beim Dividendenwachstum liegt Serco mit 18,4 % pro Jahr (Fünfjahresschnitt) vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,7 % und der Gewinn wuchs um 1,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 1,9 % über dem Vorjahr. Zur Bewertung: KGV 21,3, Rendite 1,4 %, Börsenwert 3,7 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/serco-group/" title="Kennzahlen und Charts zu Serco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/serco-group/" title="Dividendenhistorie von Serco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

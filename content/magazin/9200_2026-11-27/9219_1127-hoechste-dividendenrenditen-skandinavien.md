@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Skandinavien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Skandinavien: Die Top 10 aus Schweden, Norwegen, Dänemark und Finnland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/city-skyline-with-historic-buildings-a
 image_artist_url: https://unsplash.com/@mai_sthlm?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Schweden, Norwegen, Dänemark und Finnland mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -56,25 +56,25 @@ Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der
 
 ### 3. Handelsbanken
 
-Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,4 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 8,8 % und die Dividende wuchs um 15,5 % jährlich.
+Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,4 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 8,8 % und die Dividende wuchs um 36,9 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/handelsbanken/" title="Kennzahlen und Charts zu Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/handelsbanken/" title="Dividendenhistorie von Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Swedbank
 
-Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Mit 7,3 % Rendite gehört Swedbank zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % und die Dividende wuchs um 15,5 % pro Jahr.
+Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Mit 7,3 % Rendite gehört Swedbank zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % und die Dividende wuchs um 38,4 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/swedbank/" title="Kennzahlen und Charts zu Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swedbank/" title="Dividendenhistorie von Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. UPM-Kymmene
 
-UPM-Kymmene ist ein finnischer Konzern für Zellstoff, Papier, Etiketten und Biokraftstoffe. Mit 7,2 % Rendite gehört UPM-Kymmene zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 76 %. Im Geschäftsjahr 2025 sank der Umsatz um 6,6 %, der Gewinn stieg um 10,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,4 %, der Gewinn schrumpfte um 3,0 % und die Dividende wuchs um 2,9 % pro Jahr.
+UPM-Kymmene ist ein finnischer Konzern für Zellstoff, Papier, Etiketten und Biokraftstoffe. Mit 7,2 % Rendite gehört UPM-Kymmene zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 76 %. Im Geschäftsjahr 2025 sank der Umsatz um 6,6 %, der Gewinn stieg um 10,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,4 %, der Gewinn schrumpfte um 3,0 % und die Dividende wuchs um 4,9 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/upm-kymmene/" title="Kennzahlen und Charts zu UPM-Kymmene"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/upm-kymmene/" title="Dividendenhistorie von UPM-Kymmene"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Telenor
 
-Telenor ist ein norwegischer Telekomkonzern mit Mobilfunk in Skandinavien und Asien. Mit 7,0 % Rendite gehört Telenor zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 66 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 8,0 %, der Gewinn schrumpfte um 16,5 % und die Dividende schrumpfte um 2,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 1,4 %, der Gewinn sank um 61,6 %.
+Telenor ist ein norwegischer Telekomkonzern mit Mobilfunk in Skandinavien und Asien. Mit 7,0 % Rendite gehört Telenor zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 66 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 8,0 %, der Gewinn schrumpfte um 16,5 % und die Dividende wuchs um 1,5 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 1,4 %, der Gewinn sank um 61,6 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/telenor/" title="Kennzahlen und Charts zu Telenor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/telenor/" title="Dividendenhistorie von Telenor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ Elisa ist ein finnischer Telekomkonzern mit Mobilfunk, Festnetz und digitalen Di
 
 ### 8. Tele2
 
-Tele2 ist ein schwedischer Mobilfunkanbieter in Nordeuropa und dem Baltikum. Anleger erhalten aktuell 6,3 % Dividendenrendite; der freie Cashflow reicht für 51 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,4 %, der Gewinn schrumpfte um 9,1 % und die Dividende wuchs um 3,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,0 % und beim Gewinn ein Plus von 18,5 %.
+Tele2 ist ein schwedischer Mobilfunkanbieter in Nordeuropa und dem Baltikum. Anleger erhalten aktuell 6,3 % Dividendenrendite; der freie Cashflow reicht für 51 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,4 %, der Gewinn schrumpfte um 9,1 % und die Dividende wuchs um 23,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,0 % und beim Gewinn ein Plus von 18,5 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/tele2/" title="Kennzahlen und Charts zu Tele2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tele2/" title="Dividendenhistorie von Tele2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

@@ -1,8 +1,8 @@
 ---
 title: "Günstige Dividendenaktien Großbritannien: Niedriges KGV und solide Rendite"
 description: "Günstige Dividendenaktien Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/grayscale-photography-of-london-exchan
 image_artist_url: https://unsplash.com/@4themorningshoot?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus Großbritannien mit dem niedrigsten KGV bei solider Rendite.
 
@@ -44,13 +44,13 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 ### 1. Shaftesbury Capital
 
-Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und Gastronomieflächen im Londoner West End. Die Einnahmen stammen aus Mieten. Das KGV beträgt 8,3, dazu kommen 2,4 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 26,4 % und die Dividende wuchs um 46,4 % pro Jahr. Shaftesbury Capital steigerte im Geschäftsjahr 2025 den Umsatz um 5,2 % und den Gewinn um 34,9 %.
+Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und Gastronomieflächen im Londoner West End. Die Einnahmen stammen aus Mieten. Das KGV beträgt 8,3, dazu kommen 2,4 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 26,4 % pro Jahr. Shaftesbury Capital steigerte im Geschäftsjahr 2025 den Umsatz um 5,2 % und den Gewinn um 34,9 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/shaftesbury-capital/" title="Kennzahlen und Charts zu Shaftesbury Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/shaftesbury-capital/" title="Dividendenhistorie von Shaftesbury Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 2. NatWest
 
-NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Ein KGV von 8,9 und 4,5 % Rendite machen NatWest zu einem der günstigeren Werte. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 38,2 % pro Jahr.
+NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Ein KGV von 8,9 und 4,5 % Rendite machen NatWest zu einem der günstigeren Werte.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -62,13 +62,13 @@ Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten un
 
 ### 4. British Land Company Public Limited Company(the)
 
-British Land ist ein britischer Immobilienkonzern mit Einzelhandels-, Büro- und Logistikimmobilien. Die Einnahmen stammen aus Mieten. Ein KGV von 9,9 und 5,1 % Rendite machen British Land Company Public Limited Company(the) zu einem der günstigeren Werte. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 15,2 % und beim Gewinn ein Plus von 34,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,2 % und die Dividende wuchs um 22,8 % pro Jahr.
+British Land ist ein britischer Immobilienkonzern mit Einzelhandels-, Büro- und Logistikimmobilien. Die Einnahmen stammen aus Mieten. Ein KGV von 9,9 und 5,1 % Rendite machen British Land Company Public Limited Company(the) zu einem der günstigeren Werte. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 15,2 % und beim Gewinn ein Plus von 34,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,2 % und die Dividende schrumpfte um 0,4 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/british-land/" title="Kennzahlen und Charts zu British Land Company Public Limited Company(the)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/british-land/" title="Dividendenhistorie von British Land Company Public Limited Company(the)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. Tritax BIG BOX Reit
 
-Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen, die an Handels- und Logistikunternehmen vermietet werden. Das KGV beträgt 10,0, dazu kommen 5,6 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Gewinn schrumpfte um 4,2 % und die Dividende wuchs um 4,5 % pro Jahr.
+Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen, die an Handels- und Logistikunternehmen vermietet werden. Das KGV beträgt 10,0, dazu kommen 5,6 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Gewinn schrumpfte um 4,2 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/tritax-big-box-reit/" title="Kennzahlen und Charts zu Tritax BIG BOX Reit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tritax-big-box-reit/" title="Dividendenhistorie von Tritax BIG BOX Reit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

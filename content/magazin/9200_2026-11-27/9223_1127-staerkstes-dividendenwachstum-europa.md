@@ -1,8 +1,8 @@
 ---
 title: "Stärkstes Dividendenwachstum Europa: Die Top 10 der letzten fünf Jahre"
 description: "Stärkstes Dividendenwachstum Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/city-buildings-under-white-sky-during-
 image_artist_url: https://unsplash.com/@cmophoto?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus Europa, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.
 
@@ -27,15 +27,15 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 | Firma | Wachstum 5 J. | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/CE.MI.png" alt="" width="30" height="30" loading="lazy" data-sym="CE.MI" data-ph="C"></span> [Credito Emiliano S.p.a. Abbreviabile IN Credembanca E IN Credem](/aktien-hub/credito-emiliano-s-p-a-abbreviabile-in-credembanca-e-in-cred/) | 39,8 % | 3,5 % | +6,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 38,3 % | 7,9 % | -9,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,5 % | +1,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/SWED-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SWED-A.ST" data-ph="S"></span> [Swedbank](/aktien-hub/swedbank/) | 38,4 % | 7,3 % | -1,6 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 38,3 % | 7,9 % | -9,0 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,4 % | -1,2 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,4 % | +1,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/ITX.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="ITX.MC" data-ph="I"></span> [Inditex](/aktien-hub/inditex/) | 36,9 % | 2,8 % | +3,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/ELIS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ELIS.PA" data-ph="E"></span> [Elis](/aktien-hub/elis/) | 36,2 % | 1,8 % | +9,7 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/VER.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="VER.VI" data-ph="V"></span> [Verbund](/aktien-hub/verbund/) | 36,1 % | 4,7 % | -4,1 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/TEN.MI.png" alt="" width="30" height="30" loading="lazy" data-sym="TEN.MI" data-ph="T"></span> [Tenaris](/aktien-hub/tenaris-s-a/) | 35,5 % | 2,1 % | +13,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/URW.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="URW.PA" data-ph="U"></span> [Unibail-Rodamco-Westfield](/aktien-hub/unibail-rodamco-westfield/) | 34,2 % | 4,7 % | +4,3 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/SHB-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SHB-A.ST" data-ph="H"></span> [Handelsbanken](/aktien-hub/handelsbanken/) | 36,9 % | 9,4 % | -1,1 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/TEN.MI.png" alt="" width="30" height="30" loading="lazy" data-sym="TEN.MI" data-ph="T"></span> [Tenaris](/aktien-hub/tenaris-s-a/) | 35,5 % | 2,1 % | +13,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/GBLB.BR.png" alt="" width="30" height="30" loading="lazy" data-sym="GBLB.BR" data-ph="G"></span> [Groupe Bruxelles Lambert](/aktien-hub/groupe-bruxelles-lambert/) | 34,8 % | 5,9 % | +5,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/SDZ.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SDZ.SW" data-ph="S"></span> [Sandoz](/aktien-hub/sandoz-group/) | 33,7 % | 0,8 % | +2,4 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/TE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TE.PA" data-ph="T"></span> [Technip Energies](/aktien-hub/technip-energies-n-v/) | 32,5 % | 2,7 % | +9,3 % |
 
 
 \* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 30.12.2026.
@@ -48,17 +48,17 @@ Credem ist eine italienische Regionalbank in der Emilia-Romagna mit Privat- und 
 
 <div class="mehr"><a class="mk" href="/aktien-hub/credito-emiliano-s-p-a-abbreviabile-in-credembanca-e-in-cred/" title="Kennzahlen und Charts zu Credito Emiliano S.p.a. Abbreviabile IN Credembanca E IN Credem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/credito-emiliano-s-p-a-abbreviabile-in-credembanca-e-in-cred/" title="Dividendenhistorie von Credito Emiliano S.p.a. Abbreviabile IN Credembanca E IN Credem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 2. J Sainsbury
+### 2. Swedbank
+
+Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,4 % pro Jahr gestiegen. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % pro Jahr. Im Aktien-Hub stehen KGV 14,0, Rendite 7,3 %, Börsenwert 40,8 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/swedbank/" title="Kennzahlen und Charts zu Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swedbank/" title="Dividendenhistorie von Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 3. J Sainsbury
 
 Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt zudem Argos. Jahr für Jahr hob J Sainsbury die Dividende zuletzt im Schnitt um 38,3 % an. J Sainsbury steigerte im Geschäftsjahr 2026 den Umsatz um 2,7 % und den Gewinn um 55,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,0 % pro Jahr. Zur Bewertung: KGV 18,2, Rendite 7,9 %, Börsenwert 8,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/j-sainsbury/" title="Kennzahlen und Charts zu J Sainsbury"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/j-sainsbury/" title="Dividendenhistorie von J Sainsbury"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 3. NatWest
-
-NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Jahr für Jahr hob NatWest die Dividende zuletzt im Schnitt um 38,2 % an. Im Aktien-Hub stehen KGV 8,9, Rendite 4,5 %, Börsenwert 62,5 Mrd. €.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Standard Chartered
 
@@ -72,35 +72,35 @@ Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Jahr für Ja
 
 <div class="mehr"><a class="mk" href="/aktien-hub/fresnillo/" title="Kennzahlen und Charts zu Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fresnillo/" title="Dividendenhistorie von Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 6. Inditex
+### 6. Handelsbanken
 
-Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Beim Dividendenwachstum liegt Inditex mit 36,9 % pro Jahr (Fünfjahresschnitt) vorn. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,2 %, der Gewinn stieg um 6,0 %. Zur Bewertung: KGV 30,0, Rendite 2,8 %, Börsenwert 186,5 Mrd. €.
+Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Beim Dividendenwachstum liegt Handelsbanken mit 36,9 % pro Jahr (Fünfjahresschnitt) vorn. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 8,8 % pro Jahr. Zur Bewertung: KGV 13,4, Rendite 9,4 %, Börsenwert 28,2 Mrd. €.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/inditex/" title="Kennzahlen und Charts zu Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/inditex/" title="Dividendenhistorie von Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/handelsbanken/" title="Kennzahlen und Charts zu Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/handelsbanken/" title="Dividendenhistorie von Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 7. Elis
-
-Elis vermietet und wäscht Arbeitskleidung, Tischwäsche und Hygieneprodukte für Firmen in Europa und Lateinamerika. Jahr für Jahr hob Elis die Dividende zuletzt im Schnitt um 36,2 % an. Im Geschäftsjahr 2025 stieg der Umsatz um 4,9 %, der Gewinn stieg um 8,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,3 % pro Jahr.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/elis/" title="Kennzahlen und Charts zu Elis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/elis/" title="Dividendenhistorie von Elis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 8. Verbund
-
-Verbund (Österreich) gehört zur Branche Stromversorger. Jahr für Jahr hob Verbund die Dividende zuletzt im Schnitt um 36,1 % an. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 18,4 % und der Gewinn wuchs um 18,7 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,8 % unter und der Gewinn 20,6 % unter dem Vorjahr. Zur Bewertung: KGV 15,7, Rendite 4,7 %, Börsenwert 23,4 Mrd. €.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/verbund/" title="Kennzahlen und Charts zu Verbund"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/verbund/" title="Dividendenhistorie von Verbund"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 9. Tenaris
+### 7. Tenaris
 
 Tenaris (Luxemburg) gehört zur Branche Ölservice und Offshore. Jahr für Jahr hob Tenaris die Dividende zuletzt im Schnitt um 35,5 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,4 % und der Gewinn wuchs um 22,4 % pro Jahr. Das letzte Jahr (2024) brachte beim Umsatz ein Minus von 15,8 % und beim Gewinn ein Minus von 48,0 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/tenaris-s-a/" title="Kennzahlen und Charts zu Tenaris"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tenaris-s-a/" title="Dividendenhistorie von Tenaris"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 10. Unibail-Rodamco-Westfield
+### 8. Groupe Bruxelles Lambert
 
-Unibail-Rodamco-Westfield ist ein börsennotierter Konzern aus Frankreich. Jahr für Jahr hob Unibail-Rodamco-Westfield die Dividende zuletzt im Schnitt um 34,2 % an. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 6,1 % unter dem Vorjahr. Zur Bewertung: KGV 10,9, Rendite 4,7 %, Börsenwert 13,8 Mrd. €.
+Groupe Bruxelles Lambert (Belgien) gehört zur Branche Beteiligungsgesellschaften. Beim Dividendenwachstum liegt Groupe Bruxelles Lambert mit 34,8 % pro Jahr (Fünfjahresschnitt) vorn. Im Geschäftsjahr 2024 lag der Umsatz 1,0 % über und der Gewinn 92,3 % unter dem Vorjahr. Zur Bewertung: KGV 88,5, Rendite 5,9 %, Börsenwert 11,7 Mrd. €.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/unibail-rodamco-westfield/" title="Kennzahlen und Charts zu Unibail-Rodamco-Westfield"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/unibail-rodamco-westfield/" title="Dividendenhistorie von Unibail-Rodamco-Westfield"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/groupe-bruxelles-lambert/" title="Kennzahlen und Charts zu Groupe Bruxelles Lambert"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/groupe-bruxelles-lambert/" title="Dividendenhistorie von Groupe Bruxelles Lambert"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 9. Sandoz
+
+Sandoz (Schweiz) gehört zur Branche Pharma. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 33,7 % pro Jahr gestiegen. Der Umsatz lag im letzten Jahr (2025) 7,0 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,2 % und der Gewinn wuchs um 14,6 % pro Jahr.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/sandoz-group/" title="Kennzahlen und Charts zu Sandoz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sandoz-group/" title="Dividendenhistorie von Sandoz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 10. Technip Energies
+
+Technip Energies (Niederlande) gehört zur Branche Ölservice und Offshore. Beim Dividendenwachstum liegt Technip Energies mit 32,5 % pro Jahr (Fünfjahresschnitt) vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,6 % und der Gewinn wuchs um 12,0 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,2 % und beim Gewinn ein Minus von 6,9 %. Die Hub-Kennzahlen: KGV 17,9, Rendite 2,7 %, Börsenwert 6,5 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/technip-energies-n-v/" title="Kennzahlen und Charts zu Technip Energies"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/technip-energies-n-v/" title="Dividendenhistorie von Technip Energies"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

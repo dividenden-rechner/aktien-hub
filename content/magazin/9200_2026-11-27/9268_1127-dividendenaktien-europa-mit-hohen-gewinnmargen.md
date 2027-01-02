@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaktien Europa mit hohen Gewinnmargen: Die Top 10"
 description: "Dividendenaktien Europa mit hohen Gewinnmargen: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/red-and-white-tower-in-the-city-during
 image_artist_url: https://unsplash.com/@notethanun?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Gewinnmargen schaffen Spielraum für Dividenden. Diese Liste zeigt die profitabelsten Dividendenaktien aus Europa.
 
@@ -74,7 +74,7 @@ Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben M
 
 ### 6. Gaztransport ET Technigaz
 
-Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Die Nettomarge liegt bei 51,5 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 25,2 % und beim Gewinn ein Plus von 18,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,2 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Die Hub-Kennzahlen: KGV 18,8, Rendite 3,7 %, Börsenwert 7,8 Mrd. €.
+Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Die Nettomarge liegt bei 51,5 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 25,2 % und beim Gewinn ein Plus von 18,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,2 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 5,8 % jährlich. Die Hub-Kennzahlen: KGV 18,8, Rendite 3,7 %, Börsenwert 7,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/gaztransport-et-technigaz/" title="Kennzahlen und Charts zu Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/gaztransport-et-technigaz/" title="Dividendenhistorie von Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,13 +86,13 @@ Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Imm
 
 ### 8. Unibail-Rodamco-Westfield
 
-Unibail-Rodamco-Westfield ist ein börsennotierter Konzern aus Frankreich. Von jedem Euro Umsatz bleiben 41,5 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,9 % und die Dividende wuchs um 34,2 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,1 %. Die Hub-Kennzahlen: KGV 10,9, Rendite 4,7 %, Börsenwert 13,8 Mrd. €.
+Unibail-Rodamco-Westfield ist ein börsennotierter Konzern aus Frankreich. Von jedem Euro Umsatz bleiben 41,5 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,1 %. Die Hub-Kennzahlen: KGV 10,9, Rendite 4,7 %, Börsenwert 13,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/unibail-rodamco-westfield/" title="Kennzahlen und Charts zu Unibail-Rodamco-Westfield"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/unibail-rodamco-westfield/" title="Dividendenhistorie von Unibail-Rodamco-Westfield"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Land Securities
 
-Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros, Einkaufszentren und Wohnungen, vor allem in London. Mit 38,5 % Nettomarge arbeitet Land Securities sehr profitabel. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,0 % und die Dividende wuchs um 19,1 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 5,9 % über und der Gewinn 13,4 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 15,9, Rendite 5,7 %, Börsenwert 6,5 Mrd. €.
+Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros, Einkaufszentren und Wohnungen, vor allem in London. Mit 38,5 % Nettomarge arbeitet Land Securities sehr profitabel. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,0 % und die Dividende wuchs um 2,2 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 5,9 % über und der Gewinn 13,4 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 15,9, Rendite 5,7 %, Börsenwert 6,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/land-securities-group/" title="Kennzahlen und Charts zu Land Securities"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/land-securities-group/" title="Dividendenhistorie von Land Securities"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

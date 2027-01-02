@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler Frankreich: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-view-of-the-city-of-paris-from-the-t
 image_artist_url: https://unsplash.com/@stevenclc?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus Frankreich, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -86,7 +86,7 @@ Crédit Agricole ist die größte französische Bankengruppe mit genossenschaftl
 
 ### 8. Engie
 
-Engie ist ein französischer Energieversorger mit Gas, Strom, erneuerbaren Energien und Energiedienstleistungen. Engie schüttete zuletzt etwa 3,5 Mrd. US-Dollar an Dividenden aus. Im Geschäftsjahr 2025 sank der Umsatz um 2,5 %, der Gewinn sank um 6,8 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,2 % und die Dividende wuchs um 20,6 % pro Jahr. Zur Bewertung: KGV 17,4, Rendite 5,1 %, Börsenwert 64,5 Mrd. €.
+Engie ist ein französischer Energieversorger mit Gas, Strom, erneuerbaren Energien und Energiedienstleistungen. Engie schüttete zuletzt etwa 3,5 Mrd. US-Dollar an Dividenden aus. Im Geschäftsjahr 2025 sank der Umsatz um 2,5 %, der Gewinn sank um 6,8 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,2 % pro Jahr. Zur Bewertung: KGV 17,4, Rendite 5,1 %, Börsenwert 64,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/engie/" title="Kennzahlen und Charts zu Engie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/engie/" title="Dividendenhistorie von Engie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Großbritannien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/white-and-brown-concrete-wall-7XcGC0S_
 image_artist_url: https://unsplash.com/@londonprayer?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Großbritannien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -50,7 +50,7 @@ Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großb
 
 ### 2. Greencoat UK Wind
 
-Greencoat UK Wind besitzt Anteile an Offshore-Windparks in Großbritannien. Die Einnahmen stammen aus dem Stromverkauf und Förderzahlungen. Anleger erhalten aktuell 8,5 % Dividendenrendite. Im Fünfjahresschnitt gilt: die Dividende wuchs um 7,8 % jährlich.
+Greencoat UK Wind besitzt Anteile an Offshore-Windparks in Großbritannien. Die Einnahmen stammen aus dem Stromverkauf und Förderzahlungen. Anleger erhalten aktuell 8,5 % Dividendenrendite. Im Fünfjahresschnitt gilt: die Dividende wuchs um 9,4 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/greencoat-uk-wind/" title="Kennzahlen und Charts zu Greencoat UK Wind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/greencoat-uk-wind/" title="Dividendenhistorie von Greencoat UK Wind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,7 +68,7 @@ Harbour Energy ist ein börsennotierter Konzern aus Großbritannien. Mit 7,6 % R
 
 ### 5. Legal & General
 
-Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 6,9 % Rendite gehört Legal & General zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 28 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
+Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 6,9 % Rendite gehört Legal & General zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 28 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/legal-und-general/" title="Kennzahlen und Charts zu Legal & General"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/legal-und-general/" title="Dividendenhistorie von Legal & General"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/legal-and-general-schliesst-rueckkaufangebot-fuer-anleihen-ab/" title="Legal and General schließt Rückkaufangebot über 264,8 Millionen GBP ab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -80,7 +80,7 @@ Phoenix Group, früher Standard Life, verwaltet Rentenpolicen und Lebensversiche
 
 ### 7. M&G
 
-M&G ist ein britischer Vermögensverwalter und Versicherer, der aus der Prudential abgespalten wurde. Die Dividendenrendite beträgt 6,2 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 23,3 % und die Dividende schrumpfte um 1,2 % pro Jahr.
+M&G ist ein britischer Vermögensverwalter und Versicherer, der aus der Prudential abgespalten wurde. Die Dividendenrendite beträgt 6,2 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 23,3 % und die Dividende wuchs um 1,5 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/m-und-g/" title="Kennzahlen und Charts zu M&G"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/m-und-g/" title="Dividendenhistorie von M&G"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,7 +92,7 @@ Aberdeen Group ist ein britischer Vermögensverwalter mit Fonds für institution
 
 ### 9. Tritax BIG BOX Reit
 
-Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen, die an Handels- und Logistikunternehmen vermietet werden. Anleger erhalten aktuell 5,6 % Dividendenrendite. Im Fünfjahresschnitt gilt: der Gewinn schrumpfte um 4,2 % und die Dividende wuchs um 4,5 % jährlich.
+Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen, die an Handels- und Logistikunternehmen vermietet werden. Anleger erhalten aktuell 5,6 % Dividendenrendite. Im Fünfjahresschnitt gilt: der Gewinn schrumpfte um 4,2 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/tritax-big-box-reit/" title="Kennzahlen und Charts zu Tritax BIG BOX Reit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tritax-big-box-reit/" title="Dividendenhistorie von Tritax BIG BOX Reit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

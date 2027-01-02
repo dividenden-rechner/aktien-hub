@@ -1,8 +1,8 @@
 ---
 title: "Monatszahler: Dividendenaktien, die jeden Monat zahlen"
 description: "Monatszahler: Die Top 7 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-calendar-with-red-push-buttons-pinne
 image_artist_url: https://unsplash.com/@towfiqu999999?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Monatliche Dividenden helfen beim Planen. Diese Liste zeigt Aktien aus den USA, die in jedem Monat zahlen.
 
@@ -59,13 +59,13 @@ UDR besitzt Mehrfamilienhäuser in den USA, vor allem an den Küsten und in Gro�
 
 ### 4. Agree Realty
 
-Agree Realty besitzt Einzelhandelsimmobilien, die an Händler wie Walmart, Home Depot und Tractor Supply vermietet sind, und zahlt die Dividende monatlich. Agree Realty zahlt in jedem Monat des Jahres eine Dividende. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,4 % und beim Gewinn ein Plus von 8,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 23,6 %, der Gewinn wuchs um 17,5 % und die Dividende wuchs um 13,4 % pro Jahr. Im Aktien-Hub stehen KGV 38,1, Rendite 4,4 %, Börsenwert 7,8 Mrd. €.
+Agree Realty besitzt Einzelhandelsimmobilien, die an Händler wie Walmart, Home Depot und Tractor Supply vermietet sind, und zahlt die Dividende monatlich. Agree Realty zahlt in jedem Monat des Jahres eine Dividende. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,4 % und beim Gewinn ein Plus von 8,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 23,6 %, der Gewinn wuchs um 17,5 % und die Dividende wuchs um 6,4 % pro Jahr. Im Aktien-Hub stehen KGV 38,1, Rendite 4,4 %, Börsenwert 7,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/agree-realty/" title="Kennzahlen und Charts zu Agree Realty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/agree-realty/" title="Dividendenhistorie von Agree Realty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/agree-realty-fuehrt-ltip-einheiten-ein/" title="Agree Realty führt neue Mitarbeiterbeteiligung mit LTIP-Einheiten ein"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 5. Phillips Edison &
 
-Phillips Edison & ist ein börsennotierter Konzern aus den USA. Zwölf Zahlungen im Jahr machen Phillips Edison & zum Monatszahler. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,8 % und die Dividende wuchs um 16,3 % pro Jahr. Phillips Edison & steigerte im Geschäftsjahr 2025 den Umsatz um 9,9 % und den Gewinn um 77,6 %. Im Aktien-Hub stehen KGV 27,5, Rendite 3,5 %, Börsenwert 5,2 Mrd. €.
+Phillips Edison & ist ein börsennotierter Konzern aus den USA. Zwölf Zahlungen im Jahr machen Phillips Edison & zum Monatszahler. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,8 % pro Jahr. Phillips Edison & steigerte im Geschäftsjahr 2025 den Umsatz um 9,9 % und den Gewinn um 77,6 %. Im Aktien-Hub stehen KGV 27,5, Rendite 3,5 %, Börsenwert 5,2 Mrd. €.
 
 ### 6. Main Street Capital
 
@@ -75,7 +75,7 @@ Main Street Capital ist ein US-Finanzierer, der Kredite und Beteiligungen an kle
 
 ### 7. Apple Hospitality Reit
 
-Apple Hospitality Reit ist ein börsennotierter Konzern aus den USA. Die Dividende kommt monatlich auf das Konto. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 18,6 % und die Dividende wuchs um 36,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,3 %, der Gewinn sank um 18,1 %.
+Apple Hospitality Reit ist ein börsennotierter Konzern aus den USA. Die Dividende kommt monatlich auf das Konto. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 18,6 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,3 %, der Gewinn sank um 18,1 %.
 
 ## Häufige Fragen
 

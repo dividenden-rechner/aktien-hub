@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler Deutschland: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Januar 2027."
-date: 2027-01-01 09:00
-updated: 2027-01-01
+date: 2027-01-02 09:00
+updated: 2027-01-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_Ind
 image_artist_url: 
 ---
 
-Stand: 01.01.2027.
+Stand: 02.01.2027.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus Deutschland, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
