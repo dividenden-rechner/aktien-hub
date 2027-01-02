@@ -28,7 +28,7 @@ concurrency:
 jobs:
   eia:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,11 +40,20 @@ jobs:
         env:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: python3 tools/eia_daten.py
-      - name: Europa-Reihen holen (Gasspeicher, Strom)
+      - name: Ölpreis Brent (Terminkurs)
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+        run: python3 tools/fmp_rohstoffe.py
+      - name: Europa-Reihen holen (Gasspeicher, Strom, Spritpreise)
+        continue-on-error: true      # ein hängender Dienst darf die übrigen Daten nicht mitreißen
+        timeout-minutes: 10
         env:
           AGSI_API_KEY: ${{ secrets.AGSI_API_KEY }}
         run: python3 tools/eu_daten.py
       - name: Neue EIA-Meldungen schreiben
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -54,7 +63,7 @@ jobs:
           VORSCHAU: ${{ github.event.inputs.vorschau || 'nein' }}
           MAX_TAGE: ${{ github.event.inputs.max_tage || '4' }}
           EIA_FEED_HEIZOEL: ${{ vars.EIA_FEED_HEIZOEL }}
-        timeout-minutes: 30
+        timeout-minutes: 12
         run: |
           if [ "${{ github.event.inputs.fotos_nachholen }}" = "ja" ]; then python3 tools/eia_news.py --fotos-nachholen; fi
           python3 tools/eia_news.py --max "${{ github.event.inputs.max || '6' }}"

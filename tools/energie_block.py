@@ -10,9 +10,9 @@ N_SPARK = {"daily": 90, "weekly": 52, "monthly": 24, "semiannual": 10}
 # Kuerzel-Klassen: (Kuerzel, Reihen, Satz ueber dem Block)
 KLASSEN = [
     ({"XOM", "CVX", "COP", "SHEL", "SHEL.L", "BP", "BP.L", "TTE", "TTE.PA", "ENI.MI", "EQNR.OL", "OXY", "EOG", "REP.MC", "OMV.VI"},
-     ["brent", "wti", "rohoel-lager", "benzin"], "Marktdaten zum Umfeld von Öl- und Gaskonzernen."),
-    ({"PSX", "VLO", "MPC"}, ["brent", "benzin", "diesel", "raffinerie-auslastung"], "Marktdaten zum Umfeld von Raffinerien."),
-    ({"HAL"}, ["wti", "brent", "rohoel-produktion"], "Marktdaten zum Umfeld von Ölfeld-Dienstleistern."),
+     ["brent-termin", "wti", "rohoel-lager", "benzin"], "Marktdaten zum Umfeld von Öl- und Gaskonzernen."),
+    ({"PSX", "VLO", "MPC"}, ["brent-termin", "benzin", "diesel", "raffinerie-auslastung"], "Marktdaten zum Umfeld von Raffinerien."),
+    ({"HAL"}, ["wti", "brent-termin", "rohoel-produktion"], "Marktdaten zum Umfeld von Ölfeld-Dienstleistern."),
     ({"KMI", "WMB", "OKE", "ATO", "NJR", "NFG"}, ["henry-hub", "erdgas-speicher", "rohoel-produktion"], "Marktdaten zum Umfeld von Gasversorgern und Pipelines."),
     ({"RWE.DE", "EOAN.DE"}, ["strom-de", "gasspeicher-de", "wind-de", "solar-de"], "Marktdaten zum deutschen Strom- und Gasmarkt."),
     ({"ENEL.MI"}, ["strom-it", "gasspeicher-eu", "strom-de"], "Marktdaten zum europäischen Strom- und Gasmarkt."),

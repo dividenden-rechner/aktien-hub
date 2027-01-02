@@ -1,63 +1,66 @@
 {
- "stand": "2026-12-28 22:45 UTC",
+ "stand": "2027-01-02 09:05 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
- "fehler": [],
+ "fehler": [
+  "strom-es",
+  "strom-se"
+ ],
  "reihen": {
   "rohoel-lager": {
    "name": "Rohöllager USA (ohne strategische Reserve)",
    "einheit": "Mio. Barrel",
    "frequenz": "weekly",
-   "stand": "2026-12-18",
-   "letzter": 423.3,
-   "vorher": 422.5
+   "stand": "2026-12-25",
+   "letzter": 428.3,
+   "vorher": 423.3
   },
   "rohoel-produktion": {
    "name": "Rohölproduktion USA",
    "einheit": "Mio. Barrel pro Tag",
    "frequenz": "weekly",
-   "stand": "2026-12-18",
-   "letzter": 14.19,
-   "vorher": 14.2
+   "stand": "2026-12-25",
+   "letzter": 14.16,
+   "vorher": 14.19
   },
   "raffinerie-auslastung": {
    "name": "Raffinerieauslastung USA",
    "einheit": "Prozent",
    "frequenz": "weekly",
-   "stand": "2026-12-18",
-   "letzter": 98.2,
-   "vorher": 96.9
+   "stand": "2026-12-25",
+   "letzter": 97.3,
+   "vorher": 98.2
   },
   "wti": {
    "name": "Ölpreis WTI",
    "einheit": "US-Dollar je Barrel",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 86.64,
-   "vorher": 84.47
+   "stand": "2026-12-29",
+   "letzter": 80.9,
+   "vorher": 82.42
   },
   "brent": {
    "name": "Ölpreis Brent",
    "einheit": "US-Dollar je Barrel",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 93.05,
-   "vorher": 92.01
+   "stand": "2026-12-29",
+   "letzter": 88.09,
+   "vorher": 90.11
   },
   "erdgas-speicher": {
    "name": "Erdgasspeicher USA (Lower 48)",
    "einheit": "Mrd. Kubikfuß",
    "frequenz": "weekly",
-   "stand": "2026-12-18",
-   "letzter": 3655,
-   "vorher": 3756
+   "stand": "2026-12-25",
+   "letzter": 3576,
+   "vorher": 3655
   },
   "henry-hub": {
    "name": "Erdgaspreis Henry Hub",
    "einheit": "US-Dollar je Mio. BTU",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 2.7,
-   "vorher": 2.99
+   "stand": "2026-12-29",
+   "letzter": 2.62,
+   "vorher": 2.7
   },
   "strompreis": {
    "name": "Strompreis USA (Endkunden, alle Sektoren)",
@@ -79,25 +82,25 @@
    "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
    "einheit": "Prozent",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 4.8,
-   "vorher": 3.9
+   "stand": "2026-12-31",
+   "letzter": 6.0,
+   "vorher": 6.6
   },
   "benzin": {
    "name": "Benzinpreis USA (Normalbenzin, Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-12-21",
-   "letzter": 3.324,
-   "vorher": 3.393
+   "stand": "2026-12-28",
+   "letzter": 3.318,
+   "vorher": 3.324
   },
   "diesel": {
    "name": "Dieselpreis USA (Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-12-21",
-   "letzter": 4.786,
-   "vorher": 5.015
+   "stand": "2026-12-28",
+   "letzter": 4.708,
+   "vorher": 4.786
   },
   "prognose-brent": {
    "name": "Prognose Ölpreis Brent (EIA-Monatsprognose STEO)",
@@ -119,97 +122,97 @@
    "name": "Gasspeicher EU: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 54.8,
-   "vorher": 54.8
+   "stand": "2026-12-31",
+   "letzter": 54.4,
+   "vorher": 54.4
   },
   "gasspeicher-fr": {
    "name": "Gasspeicher Frankreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 50.4,
-   "vorher": 50.5
+   "stand": "2026-12-31",
+   "letzter": 50.1,
+   "vorher": 50.1
   },
   "gasspeicher-it": {
    "name": "Gasspeicher Italien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 69.8,
-   "vorher": 70.2
+   "stand": "2026-12-31",
+   "letzter": 68.1,
+   "vorher": 68.4
   },
   "gasspeicher-es": {
    "name": "Gasspeicher Spanien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 67.9,
-   "vorher": 68.1
+   "stand": "2026-12-31",
+   "letzter": 67.3,
+   "vorher": 67.5
   },
   "gasspeicher-nl": {
    "name": "Gasspeicher Niederlande: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 45.5,
-   "vorher": 45.7
+   "stand": "2026-12-31",
+   "letzter": 44.4,
+   "vorher": 44.7
   },
   "gasspeicher-at": {
    "name": "Gasspeicher Österreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 53.4,
-   "vorher": 53.0
+   "stand": "2026-12-31",
+   "letzter": 54.0,
+   "vorher": 53.8
   },
   "gasspeicher-pl": {
    "name": "Gasspeicher Polen: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 81.2,
-   "vorher": 81.2
+   "stand": "2026-12-31",
+   "letzter": 81.0,
+   "vorher": 81.0
   },
   "gasspeicher-be": {
    "name": "Gasspeicher Belgien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 62.3,
-   "vorher": 61.8
+   "stand": "2026-12-31",
+   "letzter": 63.0,
+   "vorher": 63.0
   },
   "gasspeicher-dk": {
    "name": "Gasspeicher Dänemark: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 73.8,
-   "vorher": 73.9
+   "stand": "2026-12-31",
+   "letzter": 73.4,
+   "vorher": 73.3
   },
   "gasspeicher-de": {
    "name": "Gasspeicher Deutschland: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 45.7,
-   "vorher": 45.4
+   "stand": "2026-12-31",
+   "letzter": 46.5,
+   "vorher": 46.3
   },
   "strom-de": {
    "name": "Strompreis Großhandel Deutschland",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 33.98,
-   "vorher": 35.08
+   "stand": "2027-01-01",
+   "letzter": 46.26,
+   "vorher": 80.55
   },
   "strom-fr": {
    "name": "Strompreis Großhandel Frankreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 54.06,
-   "vorher": 44.66
+   "stand": "2027-01-01",
+   "letzter": 43.18,
+   "vorher": 71.3
   },
   "strom-es": {
    "name": "Strompreis Großhandel Spanien",
@@ -223,65 +226,65 @@
    "name": "Strompreis Großhandel Italien (Norden)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 180.93,
-   "vorher": 177.1
+   "stand": "2026-12-31",
+   "letzter": 172.08,
+   "vorher": 189.74
   },
   "strom-nl": {
    "name": "Strompreis Großhandel Niederlande",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 62.33,
-   "vorher": 60.23
+   "stand": "2027-01-01",
+   "letzter": 72.24,
+   "vorher": 88.01
   },
   "strom-be": {
    "name": "Strompreis Großhandel Belgien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 53.62,
-   "vorher": 50.41
+   "stand": "2027-01-01",
+   "letzter": 59.26,
+   "vorher": 82.67
   },
   "strom-at": {
    "name": "Strompreis Großhandel Österreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 101.17,
-   "vorher": 62.97
+   "stand": "2027-01-01",
+   "letzter": 60.22,
+   "vorher": 89.26
   },
   "strom-pl": {
    "name": "Strompreis Großhandel Polen",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 82.71,
-   "vorher": 60.67
+   "stand": "2027-01-01",
+   "letzter": 56.78,
+   "vorher": 97.28
   },
   "strom-ch": {
    "name": "Strompreis Großhandel Schweiz",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 100.14,
-   "vorher": 63.53
+   "stand": "2027-01-01",
+   "letzter": 77.25,
+   "vorher": 97.05
   },
   "strom-dk": {
    "name": "Strompreis Großhandel Dänemark (West)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 28.93,
-   "vorher": 29.34
+   "stand": "2027-01-01",
+   "letzter": 95.74,
+   "vorher": 94.33
   },
   "strom-no": {
    "name": "Strompreis Großhandel Norwegen (Süd)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 103.73,
-   "vorher": 111.19
+   "stand": "2027-01-01",
+   "letzter": 149.52,
+   "vorher": 146.29
   },
   "strom-se": {
    "name": "Strompreis Großhandel Schweden (Mitte)",
@@ -295,9 +298,9 @@
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-28",
-   "letzter": 31.04,
-   "vorher": 40.85
+   "stand": "2027-01-01",
+   "letzter": 162.99,
+   "vorher": 121.23
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
@@ -312,24 +315,24 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-26",
-   "letzter": 1.2,
+   "letzter": 1.1,
    "vorher": 0.8
   },
   "braunkohle-de": {
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 2.6,
-   "vorher": 3.3
+   "stand": "2026-12-30",
+   "letzter": 3.4,
+   "vorher": 3.0
   },
   "erdgas-strom-de": {
    "name": "Stromerzeugung Deutschland: Erdgas",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-27",
-   "letzter": 3.9,
-   "vorher": 4.0
+   "stand": "2026-12-30",
+   "letzter": 3.6,
+   "vorher": 5.0
   },
   "haushaltsstrom-de": {
    "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
@@ -418,6 +421,30 @@
    "stand": "2026-S1",
    "letzter": 19.93,
    "vorher": 19.22
+  },
+  "super-de": {
+   "name": "Super in Deutschland",
+   "einheit": "Euro je Liter",
+   "frequenz": "weekly",
+   "stand": "2026-12-28",
+   "letzter": 1.919,
+   "vorher": 1.904
+  },
+  "diesel-de": {
+   "name": "Diesel in Deutschland",
+   "einheit": "Euro je Liter",
+   "frequenz": "weekly",
+   "stand": "2026-12-28",
+   "letzter": 2.086,
+   "vorher": 2.078
+  },
+  "heizoel-de": {
+   "name": "Heizöl in Deutschland",
+   "einheit": "Euro je Liter",
+   "frequenz": "weekly",
+   "stand": "2026-12-28",
+   "letzter": 1.542,
+   "vorher": 1.58
   }
  }
 }
