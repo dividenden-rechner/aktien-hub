@@ -35,3 +35,8 @@ def test_viele_renditen_verschwunden():
 def test_neujahr_blendet_nichts_aus():
     import dividenden_reihen as d
     assert d.aeltestes_jahr(H) == 2024 and d.aeltestes_jahr(datetime.date(2027, 5, 1)) == 2025
+
+
+def test_marktreihe_stehen_geblieben():
+    assert t.frische([("a", "A", "2026-12-28", 6), ("b", "B", "2026-10", 130)], H) == []
+    assert [x[0] for x in t.frische([("a", "A", "2026-12-20", 6)], H)] == ["alt-a"]

@@ -17,6 +17,10 @@ on:
       - "IR-Termine (Earnings-Termine und Ergebnisse)"
       - "Wochenvorschau"
       - "Asien-Morgenbriefing"
+      - "EIA Energiemarkt (Daten und Meldungen)"
+      - "Rohstoffpreise"
+      - "Wirtschaftsdaten"
+      - "EZB-Wechselkurse"
     types: [completed]
   schedule:
     - cron: "23 * * * *"
