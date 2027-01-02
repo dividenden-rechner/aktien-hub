@@ -1,0 +1,11 @@
+name: Live Probe
+on: {push: {branches: [live-probe]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: |
+          U=https://fmp-proxy.dividenden-rechner.workers.dev
+          for i in 1 2; do echo "LP $(curl -s -m 30 -w ' %{http_code} %{time_total}s' -H 'Origin: https://dividenden-rechner.de' $U/live)"; sleep 4; done
+          echo "LP alt $(curl -s -m 30 -w ' %{http_code}' -H 'Origin: https://dividenden-rechner.de' "$U/quote?symbol=XOM" | tail -c 120)"
