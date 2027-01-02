@@ -23,6 +23,9 @@ h1{font-size:26px;margin:4px 0 2px;line-height:1.2}
 .note{color:var(--mut);font-size:13px;margin-top:18px}
 .tradingview-widget-copyright{font-size:12px;color:var(--mut);padding:6px 10px}
 .tradingview-widget-copyright a{color:var(--mut)}
+#live{margin:18px 0 26px}.lt{margin:0 0 2px;font-weight:600;font-size:17px}.ls{margin:0 0 10px;font-size:13px;line-height:1.45;color:#55635b;max-width:680px}
+.zl{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 14px;border-bottom:1px solid var(--line);padding:11px 0}.zl.k{border-top:2px solid var(--ink)}
+.zl .n{font-weight:600}.zl small{display:block;font-weight:400;font-size:13px;color:#55635b;margin-top:1px}.zl .w{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media (max-width:560px){h1{font-size:23px}}
 </style>
 </head>
@@ -33,6 +36,8 @@ h1{font-size:26px;margin:4px 0 2px;line-height:1.2}
 <p style="margin:0 0 6px"><a href="../">← Aktien-Hub</a></p>
 <h1>Märkte am Morgen</h1>
 <p class="sub">Futures und Indizes aus den USA, Europa und Asien, dazu EUR/USD, Edelmetalle, Kupfer und Öl</p>
+
+<div id="live" data-reihen="nasdaq sp500 brent gold kupfer" data-bis="" hidden><p class="lt"></p><p class="ls"></p><div></div></div>
 
 <div class="box"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
@@ -49,7 +54,8 @@ h1{font-size:26px;margin:4px 0 2px;line-height:1.2}
 
 <p class="note">Kursdaten: TradingView-Widget, teils verzögert (Kennzeichen „D“ = verzögert, „E“ = Tagesschluss). Dow Jones, Nasdaq 100, S&amp;P 500,
 Russell 2000, VIX, China A50 und Kupfer werden über Kurse von Handelsanbietern (CFD) dargestellt, die den Index bzw. Terminkontrakt abbilden;
-sie können leicht vom offiziellen Wert abweichen. KOSPI ist im Widget nicht verfügbar. Keine Anlageberatung.</p>
+sie können leicht vom offiziellen Wert abweichen. Die Kurse ganz oben stammen aus dem außerbörslichen Handel rund um die Uhr. KOSPI ist im Widget nicht verfügbar. Keine Anlageberatung.</p>
+<script src="../../assets/live-kurse.js?v=20270102c" defer></script>
 </main>
 
 </body>

@@ -22,7 +22,7 @@ function ttl(pfad) {
 const MAX_PRO_MINUTE = 40;   // neue (nicht gemerkte) Abrufe pro Besucher und Minute
 
 // ---- /live: Oel, Gas, Gold und Silber aus dem ausserboerslichen Handel, rund um die Uhr. Regeln wie in tools/wochenendkurs.py ----
-const COINS = { brent: "xyz:BRENTOIL", wti: "xyz:CL", erdgas: "xyz:NATGAS", gold: "xyz:GOLD", silber: "xyz:SILVER", platin: "xyz:PLATINUM", kupfer: "xyz:COPPER" };
+const COINS = { brent: "xyz:BRENTOIL", wti: "xyz:CL", erdgas: "xyz:NATGAS", gold: "xyz:GOLD", silber: "xyz:SILVER", platin: "xyz:PLATINUM", kupfer: "xyz:COPPER", nasdaq: "xyz:XYZ100", sp500: "xyz:SP500" };
 const STD = 3600000, NYF = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric" });
 function ny(t) { const o = {}; NYF.formatToParts(new Date(t)).forEach((p) => { o[p.type] = +p.value; }); return o; }
 function karfreitag(j) {
@@ -42,7 +42,7 @@ async function hl(b) {
   return r.json();
 }
 async function live(t, cache) {
-  const s = schluss(t), rk = new Request("https://cache.fmp-proxy.internal/live-schluss2/" + s), da = await cache.match(rk);
+  const s = schluss(t), rk = new Request("https://cache.fmp-proxy.internal/live-schluss3/" + s), da = await cache.match(rk);
   let ref = da ? await da.json() : null;
   if (!ref) {
     ref = {};
