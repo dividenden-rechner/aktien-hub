@@ -1,12 +1,12 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Tesla Is Expected to Snap a Two-Year Slump in Vehicle Sales",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3pDYUJocUFDODV3U2N5YlVZRk92bDJjZ2E5bHdiMlA4Y0pkdFFpWUJaRDc2R0ZuSVp6UXJiY3JWVkxDYUN0aGhmVUwwQ20zT0hzaTg3RzRURUM5OUNUOWF0MjBtTllSVnd1aGQ0bjd1WDlSUE5aWmlwRi1WNTFUcFV3S0loaXByRFZRbFNpeTlLZjl1SWJBbk9GRWZhSTY0dTJvM0prR25mWFF6NWlN?oc=5",
    "datum": "2026-12-31",
    "sprache": "en"
@@ -27,7 +27,7 @@
   },
   {
    "titel": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
    "datum": "2026-12-30",
    "sprache": "en"

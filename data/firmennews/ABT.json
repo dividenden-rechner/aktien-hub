@@ -1,16 +1,9 @@
 {
  "hub": "ABT",
  "name": "ABBOTT LABORATORIES",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Medicare Just Gave Abbott Labs’ Cancer Test a Major Boost—And Investors Love It",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR5b21pVkpaaWU0RnBncFpUc2NMbU9hYURENFZfamkwM3lkQkNvNzVBQVJ5SzNTLVJOVmhxdEktaU8zT3dHcm5CcmxZWFAxM1VpSE96UXh2clhMeDJYZTZwN09rZVV2WVNVQk1venZobUlvSXRZb2pfTmZRUVZteWNJT3BOQW1hRDJCVDRLWm9FcWo1?oc=5",
-   "datum": "2026-12-30",
-   "sprache": "en"
-  },
   {
    "titel": "Mike Khouw reviews a 'buy write' strategy on Abbott Laboratories",
    "quelle": "CNBC",

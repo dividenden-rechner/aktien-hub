@@ -1,23 +1,7 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-31",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFlpY1FTaFlwUkJpU2ZkWEtudHpldU9uYmY4eXBzWkthS1FaTnVfaDBIVEZnM3pjaURzTFlBUU5td05ZMUpReHlyTWZQM3h4RkpMdTFua3RTZUJrMmU3ZFZPaXZnWGZHZXJZRW56bjU3MlFDZW1XQmNPNXJ3aEpWc1o4NFA0Sm9WZ0tCZWJkVHZBVkk3ZFVpZ09STXJDVWFFRDRuT0pBRkN1OHktdFQ3SkhjMWY?oc=5",
-   "datum": "2026-12-29",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch the 2026 MLS Cup live on Apple TV",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-   "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  }
- ]
+ "meldungen": []
 }

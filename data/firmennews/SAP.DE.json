@@ -1,7 +1,7 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -26,13 +26,6 @@
    "sprache": "de"
   },
   {
-   "titel": "SAP-Aktie: Kursrally, KI-Strategie und 10.000 Stellen weniger?",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSG1UaldlUUwyRE1MdWtIYjJqT1RxN0htT2JZYVlyUW83VWlVbGdqcC1mNUtzQjZLNnduSklJNG5iNUM3T0JPaUd6eElxYzlYa190QWhtQjRyOXNuZWJQU084YWgzZ25VWWozWjRKVGZlcEhlQ2JhQ3N5aEU0UkpKVncwTmhlWkNydXdXeVNETG51UGFVU2dvTjdzNzhsUVZmMUpCby1FX1JfamE0VWc?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "de"
-  },
-  {
    "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
@@ -51,6 +44,13 @@
    "titel": "SAP: Softwareriese plant Milliardenübernahme der KI-Plattform Pigment",
    "quelle": "Manager Magazin",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDBDTzJabU9zam96RVFqTjlVa2s3LTRPYkxKTzZKa3dOY1QzTnJlVkNMOFhZbzYtYzJRLXFIVTJUZzJMdkJOY0pISmN2ZlRHbkJZcmxHaXFsOUhEc2FkQTFRaENSd1hWdmxDdkt6MnducUl3cVJtTEI1MmVsQU5vR2JtWHloM1dNUEVraGkzcG9iSWNMVHJWdXBuWmhNdjhyTGVwZTJsX2JIRzhSeDZwYklXUURQSmRJMl8yTkI2Wkh1WG1XMjFYRkFsbHQ2WmJ1aHN4R0pZSWpHTU9hcE1LalFZeVM2OXZHd0FpbQ?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "de"
+  },
+  {
+   "titel": "Dax-Konzern: SAP will KI-Planungsspezialisten Pigment übernehmen",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlpvZV83NDljLXU4bHR3N2FxMGs3LVk0c2wxNV95YUNSWHkycVVZT240Tm81WjlkTjVhaWtNTWptS2VLTkFzMm1yaUROYzNXdVdOdWF5S3hfRXZLVHcydUlLRnQyUFduMU1RZ0xwX1Vnb0pDcHZQMXhFRVR5Y0pyMFBOWEhsV19oeEF2TUJQMzhDWm5IeGlsWFlzcERPQ1l0Smk3dEh0TUhsNDB1OTVtcg?oc=5",
    "datum": "2026-12-22",
    "sprache": "de"
   },

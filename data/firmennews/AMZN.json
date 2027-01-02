@@ -1,9 +1,16 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5",
+   "datum": "2026-12-30",
+   "sprache": "en"
+  },
   {
    "titel": "In Indiana, data centers are lowering power bills – and becoming a national model",
    "quelle": "Unternehmen",
@@ -18,14 +25,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
    "datum": "2026-12-21",
    "sprache": "en"
-  },
-  {
-   "titel": "OneConnect Selects AWS to Deliver Core Banking and AI to Financial Institutions",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
-   "datum": "2026-12-18",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

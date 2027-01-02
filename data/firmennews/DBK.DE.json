@@ -1,9 +1,16 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "J.P. Morgan führt 2026 das Investmentbanking an, Deutsche Bank verpasst Top 10",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHJCZm5ibksxQlVsZXd2ZGpDMFlUa3lUMHdkdUhSVkJRcjVDaEZXWjlkam1Nd1VDS3NoeVBFV3pfZmVFTFdaY2VOWjg1MkNGTkFRMDZWSl80ZFdvNmJyQlc1MXlnWjZnX1M4OTZiS1ktSXc2V3ZESHFEcHhvZC16N0VwRzAwYTBEQ25uMEJYSjRlU0tIdm4xZHNkVklfY2N2a1ZMVFN3Qk92cDNYMXJkNEFqdUVQWHJwQVg0cHljbGxlZUdwai1uc2xfS3Q3Umc?oc=5",
+   "datum": "2027-01-02",
+   "sprache": "de"
+  },
   {
    "titel": "Deutsche Bank abgehängt: Wie US-Banken das Investmentbanking dominieren",
    "quelle": "FAZ",

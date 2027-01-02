@@ -1,7 +1,7 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -10,6 +10,13 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc3Y0RWg2cW1HeWpPcW00SzZOXzF3S2dJUk9nclcydHdvTjRuQ0pCZXAxNUtwN01jWjJpNUJYMVl5Vl9pTENJVzFpN2VuYzA1NW1wWmxybExBSnBlTVJKWkE2T3BTTXZHSWVNVzlBTjNWQUFFaGVBYnBTbWE5NEUzb0NUTDVVMjBYQnFZWm5KOFpudWhYTTUyaHlEY1hLVmpvSXZqVlpvYWhGVjAwTnZVUi11V3Z5dUlhWEFHLUV6NHkzT3ZJWm5xVGR1SUh2eWduMkVKVXVvNnRqc1ItZ2ZN?oc=5",
    "datum": "2026-12-29",
    "sprache": "de"
+  },
+  {
+   "titel": "Johnson & Johnson Baby Powder Settlement Reaches $5.5 Billion",
+   "quelle": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGdSa1hEbHMzOWx5MHg5SlVsX3JkemFETXFDa0NILXR4UlNJci1iWnVLUzdhNVdHcGp5dGVoYmQ5Zno3VEFkWW1jbU5CRVZoNDBVUzFxdUJldkdvemxCSE10RktfU1NBT0QtRFE5ZG8tcVlDOUZVWnpBQm9YMzE5d0xhakZpUmFYeXNxYmhzRHI4M2xyd2R4VUFGaXV6UEhaUjFGQWExQTdRM3hEMHFhRDdjOU1sY05ZN3Nn?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "en"
   },
   {
    "titel": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",

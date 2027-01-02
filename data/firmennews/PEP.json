@@ -1,7 +1,15 @@
 {
  "hub": "PEP",
  "name": "PEPSICO INC",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "How Pepsi lost its fizz in the soda wars",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBidVVoVFVjeVFEdEp2a0FTWGZYWHYtSm9jQUpZUUppOXRaQW5GU2k5dFZsUVU5NzlfQ1QzWk1nc1JqTWp1ejZyVUtpbi1kUXpydUpKbWp0UmZjZ1FNYWc?oc=5",
+   "datum": "2027-01-02",
+   "sprache": "en"
+  }
+ ]
 }

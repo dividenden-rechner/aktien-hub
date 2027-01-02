@@ -1,16 +1,9 @@
 {
  "hub": "SPG.DE",
  "name": "Springer Nature",
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Springer Nature",
-   "quelle": "Economist Writing Every Day",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40UHh4TmtFYjNiWnpwYkpJdU5neXFJbGx4bTYtTkFnX2JxTlRDYWd4bjBZajZVMnI1Ui1TLVZ1cTNwVkJxSExJUi1oQTdrQ3hGX2dBMDF1X252RDJDdVpuWkE0b1UzOWFU?oc=5",
-   "datum": "2026-12-31",
-   "sprache": "en"
-  },
   {
    "titel": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
    "quelle": "The New York Times",
