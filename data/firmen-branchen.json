@@ -73,6 +73,10 @@
 "sektor": "Industrie",
 "eltern": null
 },
+"Bestattungen": {
+"sektor": "Zyklischer Konsum",
+"eltern": "Gebäudedienste und Sicherheit"
+},
 "Gebäudedienste und Sicherheit": {
 "sektor": "Industrie",
 "eltern": null
@@ -675,6 +679,7 @@
 "ITRK.L": "Ingenieur- und Prüfdienste",
 "SGSN.SW": "Ingenieur- und Prüfdienste",
 "ERF.PA": "Ingenieur- und Prüfdienste",
+"SCI": "Bestattungen",
 "ISS.CO": "Gebäudedienste und Sicherheit",
 "GB0004657408": "Gebäudedienste und Sicherheit",
 "RTO.L": "Gebäudedienste und Sicherheit",

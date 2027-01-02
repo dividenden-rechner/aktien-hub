@@ -63,7 +63,12 @@ def _sauber(n):
     return n.strip(" ,")
 
 
+SLUG_FEST = {"service corporation international": "service-corporation-international"}   # ohne die Regel bliebe nur "service-international"
+
+
 def slugify(n):
+    if n.lower() in SLUG_FEST:
+        return SLUG_FEST[n.lower()]
     s = n.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss").replace("&", " und ")
     s = re.sub(r"[^\x00-\x7f]", "", s)
     s = re.sub(SUFFIX, " ", s)
@@ -527,6 +532,21 @@ def seitenrahmen(title, desc, url, h1, crumbs, body, kl, k, fu, tiefe, ld=""):
 '''
 
 
+_PROFILE = None
+
+
+def profil_text(sym):
+    """Kurzes Firmenporträt für den Einstieg (data/firma-profile.json), nur geprüfte Texte mit "seite": true."""
+    global _PROFILE
+    if _PROFILE is None:
+        try:
+            _PROFILE = json.load(open(os.path.join(ROOT, "data", "firma-profile.json"), encoding="utf-8"))["firmen"]
+        except (OSError, ValueError, KeyError):
+            _PROFILE = {}
+    p = _PROFILE.get(sym) or {}
+    return p["text"] if p.get("seite") and not p.get("pruefen") else ""
+
+
 def firmenseite(f, peers, art, news, kl, k, fu, stand):
     v, name, sym = f["v"], f["name"], f["sym"]
     url = f"aktien-hub/{f['slug']}/"
@@ -548,7 +568,8 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     kennung = ", ".join(x for x in (f"ISIN {v['isin']}" if v.get("isin") else "", f"WKN {wkn}" if wkn else "") if x)
     heim = aus_land(land) if land else ""
     hat_kurs = v.get("kurs_eur") is not None
-    lead = (f"{esc(name)} ist ein börsennotiertes Unternehmen {esc(heim)}" + (f" im Bereich {esc(f['sektor'])}" if f["sektor"] else "") + ". "
+    prof = profil_text(f["sym"])
+    lead = ((esc(prof) + " " if prof else f"{esc(name)} ist ein börsennotiertes Unternehmen {esc(heim)}" + (f" im Bereich {esc(f['sektor'])}" if f["sektor"] else "") + ". ")
             + (f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} €. "
                + (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} %" if rend is not None else "Das Unternehmen zahlt keine Dividende")
                if hat_kurs else "Für die Aktie liegt derzeit kein Börsenkurs vor, deshalb fehlen Kurs und Dividendenrendite."))
