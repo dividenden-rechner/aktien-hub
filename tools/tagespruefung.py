@@ -3,10 +3,11 @@
 Vergleicht data/kennzahlen.json mit dem Stand vor dem Lauf und prüft:
   Kurse       stehen Kurse einer Börse still? fehlen plötzlich Firmen?
   Rendite     passt Dividende / Kurs zur gezeigten Rendite? springt die Dividende? ist die Rendite unglaubwürdig hoch?
+  Marktdaten  sind Energie, Rohstoffe und Wirtschaftsdaten aktuell?
   Teilzahlung zahlt eine Firma deutlich mehr aus, als Dividende je Aktie x Aktienzahl ergibt?
 Ergebnis: data/pruefung/tagespruefung.json. Mit --melden kommt ein Kommentar in die offene GitHub-Meldung "Tägliche Datenprüfung",
 aber nur bei neuen Befunden. Bekannte Befunde werden nicht wiederholt."""
-import datetime, json, os, subprocess, sys
+import datetime, glob, json, os, subprocess, sys
 from collections import defaultdict
 
 ZIEL = "data/pruefung/tagespruefung.json"
@@ -61,6 +62,36 @@ def pruefe(neu, alt, berichte, heute):
     return b
 
 
+ALTER = {"daily": 10, "täglich": 10, "weekly": 17, "monthly": 130, "monatlich": 95}      # Tage, ab denen eine Reihe als stehen geblieben gilt
+ALTER_WD = {"DFEDTARU": 8, "ECBDFR": 10, "DGS10": 10, "ICSA": 17, "CPIAUCSL": 85, "UNRATE": 75, "PAYEMS": 75, "CES0500000003": 75, "IRLTLT01DEM156N": 110,
+            "inflation_ea": 85, "inflation_de": 85, "arbeitslos_ea": 115, "arbeitslos_de": 115}
+
+
+def frische(reihen, heute):
+    """reihen: [(Schlüssel, Name, letzter Tag, erlaubtes Alter)]. Meldet Reihen, die stehen geblieben sind (wie der Ölpreis Ende Dezember 2026)."""
+    b = []
+    for k, name, stand, grenze in reihen:
+        alter = (heute - datetime.date.fromisoformat((stand + "-01")[:10])).days
+        if alter > grenze:
+            b.append((f"alt-{k}", "Marktdaten", f"{name}: letzter Wert vom {stand}, seit {alter} Tagen nichts Neues."))
+    return b
+
+
+def marktreihen():
+    lies = lambda p: json.load(open(p, encoding="utf-8"))
+    out = []
+    for p in sorted(glob.glob("data/energie/*.json")):
+        d = lies(p)
+        if "punkte" in d and not d["id"].startswith("prognose") and d.get("frequenz") in ALTER:
+            out.append((d["id"], d["name"], d["stand"], 6 if d["id"] == "brent-termin" else ALTER[d["frequenz"]]))
+    for k, d in lies("data/rohstoffe/rohstoffe.json")["reihen"].items():
+        out.append((f"rohstoff-{k}", f"Rohstoff {d['name']}", d["werte"][-1][0], ALTER.get(d["frequenz"], 95)))
+    reihen = {k: (d["name"], d["werte"]) for k, d in lies("data/wirtschaftsdaten/fred.json")["reihen"].items()}
+    reihen.update({k: (k.replace("_ea", " Euroraum").replace("_de", " Deutschland").capitalize(), w) for k, w in lies("data/wirtschaftsdaten/europa.json")["reihen"].items()})
+    out += [(k, reihen[k][0], reihen[k][1][-1][0], g) for k, g in ALTER_WD.items() if k in reihen]
+    return out
+
+
 def gh(*a, eingabe=None):
     return subprocess.run(["gh", "api", *a], input=eingabe, capture_output=True, text=True, check=True).stdout
 
@@ -96,6 +127,12 @@ def main():
         vorher = {"befunde": []}
     heute = datetime.date.today()
     jetzt = pruefe(neu, alt, berichte, heute)
+    try:
+        markt = marktreihen()
+        jetzt += frische(markt, heute)
+        print(len(markt), "Marktreihen geprüft")
+    except (OSError, ValueError, KeyError, IndexError) as e:
+        jetzt.append(("marktdaten", "Marktdaten", f"Prüfung nicht möglich: {e}"))
     schl = {x[0] for x in jetzt}
     # Sprünge sind nur am Tag selbst sichtbar: sieben Tage stehen lassen
     for x in vorher["befunde"]:
