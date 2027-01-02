@@ -278,6 +278,17 @@
     "GB0001367019",
     "GB00B1N7Z094"
    ]
+  },
+  {
+   "id": "dienste-filialnetz",
+   "name": "Dienstleister mit dichtem Filialnetz",
+   "members": [
+    "SCI",
+    "ROL",
+    "CTAS",
+    "ABM",
+    "MATW"
+   ]
   }
  ]
 }

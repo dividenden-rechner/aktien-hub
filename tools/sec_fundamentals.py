@@ -23,8 +23,10 @@ ZUSATZ.update({t: None for t in (
     "MATW PB RBCAA NWFL LARK CASS DGICA").split()})
 # Weitere REITs und Hypotheken-REITs (ab 12.12.2026, Liste data/reit-liste.json)
 ZUSATZ.update({t: None for t in json.load(open("data/reit-liste.json"))["ticker"]})
+# Einzelne weitere US-Werte auf Wunsch (ab 02.01.2027): Service Corporation International
+ZUSATZ.update({"SCI": None})
 # Feste Zuordnung, wo die SEC-Tickerliste auf eine falsche Gesellschaft zeigt
-CIK_FEST = {"CAG": 23217, "XOM": 34088, "WPC": 1025378, "LAMR": 1090425, "OHI": 888491, "SUI": 912593, "AHR": 1632970, "NLY": 1043219, "ELS": 895417, "AMH": 1562401, "GLPI": 1575965, "EGP": 49600, "AGNC": 1423689, "CTRE": 1590717, "CUBE": 1298675, "RHP": 1040829, "BRX": 1581068, "REXR": 1571283, "LINE": 1868159, "FR": 921825, "VNO": 899689, "HR": 1360604, "MAC": 912242}
+CIK_FEST = {"SCI": 89089, "CAG": 23217, "XOM": 34088, "WPC": 1025378, "LAMR": 1090425, "OHI": 888491, "SUI": 912593, "AHR": 1632970, "NLY": 1043219, "ELS": 895417, "AMH": 1562401, "GLPI": 1575965, "EGP": 49600, "AGNC": 1423689, "CTRE": 1590717, "CUBE": 1298675, "RHP": 1040829, "BRX": 1581068, "REXR": 1571283, "LINE": 1868159, "FR": 921825, "VNO": 899689, "HR": 1360604, "MAC": 912242}
 
 K = {
     "umsatz": ("f", "USD", ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -329,6 +331,9 @@ def main():
     import skala_pruefung
     for t, fa in firmen.items():
         skala_pruefung.pruefe(fa, t)      # Aktienzahl in Tausend oder Millionen gemeldet
+    import dividenden_reihen
+    for t, fa in firmen.items():
+        dividenden_reihen.anwenden(fa, t)      # recherchierte Dividendenreihe, wo die Berichtsdaten verrutscht sind
     os.makedirs(os.path.dirname(SEC_AUSGABE) or ".", exist_ok=True)
     json.dump({"stand": heute.isoformat(), "quelle": "SEC EDGAR companyfacts (XBRL), US-Behördendaten",
                "einheiten": {k: v[1] for k, v in K.items()}, "firmen": firmen},

@@ -2126,6 +2126,19 @@
 "meldung": "2026-10-29",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1061630/000106163026000099/a8-kexhibit9913q2026.htm"
 }
+],
+"SCI": [
+{
+"betrag": 0.36,
+"waehrung": "USD",
+"zahltag": "2026-12-31",
+"stichtag": "2026-12-15",
+"art": "regulaer",
+"beleg": "approved a quarterly cash dividend of thirty-six cents per share of common stock",
+"ex_tag": "2026-12-15",
+"meldung": "2026-11-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000089089/000008908926000106/exhibit991november2026divi.htm"
+}
 ]
 },
 "stand": "2027-01-02",

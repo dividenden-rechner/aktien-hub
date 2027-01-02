@@ -4045,5 +4045,11 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2027-01-02"
+"_stand": "2027-01-02",
+"SCI": {
+"isin": "US8175651046",
+"xetra": "",
+"kuerzel": "",
+"quelle": "fest"
+}
 }
