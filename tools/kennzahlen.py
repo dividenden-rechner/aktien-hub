@@ -226,6 +226,52 @@ def land_aus_isin(isin, f):
     return l or None
 
 
+def aktienzahl(gemeldet, gewinn, eps):
+    """Aktienzahl, gegengeprüft an Gewinn / Gewinn je Aktie (Berichte nennen sie teils in Tausend oder Millionen). Widerspruch ohne klare Ursache: None."""
+    aus_eps = gewinn / eps if gewinn and eps and abs(eps) >= 0.02 and gewinn / eps > 0 else None
+    if not gemeldet or gemeldet <= 0:
+        return aus_eps
+    if not aus_eps:
+        return gemeldet if gemeldet >= 1e6 else None
+    for f in (1, 1e3, 1e6):
+        if 0.6 < gemeldet * f / aus_eps < 1.7:
+            return gemeldet * f
+    return None
+
+
+# Zwei Gattungen oder Notierungen mit getrennten Aktienzahlen: Kurs x Aktienzahl ergibt hier nicht den Wert der ganzen Firma
+OHNE_BOERSENWERT = {"0019.HK", "RIO.AX"}
+
+
+def boersenwert_pruefen(out):
+    """Unplausible Börsenwerte entfernen: unter 1 Mio. USD oder unter 3 % des Eigenkapitals (Aktienzahl in Tausend oder Millionen gemeldet);
+    in China, wo die Aktienzahl aus dem Gewinn je Aktie folgt, schon unter 25 %."""
+    weg = []
+    for t, v in out.items():
+        b, ek = v.get("boersenwert_usd"), v.get("ek_usd") or 0
+        if not b:
+            continue
+        if t in OHNE_BOERSENWERT or b < 1e6 or (ek > 0 and b < ek * (0.25 if v.get("land") == "CN" else 0.03)):
+            v["boersenwert_usd"] = v["boersenwert_eur"] = v["ev_usd"] = None
+            weg.append(t)
+        elif v.get("ev_usd") is not None and v["ev_usd"] <= 0:
+            v["ev_usd"] = None
+    print(len(weg), "unplausible Börsenwerte entfernt:", ", ".join(weg[:40]))
+
+
+def finanzwerte_markieren(out):
+    """Banken, Versicherer und BDCs: Schulden gehören dort zum Geschäft, ein Unternehmenswert (EV) sagt nichts aus."""
+    try:
+        d = json.load(open("data/firmen-branchen.json", encoding="utf-8"))
+        fin = {t for t, b in d["firmen"].items() if (d["branchen"].get(b) or {}).get("sektor") == "Finanzen"}
+    except (OSError, ValueError, KeyError, AttributeError):
+        fin = set()
+    name = re.compile(r"\b(BANK|BANCO|BANCORP|BANKSHARES|BANC|INSURANCE|ASSURANCE|SEGUROS|SEGURIDADE|LIFECO|REINSURANCE|VERSICHERUNG|FINANCIAL|FINANCEIRA|SECURITIES|CAPITAL MARKETS|B3)\b", re.I)
+    for t, v in out.items():
+        if t in fin or name.search(str(v.get("name") or "")) or str(v.get("sektor")) in ("Financial Services", "BDC", "Finanzen", "Financials", "Banks", "Insurance"):
+            v["finanzwert"] = True
+
+
 def boersenwert_normalisieren(out):
     """Boersenwert in Landeswaehrung (Won, Yen, Rupiah) in Euro und US-Dollar umrechnen.
     Bei Wechselkurs ueber 20 je Euro und einem Wert ueber 1 Billion gilt der Wert als Landeswaehrung."""
@@ -710,6 +756,8 @@ def main():
     modellwerte(out)
     ohne_kurs(out, rate)
     boersenwert_normalisieren(out)
+    finanzwerte_markieren(out)
+    boersenwert_pruefen(out)
     json.dump({"stand": tag, "hinweis": "Vergleich der Investor-Relations-Cashflow-Werte mit den SEC-Daten, sobald beide denselben Zeitraum haben. Bei Abweichung gilt der IR-Wert.", "firmen": IRPRUEF},
               open("data/ir-pruefung.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     import umbenennung  # Anzeigenamen umbenannter Firmen (Omterra)
@@ -814,6 +862,17 @@ def ohne_kurs(out, rate):
                 o["kgv"] = r2(k / eps, 1) if k / eps < 200 else None
                 if gew and gew > 0:
                     o["boersenwert_eur"] = round(k_eur * (gew / eps))
+            n = aktienzahl(w(f, "aktien_verw", gj), gew, eps)
+            if n and not t.endswith("11.SA"):      # Brasilien: Kürzel mit 11 sind Pakete aus mehreren Aktien
+                o["boersenwert_eur"] = round(k_eur * n)
+            elif t.endswith("11.SA"):
+                o.pop("boersenwert_eur", None)
+            if o.get("boersenwert_eur"):
+                o["boersenwert_usd"] = round(o["boersenwert_eur"] * rate["USD"])
+                cash = w(f, "liquide_mittel", gj)
+                if schulden is not None:
+                    o["cash_usd"] = U(cash)
+                    o["ev_usd"] = o["boersenwert_usd"] + U(schulden) - (U(cash) or 0)
             # Rendite: Dividende je Aktie, sonst aus Ausschuettungsquote x EPS (Dividenden und JCP des letzten Geschaeftsjahrs)
             d = dps or (eps * o["ausschuettung"] / 100 if eps and eps > 0 and o.get("ausschuettung") else None)
             if d and d > 0 and int(gj[:4]) >= DR.aeltestes_jahr(datetime.date.today()):

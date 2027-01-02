@@ -50,7 +50,13 @@ function kzTabelle(K){
   const wGewinn=`letztes Jahr: ${pc(K.gewinn_wachstum)}<br>pro Jahr, 5 Jahre: ${pc(K.gewinn_wachstum_5j)}`+(F0.eps_wachstum_erwartet!=null?`<br>${esc(F0.eps_jahr||"Prognose")} erwartet: ${pc(F0.eps_wachstum_erwartet)}`:"");
   const kgv=K.kgv!=null?x(K.kgv):verlust?'<span class="neg">negativ</span>':"–";
   const reit=K.sektor==="Real Estate"||(K.kurs_ffo!=null&&/\bREIT\b/i.test(K.name||""));
-  const B=[
+  /* Größe: Börsenwert, Nettoschulden und Unternehmenswert in Euro (Umrechnung wie beim Börsenwert) */
+  const ke=K.boersenwert_eur&&K.boersenwert_usd?K.boersenwert_eur/K.boersenwert_usd:null,gr=v=>{const a=Math.abs(v),[t,e,d]=a>=1e12?[1e12,"Bio.",2]:a>=1e9?[1e9,"Mrd.",1]:[1e6,"Mio.",0];return num(v/t,d)+" "+e+" €"};
+  const evw=!K.finanzwert&&!K.bdc&&ke&&K.ev_usd!=null,nsv=evw?(K.ev_usd-K.boersenwert_usd)*ke:null;
+  const GR=K.boersenwert_eur?[["Größe",[["Börsenwert (Market Cap)",gr(K.boersenwert_eur),"Aktienkurs × Zahl der Aktien"],
+     ...(evw?[[nsv<0?"Netto-Cash":"Nettoschulden",gr(Math.abs(nsv)),nsv<0?"Mehr liquide Mittel als Finanzschulden":"Finanzschulden abzüglich liquider Mittel, letzter Jahresabschluss"],["Unternehmenswert (EV)",gr(K.ev_usd*ke),nsv<0?"Börsenwert minus Netto-Cash":"Börsenwert plus Nettoschulden"]]
+      :K.finanzwert||K.bdc?[["Unternehmenswert (EV)","–","Bei Banken, Versicherern und Finanzfirmen nicht aussagekräftig, weil Schulden dort zum Geschäft gehören"]]:[["Unternehmenswert (EV)","–","Nicht berechnet, weil Angaben zu Schulden fehlen oder nicht aussagekräftig sind"]])]]]:[];
+  const B=[...GR,
    ["Bewertung",[...(reit?[]:[["KGV",kgv,verlust?"Verlust im letzten Geschäftsjahr, KGV nicht sinnvoll":(K.kgv_ohne_einmal_usd?"Kurs / Gewinn je Aktie, ohne Einmalkosten für zugekaufte Forschungsprojekte ("+(K.kgv_ohne_einmal_usd/1e9).toLocaleString("de-DE",{maximumFractionDigits:1})+" Mrd. USD)":"Kurs / Gewinn je Aktie")]]),...(!reit&&K.prognose&&K.prognose.kgv_forward!=null?[["Forward-KGV",x(K.prognose.kgv_forward),"Kurs / erwarteter Gewinn je Aktie für "+esc(K.prognose.eps_jahr)]]:[]),["KBV",x(K.kbv,2),"Börsenwert / Eigenkapital"],["KUV",x(K.kuv,2),"Börsenwert / Umsatz"],
      ["Kurs / Cashflow",x(K.kcv),"Börsenwert / operativer Cashflow"],["Kurs / freier Cashflow",x(K.kfcf),"Börsenwert / freier Cashflow"],["EV / EBITDA",x(K.ev_ebitda),"Unternehmenswert / EBITDA"],
      ["EV / Umsatz",x(K.ev_umsatz,2),"Unternehmenswert / Umsatz"],["PEG",x(K.peg,2),"KGV / Gewinnwachstum je Aktie (5 J.)"],["FCF-Rendite",pc(K.fcf_rendite,2),"Freier Cashflow / Börsenwert"]]],
@@ -74,7 +80,7 @@ function kzTabelle(K){
      ["Altman-Z",x(K.altman_z,2),"Insolvenzrisiko-Kennzahl; über 3 gilt als sicher, unter 1,8 als gefährdet (nicht für Banken)"+(K.altman_z==null?"":`<span class="zb"><span class="zbg"><i class="mk" style="left:${Math.min(100,Math.max(0,K.altman_z/6*100))}%"></i></span><small><span>0</span><span>1,8</span><span>3</span><span>6+</span></small></span>`)]]]];
   if(F0.rendite_erwartet!=null){const di=B.findIndex(c=>c[0]==="Dividende");if(di>=0)B[di][1].splice(2,0,["Erwartete Dividendenrendite",pc(F0.rendite_erwartet,2),`Angekündigte Dividende ${x(F0.dividende_erwartet,2)} ${esc(K.waehrung)} für ${esc(F0.dividende_jahr)}`]);}
   const D=K.bdc;
-  if(D){B.splice(0,B.length);B.push(["BDC (Quartal bis "+new Date(D.quartal).toLocaleDateString("de-DE")+")",[
+  if(D){B.splice(0,B.length,...GR);B.push(["BDC (Quartal bis "+new Date(D.quartal).toLocaleDateString("de-DE")+")",[
     ["NAV je Aktie",x(D.nav,2)+" USD",D.nav_1j!=null?"Veränderung zum Vorjahresquartal "+(D.nav_1j>0?"+":"")+num(D.nav_1j,1)+" %":"Nettovermögenswert laut Quartalsmeldung"],
     ["Kurs/NAV",x(D.kurs_nav,2),D.kurs_nav!=null?(D.kurs_nav<1?"Abschlag von "+num((1-D.kurs_nav)*100,0)+" % auf den NAV":"Aufschlag von "+num((D.kurs_nav-1)*100,0)+" % auf den NAV"):""],
     ["NII je Aktie",x(D.nii,2)+" USD","Nettoanlageergebnis im Quartal (bereinigt, falls angegeben)"],

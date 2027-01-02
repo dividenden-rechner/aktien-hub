@@ -88,6 +88,7 @@ def zahl(x, n=1):
 
 def mrd(usd_eur):
     if usd_eur is None: return "–"
+    if usd_eur >= 1e12: return B.de(usd_eur / 1e12, 2) + " Bio."
     if usd_eur >= 1e9: return B.de(usd_eur / 1e9, 1) + " Mrd."
     return B.de(usd_eur / 1e6, 0) + " Mio."
 
@@ -645,6 +646,13 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
         faq = [(f"Wie hoch ist die Dividendenrendite der {name}-Aktie?", f"Derzeit liegt kein Börsenkurs vor, daher lässt sich keine Dividendenrendite berechnen.")]
     if v.get("dividende"):
         faq.append((f"Wie hoch ist die Dividende je Aktie bei {name}?", f"Zuletzt {B.betrag(v['dividende'])} {WAEHR.get(wae, wae)} je Aktie {('(Geschäftsjahr ' + v['gj'] + ')') if v.get('gj') else ''}."))
+    if hat_kurs and bw(v):
+        t_bw = f"Der Börsenwert (Market Cap) liegt bei {mrd(bw(v))} Euro. Er ergibt sich aus dem Aktienkurs und der Zahl der Aktien."
+        if v.get("ev_usd") and v.get("boersenwert_usd") and not v.get("finanzwert"):
+            ev_e = v["ev_usd"] * bw(v) / v["boersenwert_usd"]
+            if ev_e > 0:
+                t_bw += f" Rechnet man die Finanzschulden abzüglich der liquiden Mittel ein, beträgt der Unternehmenswert (Enterprise Value) {mrd(ev_e)} Euro."
+        faq.append((f"Wie hoch ist der Börsenwert von {name}?", t_bw))
     if kennung:
         faq.append((f"Welche WKN und ISIN hat {name}?", f"{kennung}. Börsenkürzel: {sym}."))
     faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
