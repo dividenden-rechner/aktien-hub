@@ -1,8 +1,8 @@
 /* Laufender Kurs für Öl, Gas, Gold und Silber aus dem außerbörslichen Handel, über den eigenen Zwischenserver. Füllt #live beim Öffnen und jede Minute neu. */
 (function () {
   var el = document.getElementById("live"); if (!el || !window.fetch) return;
-  var U = window.LIVE_URL || "https://fmp-proxy.dividenden-rechner.workers.dev/live", N = { brent: "Brent", wti: "WTI (USA)", erdgas: "Erdgas (USA)", gold: "Gold", silber: "Silber", platin: "Platin", kupfer: "Kupfer" };
-  var E = { brent: "je Fass", wti: "je Fass", erdgas: "je Million BTU", gold: "je Feinunze", silber: "je Feinunze", platin: "je Feinunze", kupfer: "je Pfund" }, da = false;
+  var U = window.LIVE_URL || "https://fmp-proxy.dividenden-rechner.workers.dev/live", N = { brent: "Brent", wti: "WTI (USA)", erdgas: "Erdgas (USA)", gold: "Gold", silber: "Silber", platin: "Platin", kupfer: "Kupfer", nasdaq: "Nasdaq 100", sp500: "S&amp;P 500" };
+  var E = { brent: "je Fass", wti: "je Fass", erdgas: "je Million BTU", gold: "je Feinunze", silber: "je Feinunze", platin: "je Feinunze", kupfer: "je Pfund", nasdaq: "Punkte", sp500: "Punkte" }, da = false;
   var bis = Date.parse(el.getAttribute("data-bis") || "");
   if (!el.hidden && Date.now() >= bis) el.hidden = true;
   function de(v, n) { return v.toLocaleString("de-DE", { minimumFractionDigits: n, maximumFractionDigits: n }); }
@@ -13,7 +13,7 @@
     el.getAttribute("data-reihen").split(" ").forEach(function (k) {
       var w = d.werte[k]; if (!w) return;
       var ref = k === "brent" && s && Math.abs(w.schluss / s - 1) < .01 ? s : w.schluss, p = (w.preis / ref - 1) * 100, n = Math.round(p * 10) / 10;
-      z += '<div class="zl' + (z ? "" : " k") + '"><div class="n">' + N[k] + "<small>" + E[k] + '</small></div><div class="w">' + de(w.preis, 2) + " $<small>" + (n > 0 ? "+" : n < 0 ? "−" : "") + de(Math.abs(n), 1) + " % seit Börsenschluss</small></div></div>";
+      z += '<div class="zl' + (z ? "" : " k") + '"><div class="n">' + N[k] + "<small>" + E[k] + '</small></div><div class="w">' + (E[k] === "Punkte" ? de(w.preis, 0) : de(w.preis, 2) + " $") + "<small>" + (n > 0 ? "+" : n < 0 ? "−" : "") + de(Math.abs(n), 1) + " % seit Börsenschluss</small></div></div>";
     });
     if (!z) return;
     var c = el.children;
