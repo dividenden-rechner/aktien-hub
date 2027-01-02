@@ -45,7 +45,9 @@ jobs:
         timeout-minutes: 3
         env:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
-        run: python3 tools/fmp_rohstoffe.py
+        run: |
+          python3 tools/fmp_rohstoffe.py
+          python3 tools/wochenendkurs.py
       - name: Europa-Reihen holen (Gasspeicher, Strom, Spritpreise)
         continue-on-error: true      # ein hängender Dienst darf die übrigen Daten nicht mitreißen
         timeout-minutes: 10

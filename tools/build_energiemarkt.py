@@ -217,6 +217,24 @@ def balken(werte, einheit, dez, hoch=None, marke=None):
     return f'<div class="bl">{o}</div>'
 
 
+def wochenende():
+    """Zeile mit dem außerbörslichen Kurs, nur solange die Börse geschlossen ist; assets/energie.js blendet sie nach der Öffnung aus."""
+    try:
+        w = json.load(open("data/wochenendkurs.json", encoding="utf-8"))
+        if not w or datetime.datetime.now(datetime.timezone.utc) >= datetime.datetime.fromisoformat(w["bis"]):
+            return ""
+    except (OSError, ValueError, KeyError):
+        return ""
+    from zoneinfo import ZoneInfo
+    z, auf = (datetime.datetime.fromisoformat(w[k]).astimezone(ZoneInfo("Europe/Berlin")) for k in ("zeit", "bis"))
+    WT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+    vz = lambda a: ("+" if a > 0 else "−" if a < 0 else "") + de(abs(a), 1) + " %"
+    zl = "".join(f'<div class="zl{" k" if i == 0 else ""}"><div class="n">{n}</div><div class="w">{de(w[k]["preis"], 2)} $<small>{vz(w[k]["aenderung"])} seit Börsenschluss</small></div></div>'
+                 for i, (k, n) in enumerate((("brent", "Brent"), ("wti", "WTI (USA)"))) if w.get(k))
+    return (f'<div id="oel-we" data-bis="{w["bis"]}" style="margin:22px 0 18px"><p style="margin:0 0 2px;font-weight:600">Wochenendhandel (vorläufig)</p>'
+            f'<p class="s" style="margin-bottom:10px">Außerbörslich, Stand {WT[z.weekday()]}, {z:%H:%M} Uhr. Die Umsätze sind klein, der Börsenkurs kann anders ausfallen. Die Börse öffnet am {WT[auf.weekday()]} um {auf:%H:%M} Uhr.</p>{zl}</div>')
+
+
 def oel_abschnitt(js):
     d = lies("brent-termin") or lies("brent")
     p = d["punkte"]
@@ -228,7 +246,7 @@ def oel_abschnitt(js):
     satz = f"Ein Fass Brent kostet {de(a[1], 2)} Dollar, " + ("fast genauso viel wie" if abs(v) < 0.05 else f"{de(abs(v), 1)} Prozent {'mehr' if v > 0 else 'weniger'} als") + " am Handelstag davor."
     k = (f'<section style="margin-top:28px"><h2>Ölpreis Brent</h2><p class="s">Letzter Kurs vom {tag(a[0], True)}, Terminkontrakt mit nächster Fälligkeit</p>'
          f'<div class="gross"><b>{de(a[1], 2)}</b><span>Dollar je Fass (159 Liter)</span></div>'
-         f'<div class="vgl"><div><b>{pz(a[1], b[1])}</b>zum Vortag</div>' + (f"<div><b>{pz(a[1], m)}</b>in 30 Tagen</div>" if m else "") + (f"<div><b>{pz(a[1], j)}</b>in einem Jahr</div>" if j else "") + "</div>"
+         f'<div class="vgl"><div><b>{pz(a[1], b[1])}</b>zum Vortag</div>' + (f"<div><b>{pz(a[1], m)}</b>in 30 Tagen</div>" if m else "") + (f"<div><b>{pz(a[1], j)}</b>in einem Jahr</div>" if j else "") + "</div>" + wochenende() +
          '<div class="tabs" id="oel-tabs" role="group" aria-label="Zeitraum"></div><div class="chart" id="oel" data-name="Brent"></div><div class="tip" id="oel-tip" aria-live="polite"></div>'
          f'<noscript><p class="s">Höchster Schlusskurs der letzten zwölf Monate: {de(hoch, 2)} Dollar.</p></noscript></section>')
     return satz, k
@@ -353,9 +371,9 @@ def main():
     o += f'<section><details><summary>Alle Länder und Kennzahlen als Tabelle</summary>{vergleichsmatrix()}</details></section>\n'
     stand = json.load(open("data/energie/index.json", encoding="utf-8")).get("stand", "")
     o += ('<section><p class="qu">Änderung in der Tabelle: gegenüber dem vorherigen Wert der Reihe (Tag, Woche, Monat oder Halbjahr). Der Ölpreis Brent wird mehrmals täglich aktualisiert; am Wochenende ruht der Handel. '
-          "Quellen: U.S. Energy Information Administration (EIA), Europäische Kommission (Weekly Oil Bulletin), Gas Infrastructure Europe (AGSI+), Energy-Charts (Fraunhofer ISE), Bundesnetzagentur (SMARD), Eurostat, Terminkurse (aggregiert). "
+          "Quellen: U.S. Energy Information Administration (EIA), Europäische Kommission (Weekly Oil Bulletin), Gas Infrastructure Europe (AGSI+), Energy-Charts (Fraunhofer ISE), Bundesnetzagentur (SMARD), Eurostat, Terminkurse (aggregiert), am Wochenende außerbörslicher Handel. "
           f'Datenstand des letzten Laufs: {html.escape(stand)}. Gold, Kupfer, Weizen und mehr: <a href="../rohstoffe/">Rohstoffpreise</a>.</p></section>\n'
-          '<script type="application/json" id="ew-daten">' + json.dumps(js, ensure_ascii=False, separators=(",", ":")) + '</script><script src="../../assets/energie.js?v=20270102a" defer></script>\n</main>\n')
+          '<script type="application/json" id="ew-daten">' + json.dumps(js, ensure_ascii=False, separators=(",", ":")) + '</script><script src="../../assets/energie.js?v=20270102b" defer></script>\n</main>\n')
     os.makedirs("aktien-hub/energie-markt", exist_ok=True)
     open("aktien-hub/energie-markt/index.html", "w", encoding="utf-8").write(o + fuss)
     print("Seite geschrieben: aktien-hub/energie-markt/index.html")
